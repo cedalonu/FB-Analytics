@@ -1,109 +1,38 @@
 {
   "leagueId": "76",
   "leagueName": "Brazil Serie A",
-  "timestamp": "2026-11-27T16:25:47.241Z",
+  "timestamp": "2026-11-28T15:18:11.006Z",
   "fixtures": [
     {
-      "id": "fix_76_1_Fluminense",
-      "leagueId": "76",
-      "leagueName": "Brazil Serie A",
-      "dateRaw": "Fri 27/11",
-      "dateIso": "2026-11-27T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "23:00",
-      "homeTeam": "Fluminense",
-      "awayTeam": "Cruzeiro",
-      "odds": {
-        "home": 2.08,
-        "draw": 3.7,
-        "away": 3.45
-      },
-      "prediction": {
-        "homeExpectedGoals": 2.66,
-        "awayExpectedGoals": 1.41,
-        "totalExpectedGoals": 4.07,
-        "bttsProbability": 0.7017,
-        "bttsNoProbability": 0.2983,
-        "over25Probability": 0.7654,
-        "under25Probability": 0.2346,
-        "homeWinProbability": 0.6203,
-        "drawProbability": 0.1807,
-        "awayWinProbability": 0.2582,
-        "predictedScore": {
-          "home": 2,
-          "away": 1,
-          "probability": 0.0852
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1806,
-          "awayElo": 1801,
-          "eloWinProb": 0.599
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 2.66,
-        "awayExpectedGoals": 1.41,
-        "totalExpectedGoals": 4.07,
-        "bttsProbability": 0.7017,
-        "bttsNoProbability": 0.2983,
-        "over25Probability": 0.7654,
-        "under25Probability": 0.2346,
-        "homeWinProbability": 0.6203,
-        "drawProbability": 0.1807,
-        "awayWinProbability": 0.2582,
-        "predictedScore": {
-          "home": 2,
-          "away": 1,
-          "probability": 0.0852
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1806,
-          "awayElo": 1801,
-          "eloWinProb": 0.599
-        }
-      },
-      "confidenceScore": 77
-    },
-    {
-      "id": "fix_76_2_BotafogoASF",
+      "id": "fix_76_1_BotafogoASF",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "00:00",
       "homeTeam": "Botafogo ASF",
       "awayTeam": "Bahia",
       "odds": {
-        "home": 2.08,
-        "draw": 3.84,
-        "away": 3.32
+        "home": 2.04,
+        "draw": 3.76,
+        "away": 3.49
       },
       "prediction": {
-        "homeExpectedGoals": 1.43,
+        "homeExpectedGoals": 1.44,
         "awayExpectedGoals": 1.73,
-        "totalExpectedGoals": 3.16,
-        "bttsProbability": 0.632,
-        "bttsNoProbability": 0.368,
-        "over25Probability": 0.6115,
-        "under25Probability": 0.3885,
-        "homeWinProbability": 0.3549,
-        "drawProbability": 0.2457,
-        "awayWinProbability": 0.485,
+        "totalExpectedGoals": 3.17,
+        "bttsProbability": 0.6329,
+        "bttsNoProbability": 0.3671,
+        "over25Probability": 0.6125,
+        "under25Probability": 0.3875,
+        "homeWinProbability": 0.3554,
+        "drawProbability": 0.2456,
+        "awayWinProbability": 0.4846,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1112
+          "probability": 0.111
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -117,20 +46,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.43,
+        "homeExpectedGoals": 1.44,
         "awayExpectedGoals": 1.73,
-        "totalExpectedGoals": 3.16,
-        "bttsProbability": 0.632,
-        "bttsNoProbability": 0.368,
-        "over25Probability": 0.6115,
-        "under25Probability": 0.3885,
-        "homeWinProbability": 0.3549,
-        "drawProbability": 0.2457,
-        "awayWinProbability": 0.485,
+        "totalExpectedGoals": 3.17,
+        "bttsProbability": 0.6329,
+        "bttsNoProbability": 0.3671,
+        "over25Probability": 0.6125,
+        "under25Probability": 0.3875,
+        "homeWinProbability": 0.3554,
+        "drawProbability": 0.2456,
+        "awayWinProbability": 0.4846,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1112
+          "probability": 0.111
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -146,12 +75,12 @@
       "confidenceScore": 63
     },
     {
-      "id": "fix_76_3_Coritiba",
+      "id": "fix_76_2_Coritiba",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "19:00",
       "homeTeam": "Coritiba",
       "awayTeam": "Flamengo",
@@ -164,17 +93,17 @@
         "homeExpectedGoals": 0.52,
         "awayExpectedGoals": 3.71,
         "totalExpectedGoals": 4.23,
-        "bttsProbability": 0.3808,
-        "bttsNoProbability": 0.6192,
-        "over25Probability": 0.7579,
-        "under25Probability": 0.2421,
-        "homeWinProbability": 0.08,
-        "drawProbability": 0.0624,
-        "awayWinProbability": 0.8561,
+        "bttsProbability": 0.3816,
+        "bttsNoProbability": 0.6184,
+        "over25Probability": 0.7581,
+        "under25Probability": 0.2419,
+        "homeWinProbability": 0.0801,
+        "drawProbability": 0.0625,
+        "awayWinProbability": 0.856,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1242
+          "probability": 0.124
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -191,17 +120,17 @@
         "homeExpectedGoals": 0.52,
         "awayExpectedGoals": 3.71,
         "totalExpectedGoals": 4.23,
-        "bttsProbability": 0.3808,
-        "bttsNoProbability": 0.6192,
-        "over25Probability": 0.7579,
-        "under25Probability": 0.2421,
-        "homeWinProbability": 0.08,
-        "drawProbability": 0.0624,
-        "awayWinProbability": 0.8561,
+        "bttsProbability": 0.3816,
+        "bttsNoProbability": 0.6184,
+        "over25Probability": 0.7581,
+        "under25Probability": 0.2419,
+        "homeWinProbability": 0.0801,
+        "drawProbability": 0.0625,
+        "awayWinProbability": 0.856,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1242
+          "probability": 0.124
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -217,12 +146,12 @@
       "confidenceScore": 76
     },
     {
-      "id": "fix_76_4_Vitoria",
+      "id": "fix_76_3_Vitoria",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "19:00",
       "homeTeam": "Vitoria",
       "awayTeam": "Santos",
@@ -235,17 +164,17 @@
         "homeExpectedGoals": 1.44,
         "awayExpectedGoals": 1.44,
         "totalExpectedGoals": 2.88,
-        "bttsProbability": 0.5884,
-        "bttsNoProbability": 0.4116,
-        "over25Probability": 0.5482,
-        "under25Probability": 0.4518,
-        "homeWinProbability": 0.4124,
-        "drawProbability": 0.2629,
-        "awayWinProbability": 0.4165,
+        "bttsProbability": 0.5891,
+        "bttsNoProbability": 0.4109,
+        "over25Probability": 0.5492,
+        "under25Probability": 0.4508,
+        "homeWinProbability": 0.413,
+        "drawProbability": 0.2627,
+        "awayWinProbability": 0.4161,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1235
+          "probability": 0.1234
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -262,17 +191,17 @@
         "homeExpectedGoals": 1.44,
         "awayExpectedGoals": 1.44,
         "totalExpectedGoals": 2.88,
-        "bttsProbability": 0.5884,
-        "bttsNoProbability": 0.4116,
-        "over25Probability": 0.5482,
-        "under25Probability": 0.4518,
-        "homeWinProbability": 0.4124,
-        "drawProbability": 0.2629,
-        "awayWinProbability": 0.4165,
+        "bttsProbability": 0.5891,
+        "bttsNoProbability": 0.4109,
+        "over25Probability": 0.5492,
+        "under25Probability": 0.4508,
+        "homeWinProbability": 0.413,
+        "drawProbability": 0.2627,
+        "awayWinProbability": 0.4161,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1235
+          "probability": 0.1234
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -288,12 +217,12 @@
       "confidenceScore": 59
     },
     {
-      "id": "fix_76_5_Corinthians",
+      "id": "fix_76_4_Corinthians",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "21:30",
       "homeTeam": "Corinthians",
       "awayTeam": "Gremio",
@@ -306,17 +235,17 @@
         "homeExpectedGoals": 1.37,
         "awayExpectedGoals": 0.57,
         "totalExpectedGoals": 1.94,
-        "bttsProbability": 0.3294,
-        "bttsNoProbability": 0.6706,
-        "over25Probability": 0.3057,
-        "under25Probability": 0.6943,
-        "homeWinProbability": 0.5798,
-        "drawProbability": 0.2936,
-        "awayWinProbability": 0.2293,
+        "bttsProbability": 0.3299,
+        "bttsNoProbability": 0.6701,
+        "over25Probability": 0.3068,
+        "under25Probability": 0.6932,
+        "homeWinProbability": 0.5805,
+        "drawProbability": 0.293,
+        "awayWinProbability": 0.229,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1908
+          "probability": 0.1906
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -333,17 +262,17 @@
         "homeExpectedGoals": 1.37,
         "awayExpectedGoals": 0.57,
         "totalExpectedGoals": 1.94,
-        "bttsProbability": 0.3294,
-        "bttsNoProbability": 0.6706,
-        "over25Probability": 0.3057,
-        "under25Probability": 0.6943,
-        "homeWinProbability": 0.5798,
-        "drawProbability": 0.2936,
-        "awayWinProbability": 0.2293,
+        "bttsProbability": 0.3299,
+        "bttsNoProbability": 0.6701,
+        "over25Probability": 0.3068,
+        "under25Probability": 0.6932,
+        "homeWinProbability": 0.5805,
+        "drawProbability": 0.293,
+        "awayWinProbability": 0.229,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1908
+          "probability": 0.1906
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -359,12 +288,12 @@
       "confidenceScore": 69
     },
     {
-      "id": "fix_76_6_Internacional",
+      "id": "fix_76_5_Internacional",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "21:30",
       "homeTeam": "Internacional",
       "awayTeam": "Red Bull Bragantino",
@@ -374,16 +303,16 @@
         "away": 3.72
       },
       "prediction": {
-        "homeExpectedGoals": 1.08,
+        "homeExpectedGoals": 1.09,
         "awayExpectedGoals": 1.15,
         "totalExpectedGoals": 2.23,
-        "bttsProbability": 0.4589,
-        "bttsNoProbability": 0.5411,
-        "over25Probability": 0.3847,
-        "under25Probability": 0.6153,
-        "homeWinProbability": 0.3651,
-        "drawProbability": 0.305,
-        "awayWinProbability": 0.4366,
+        "bttsProbability": 0.4596,
+        "bttsNoProbability": 0.5404,
+        "over25Probability": 0.3856,
+        "under25Probability": 0.6144,
+        "homeWinProbability": 0.3656,
+        "drawProbability": 0.3047,
+        "awayWinProbability": 0.4363,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -401,16 +330,16 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.08,
+        "homeExpectedGoals": 1.09,
         "awayExpectedGoals": 1.15,
         "totalExpectedGoals": 2.23,
-        "bttsProbability": 0.4589,
-        "bttsNoProbability": 0.5411,
-        "over25Probability": 0.3847,
-        "under25Probability": 0.6153,
-        "homeWinProbability": 0.3651,
-        "drawProbability": 0.305,
-        "awayWinProbability": 0.4366,
+        "bttsProbability": 0.4596,
+        "bttsNoProbability": 0.5404,
+        "over25Probability": 0.3856,
+        "under25Probability": 0.6144,
+        "homeWinProbability": 0.3656,
+        "drawProbability": 0.3047,
+        "awayWinProbability": 0.4363,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -427,38 +356,38 @@
           "eloWinProb": 0.427
         }
       },
-      "confidenceScore": 62
+      "confidenceScore": 61
     },
     {
-      "id": "fix_76_7_Mirassol",
+      "id": "fix_76_6_Mirassol",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "21:30",
       "homeTeam": "Mirassol",
       "awayTeam": "CA Paranaense",
       "odds": {
-        "home": 2.05,
-        "draw": 3.71,
-        "away": 3.5
+        "home": 1.98,
+        "draw": 3.74,
+        "away": 3.72
       },
       "prediction": {
         "homeExpectedGoals": 1.17,
         "awayExpectedGoals": 1.8,
         "totalExpectedGoals": 2.97,
-        "bttsProbability": 0.5811,
-        "bttsNoProbability": 0.4189,
-        "over25Probability": 0.5693,
-        "under25Probability": 0.4307,
-        "homeWinProbability": 0.2864,
-        "drawProbability": 0.2442,
-        "awayWinProbability": 0.5545,
+        "bttsProbability": 0.582,
+        "bttsNoProbability": 0.418,
+        "over25Probability": 0.5701,
+        "under25Probability": 0.4299,
+        "homeWinProbability": 0.2868,
+        "drawProbability": 0.2441,
+        "awayWinProbability": 0.5541,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1145
+          "probability": 0.1144
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -475,17 +404,17 @@
         "homeExpectedGoals": 1.17,
         "awayExpectedGoals": 1.8,
         "totalExpectedGoals": 2.97,
-        "bttsProbability": 0.5811,
-        "bttsNoProbability": 0.4189,
-        "over25Probability": 0.5693,
-        "under25Probability": 0.4307,
-        "homeWinProbability": 0.2864,
-        "drawProbability": 0.2442,
-        "awayWinProbability": 0.5545,
+        "bttsProbability": 0.582,
+        "bttsNoProbability": 0.418,
+        "over25Probability": 0.5701,
+        "under25Probability": 0.4299,
+        "homeWinProbability": 0.2868,
+        "drawProbability": 0.2441,
+        "awayWinProbability": 0.5541,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1145
+          "probability": 0.1144
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -501,12 +430,12 @@
       "confidenceScore": 58
     },
     {
-      "id": "fix_76_8_AtleticoMG",
+      "id": "fix_76_7_AtleticoMG",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 29/11",
       "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "22:30",
       "homeTeam": "Atletico MG",
       "awayTeam": "Vasco da Gama",
@@ -516,20 +445,20 @@
         "away": 2.66
       },
       "prediction": {
-        "homeExpectedGoals": 1.93,
+        "homeExpectedGoals": 1.94,
         "awayExpectedGoals": 0.95,
         "totalExpectedGoals": 2.89,
-        "bttsProbability": 0.531,
-        "bttsNoProbability": 0.469,
-        "over25Probability": 0.55,
-        "under25Probability": 0.45,
-        "homeWinProbability": 0.6224,
-        "drawProbability": 0.229,
-        "awayWinProbability": 0.2282,
+        "bttsProbability": 0.5315,
+        "bttsNoProbability": 0.4685,
+        "over25Probability": 0.5513,
+        "under25Probability": 0.4487,
+        "homeWinProbability": 0.6231,
+        "drawProbability": 0.2284,
+        "awayWinProbability": 0.2278,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1089
+          "probability": 0.1086
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -543,20 +472,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.93,
+        "homeExpectedGoals": 1.94,
         "awayExpectedGoals": 0.95,
         "totalExpectedGoals": 2.89,
-        "bttsProbability": 0.531,
-        "bttsNoProbability": 0.469,
-        "over25Probability": 0.55,
-        "under25Probability": 0.45,
-        "homeWinProbability": 0.6224,
-        "drawProbability": 0.229,
-        "awayWinProbability": 0.2282,
+        "bttsProbability": 0.5315,
+        "bttsNoProbability": 0.4685,
+        "over25Probability": 0.5513,
+        "under25Probability": 0.4487,
+        "homeWinProbability": 0.6231,
+        "drawProbability": 0.2284,
+        "awayWinProbability": 0.2278,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1089
+          "probability": 0.1086
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -572,35 +501,35 @@
       "confidenceScore": 55
     },
     {
-      "id": "fix_76_9_Bahia",
+      "id": "fix_76_8_Bahia",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "Bahia",
       "awayTeam": "Atletico MG",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.85,
+        "draw": 3.92,
+        "away": 4.07
       },
       "prediction": {
-        "homeExpectedGoals": 1.33,
+        "homeExpectedGoals": 1.34,
         "awayExpectedGoals": 0.9,
-        "totalExpectedGoals": 2.23,
-        "bttsProbability": 0.4447,
-        "bttsNoProbability": 0.5553,
-        "over25Probability": 0.386,
-        "under25Probability": 0.614,
-        "homeWinProbability": 0.5108,
-        "drawProbability": 0.2954,
-        "awayWinProbability": 0.2971,
+        "totalExpectedGoals": 2.24,
+        "bttsProbability": 0.4453,
+        "bttsNoProbability": 0.5547,
+        "over25Probability": 0.3871,
+        "under25Probability": 0.6129,
+        "homeWinProbability": 0.5114,
+        "drawProbability": 0.295,
+        "awayWinProbability": 0.2968,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1364
+          "probability": 0.1362
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -614,20 +543,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.33,
+        "homeExpectedGoals": 1.34,
         "awayExpectedGoals": 0.9,
-        "totalExpectedGoals": 2.23,
-        "bttsProbability": 0.4447,
-        "bttsNoProbability": 0.5553,
-        "over25Probability": 0.386,
-        "under25Probability": 0.614,
-        "homeWinProbability": 0.5108,
-        "drawProbability": 0.2954,
-        "awayWinProbability": 0.2971,
+        "totalExpectedGoals": 2.24,
+        "bttsProbability": 0.4453,
+        "bttsNoProbability": 0.5547,
+        "over25Probability": 0.3871,
+        "under25Probability": 0.6129,
+        "homeWinProbability": 0.5114,
+        "drawProbability": 0.295,
+        "awayWinProbability": 0.2968,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1364
+          "probability": 0.1362
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -643,35 +572,35 @@
       "confidenceScore": 61
     },
     {
-      "id": "fix_76_10_CAParanaense",
+      "id": "fix_76_9_CAParanaense",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "CA Paranaense",
       "awayTeam": "Sao Paulo",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.17,
+        "draw": 3.44,
+        "away": 3.44
       },
       "prediction": {
         "homeExpectedGoals": 2.26,
         "awayExpectedGoals": 0.73,
-        "totalExpectedGoals": 2.99,
-        "bttsProbability": 0.4692,
-        "bttsNoProbability": 0.5308,
-        "over25Probability": 0.5723,
-        "under25Probability": 0.4277,
-        "homeWinProbability": 0.7034,
-        "drawProbability": 0.185,
-        "awayWinProbability": 0.1748,
+        "totalExpectedGoals": 3,
+        "bttsProbability": 0.4696,
+        "bttsNoProbability": 0.5304,
+        "over25Probability": 0.5738,
+        "under25Probability": 0.4262,
+        "homeWinProbability": 0.7041,
+        "drawProbability": 0.1844,
+        "awayWinProbability": 0.1746,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.128
+          "probability": 0.1279
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -687,18 +616,18 @@
       "pred": {
         "homeExpectedGoals": 2.26,
         "awayExpectedGoals": 0.73,
-        "totalExpectedGoals": 2.99,
-        "bttsProbability": 0.4692,
-        "bttsNoProbability": 0.5308,
-        "over25Probability": 0.5723,
-        "under25Probability": 0.4277,
-        "homeWinProbability": 0.7034,
-        "drawProbability": 0.185,
-        "awayWinProbability": 0.1748,
+        "totalExpectedGoals": 3,
+        "bttsProbability": 0.4696,
+        "bttsNoProbability": 0.5304,
+        "over25Probability": 0.5738,
+        "under25Probability": 0.4262,
+        "homeWinProbability": 0.7041,
+        "drawProbability": 0.1844,
+        "awayWinProbability": 0.1746,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.128
+          "probability": 0.1279
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -714,35 +643,35 @@
       "confidenceScore": 57
     },
     {
-      "id": "fix_76_11_ClubedoRemo",
+      "id": "fix_76_10_ClubedoRemo",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "Clube do Remo",
       "awayTeam": "Corinthians",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 3.28,
+        "draw": 3.46,
+        "away": 2.23
       },
       "prediction": {
         "homeExpectedGoals": 1.22,
         "awayExpectedGoals": 1.31,
         "totalExpectedGoals": 2.53,
-        "bttsProbability": 0.5217,
-        "bttsNoProbability": 0.4783,
-        "over25Probability": 0.4632,
-        "under25Probability": 0.5368,
-        "homeWinProbability": 0.374,
-        "drawProbability": 0.2832,
-        "awayWinProbability": 0.4419,
+        "bttsProbability": 0.5225,
+        "bttsNoProbability": 0.4775,
+        "over25Probability": 0.4641,
+        "under25Probability": 0.5359,
+        "homeWinProbability": 0.3745,
+        "drawProbability": 0.283,
+        "awayWinProbability": 0.4415,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.135
+          "probability": 0.1349
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -759,17 +688,17 @@
         "homeExpectedGoals": 1.22,
         "awayExpectedGoals": 1.31,
         "totalExpectedGoals": 2.53,
-        "bttsProbability": 0.5217,
-        "bttsNoProbability": 0.4783,
-        "over25Probability": 0.4632,
-        "under25Probability": 0.5368,
-        "homeWinProbability": 0.374,
-        "drawProbability": 0.2832,
-        "awayWinProbability": 0.4419,
+        "bttsProbability": 0.5225,
+        "bttsNoProbability": 0.4775,
+        "over25Probability": 0.4641,
+        "under25Probability": 0.5359,
+        "homeWinProbability": 0.3745,
+        "drawProbability": 0.283,
+        "awayWinProbability": 0.4415,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.135
+          "probability": 0.1349
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -785,35 +714,35 @@
       "confidenceScore": 54
     },
     {
-      "id": "fix_76_12_Cruzeiro",
+      "id": "fix_76_11_Cruzeiro",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "Cruzeiro",
       "awayTeam": "Internacional",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.69,
+        "draw": 4.08,
+        "away": 4.85
       },
       "prediction": {
-        "homeExpectedGoals": 3.15,
-        "awayExpectedGoals": 0.72,
-        "totalExpectedGoals": 3.87,
-        "bttsProbability": 0.486,
-        "bttsNoProbability": 0.514,
-        "over25Probability": 0.7261,
-        "under25Probability": 0.2739,
-        "homeWinProbability": 0.8233,
-        "drawProbability": 0.1087,
-        "awayWinProbability": 0.096,
+        "homeExpectedGoals": 2.87,
+        "awayExpectedGoals": 0.63,
+        "totalExpectedGoals": 3.5,
+        "bttsProbability": 0.4399,
+        "bttsNoProbability": 0.5601,
+        "over25Probability": 0.67,
+        "under25Probability": 0.33,
+        "homeWinProbability": 0.822,
+        "drawProbability": 0.1215,
+        "awayWinProbability": 0.093,
         "predictedScore": {
-          "home": 3,
+          "home": 2,
           "away": 0,
-          "probability": 0.1087
+          "probability": 0.1243
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -821,26 +750,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1801,
+          "homeElo": 1814,
           "awayElo": 1603,
-          "eloWinProb": 0.82
+          "eloWinProb": 0.83
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.15,
-        "awayExpectedGoals": 0.72,
-        "totalExpectedGoals": 3.87,
-        "bttsProbability": 0.486,
-        "bttsNoProbability": 0.514,
-        "over25Probability": 0.7261,
-        "under25Probability": 0.2739,
-        "homeWinProbability": 0.8233,
-        "drawProbability": 0.1087,
-        "awayWinProbability": 0.096,
+        "homeExpectedGoals": 2.87,
+        "awayExpectedGoals": 0.63,
+        "totalExpectedGoals": 3.5,
+        "bttsProbability": 0.4399,
+        "bttsNoProbability": 0.5601,
+        "over25Probability": 0.67,
+        "under25Probability": 0.33,
+        "homeWinProbability": 0.822,
+        "drawProbability": 0.1215,
+        "awayWinProbability": 0.093,
         "predictedScore": {
-          "home": 3,
+          "home": 2,
           "away": 0,
-          "probability": 0.1087
+          "probability": 0.1243
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -848,27 +777,27 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1801,
+          "homeElo": 1814,
           "awayElo": 1603,
-          "eloWinProb": 0.82
+          "eloWinProb": 0.83
         }
       },
-      "confidenceScore": 73
+      "confidenceScore": 67
     },
     {
-      "id": "fix_76_13_Flamengo",
+      "id": "fix_76_12_Flamengo",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "Flamengo",
       "awayTeam": "Chapecoense",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.05,
+        "draw": 16,
+        "away": 33
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
@@ -927,35 +856,35 @@
       "confidenceScore": 84
     },
     {
-      "id": "fix_76_14_Gremio",
+      "id": "fix_76_13_Gremio",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "Gremio",
       "awayTeam": "Mirassol",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.48,
+        "draw": 3.46,
+        "away": 2.86
       },
       "prediction": {
         "homeExpectedGoals": 1.71,
         "awayExpectedGoals": 0.81,
         "totalExpectedGoals": 2.52,
-        "bttsProbability": 0.4616,
-        "bttsNoProbability": 0.5384,
-        "over25Probability": 0.4608,
-        "under25Probability": 0.5392,
-        "homeWinProbability": 0.5907,
-        "drawProbability": 0.2506,
-        "awayWinProbability": 0.2462,
+        "bttsProbability": 0.4621,
+        "bttsNoProbability": 0.5379,
+        "over25Probability": 0.4621,
+        "under25Probability": 0.5379,
+        "homeWinProbability": 0.5914,
+        "drawProbability": 0.25,
+        "awayWinProbability": 0.2459,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1308
+          "probability": 0.1305
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -972,17 +901,17 @@
         "homeExpectedGoals": 1.71,
         "awayExpectedGoals": 0.81,
         "totalExpectedGoals": 2.52,
-        "bttsProbability": 0.4616,
-        "bttsNoProbability": 0.5384,
-        "over25Probability": 0.4608,
-        "under25Probability": 0.5392,
-        "homeWinProbability": 0.5907,
-        "drawProbability": 0.2506,
-        "awayWinProbability": 0.2462,
+        "bttsProbability": 0.4621,
+        "bttsNoProbability": 0.5379,
+        "over25Probability": 0.4621,
+        "under25Probability": 0.5379,
+        "homeWinProbability": 0.5914,
+        "drawProbability": 0.25,
+        "awayWinProbability": 0.2459,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1308
+          "probability": 0.1305
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -998,30 +927,30 @@
       "confidenceScore": 54
     },
     {
-      "id": "fix_76_15_Palmeiras",
+      "id": "fix_76_14_Palmeiras",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 03/12",
       "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "00:30",
       "homeTeam": "Palmeiras",
       "awayTeam": "Coritiba",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.26,
+        "draw": 6.27,
+        "away": 10.9
       },
       "prediction": {
-        "homeExpectedGoals": 4.02,
+        "homeExpectedGoals": 4.03,
         "awayExpectedGoals": 0.39,
-        "totalExpectedGoals": 4.41,
-        "bttsProbability": 0.3011,
-        "bttsNoProbability": 0.6989,
-        "over25Probability": 0.7637,
-        "under25Probability": 0.2363,
-        "homeWinProbability": 0.887,
-        "drawProbability": 0.0424,
+        "totalExpectedGoals": 4.42,
+        "bttsProbability": 0.301,
+        "bttsNoProbability": 0.699,
+        "over25Probability": 0.7643,
+        "under25Probability": 0.2357,
+        "homeWinProbability": 0.8868,
+        "drawProbability": 0.042,
         "awayWinProbability": 0.0514,
         "predictedScore": {
           "home": 4,
@@ -1040,15 +969,15 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 4.02,
+        "homeExpectedGoals": 4.03,
         "awayExpectedGoals": 0.39,
-        "totalExpectedGoals": 4.41,
-        "bttsProbability": 0.3011,
-        "bttsNoProbability": 0.6989,
-        "over25Probability": 0.7637,
-        "under25Probability": 0.2363,
-        "homeWinProbability": 0.887,
-        "drawProbability": 0.0424,
+        "totalExpectedGoals": 4.42,
+        "bttsProbability": 0.301,
+        "bttsNoProbability": 0.699,
+        "over25Probability": 0.7643,
+        "under25Probability": 0.2357,
+        "homeWinProbability": 0.8868,
+        "drawProbability": 0.042,
         "awayWinProbability": 0.0514,
         "predictedScore": {
           "home": 4,
@@ -1067,11 +996,136 @@
         }
       },
       "confidenceScore": 76
+    },
+    {
+      "id": "fix_76_15_RedBullBragantino",
+      "leagueId": "76",
+      "leagueName": "Brazil Serie A",
+      "dateRaw": "Thu 03/12",
+      "dateIso": "2026-12-03T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "00:30",
+      "homeTeam": "Red Bull Bragantino",
+      "awayTeam": "Fluminense",
+      "odds": {
+        "home": 2.12,
+        "draw": 3.61,
+        "away": 3.42
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.75,
+        "awayExpectedGoals": 1.57,
+        "totalExpectedGoals": 3.32,
+        "bttsProbability": 0.6596,
+        "bttsNoProbability": 0.3404,
+        "over25Probability": 0.6439,
+        "under25Probability": 0.3561,
+        "homeWinProbability": 0.4372,
+        "drawProbability": 0.2404,
+        "awayWinProbability": 0.4061,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1053
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1719,
+          "awayElo": 1803,
+          "eloWinProb": 0.473
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.75,
+        "awayExpectedGoals": 1.57,
+        "totalExpectedGoals": 3.32,
+        "bttsProbability": 0.6596,
+        "bttsNoProbability": 0.3404,
+        "over25Probability": 0.6439,
+        "under25Probability": 0.3561,
+        "homeWinProbability": 0.4372,
+        "drawProbability": 0.2404,
+        "awayWinProbability": 0.4061,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1053
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1719,
+          "awayElo": 1803,
+          "eloWinProb": 0.473
+        }
+      },
+      "confidenceScore": 66
     }
   ],
   "results": [
     {
-      "id": "res_76_1_SaoPaulo",
+      "id": "res_76_1_Fluminense",
+      "leagueId": "76",
+      "leagueName": "Brazil Serie A",
+      "dateRaw": "Fri 27-Nov-2026",
+      "dateIso": "2026-12-04T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "23:00",
+      "homeTeam": "Fluminense",
+      "awayTeam": "Cruzeiro",
+      "score": "0-1",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "totalGoals": 1,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 2.34,
+        "awayExpectedGoals": 1.42,
+        "totalExpectedGoals": 3.76,
+        "bttsProbability": 0.6877,
+        "bttsNoProbability": 0.3123,
+        "over25Probability": 0.7211,
+        "under25Probability": 0.2789,
+        "homeWinProbability": 0.5735,
+        "drawProbability": 0.2039,
+        "awayWinProbability": 0.292,
+        "predictedScore": {
+          "home": 2,
+          "away": 1,
+          "probability": 0.0905
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1803,
+          "awayElo": 1814,
+          "eloWinProb": 0.577
+        },
+        "matchFingerprint": "76_fluminense_cruzeiro_Fri 27-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-EDACC37-2026-11-28",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_76_2_SaoPaulo",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 26-Nov-2026",
@@ -1087,20 +1141,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.18,
+        "homeExpectedGoals": 3.19,
         "awayExpectedGoals": 0.5,
-        "totalExpectedGoals": 3.68,
-        "bttsProbability": 0.3748,
-        "bttsNoProbability": 0.6252,
-        "over25Probability": 0.6952,
-        "under25Probability": 0.3048,
-        "homeWinProbability": 0.835,
-        "drawProbability": 0.0895,
-        "awayWinProbability": 0.0962,
+        "totalExpectedGoals": 3.69,
+        "bttsProbability": 0.3749,
+        "bttsNoProbability": 0.6251,
+        "over25Probability": 0.6965,
+        "under25Probability": 0.3035,
+        "homeWinProbability": 0.8354,
+        "drawProbability": 0.089,
+        "awayWinProbability": 0.0961,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1348
+          "probability": 0.1347
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1113,8 +1167,8 @@
           "eloWinProb": 0.78
         },
         "matchFingerprint": "76_sao paulo_clube do remo_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-163F3FC4-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-18326D08-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_76_2_AtleticoMG",
+      "id": "res_76_3_AtleticoMG",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Wed 25-Nov-2026",
@@ -1144,13 +1198,13 @@
         "homeExpectedGoals": 1.94,
         "awayExpectedGoals": 0.85,
         "totalExpectedGoals": 2.79,
-        "bttsProbability": 0.4946,
-        "bttsNoProbability": 0.5054,
-        "over25Probability": 0.5262,
-        "under25Probability": 0.4738,
-        "homeWinProbability": 0.6511,
-        "drawProbability": 0.2251,
-        "awayWinProbability": 0.2019,
+        "bttsProbability": 0.4951,
+        "bttsNoProbability": 0.5049,
+        "over25Probability": 0.5275,
+        "under25Probability": 0.4725,
+        "homeWinProbability": 0.6518,
+        "drawProbability": 0.2246,
+        "awayWinProbability": 0.2016,
         "predictedScore": {
           "home": 2,
           "away": 0,
@@ -1167,8 +1221,8 @@
           "eloWinProb": 0.703
         },
         "matchFingerprint": "76_atletico mg_corinthians_Wed 25-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-3879C900-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-40093FE5-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_76_3_Chapecoense",
+      "id": "res_76_4_Chapecoense",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Tue 24-Nov-2026",
@@ -1198,17 +1252,17 @@
         "homeExpectedGoals": 0.45,
         "awayExpectedGoals": 4,
         "totalExpectedGoals": 4.45,
-        "bttsProbability": 0.3371,
-        "bttsNoProbability": 0.6629,
-        "over25Probability": 0.7693,
-        "under25Probability": 0.2307,
-        "homeWinProbability": 0.0437,
+        "bttsProbability": 0.3379,
+        "bttsNoProbability": 0.6621,
+        "over25Probability": 0.7695,
+        "under25Probability": 0.2305,
+        "homeWinProbability": 0.0438,
         "drawProbability": 0.0467,
-        "awayWinProbability": 0.8927,
+        "awayWinProbability": 0.8926,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1248
+          "probability": 0.1247
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1221,8 +1275,8 @@
           "eloWinProb": 0.101
         },
         "matchFingerprint": "76_chapecoense_palmeiras_Tue 24-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-301F335F-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-6BB35FAE-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_76_4_Santos",
+      "id": "res_76_5_Santos",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Tue 24-Nov-2026",
@@ -1252,17 +1306,17 @@
         "homeExpectedGoals": 1.59,
         "awayExpectedGoals": 0.7,
         "totalExpectedGoals": 2.29,
-        "bttsProbability": 0.4078,
-        "bttsNoProbability": 0.5922,
-        "over25Probability": 0.4004,
-        "under25Probability": 0.5996,
-        "homeWinProbability": 0.6191,
-        "drawProbability": 0.2637,
-        "awayWinProbability": 0.2094,
+        "bttsProbability": 0.4083,
+        "bttsNoProbability": 0.5917,
+        "over25Probability": 0.4016,
+        "under25Probability": 0.5984,
+        "homeWinProbability": 0.6197,
+        "drawProbability": 0.2631,
+        "awayWinProbability": 0.2091,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1542
+          "probability": 0.1539
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1275,8 +1329,8 @@
           "eloWinProb": 0.694
         },
         "matchFingerprint": "76_santos_gremio_Tue 24-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-74F6DD8C-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-1B2D83A-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_76_5_BotafogoASF",
+      "id": "res_76_6_BotafogoASF",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Mon 23-Nov-2026",
@@ -1306,17 +1360,17 @@
         "homeExpectedGoals": 1.59,
         "awayExpectedGoals": 1.05,
         "totalExpectedGoals": 2.64,
-        "bttsProbability": 0.5234,
-        "bttsNoProbability": 0.4766,
-        "over25Probability": 0.4904,
-        "under25Probability": 0.5096,
-        "homeWinProbability": 0.4936,
-        "drawProbability": 0.2648,
-        "awayWinProbability": 0.3341,
+        "bttsProbability": 0.5241,
+        "bttsNoProbability": 0.4759,
+        "over25Probability": 0.4915,
+        "under25Probability": 0.5085,
+        "homeWinProbability": 0.4943,
+        "drawProbability": 0.2644,
+        "awayWinProbability": 0.3337,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1263
+          "probability": 0.1261
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1329,8 +1383,8 @@
           "eloWinProb": 0.496
         },
         "matchFingerprint": "76_botafogo asf_sao paulo_Mon 23-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-26919563-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-49EE4546-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_76_6_Internacional",
+      "id": "res_76_7_Internacional",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Mon 23-Nov-2026",
@@ -1359,18 +1413,18 @@
       "prediction": {
         "homeExpectedGoals": 2,
         "awayExpectedGoals": 1.03,
-        "totalExpectedGoals": 3.02,
-        "bttsProbability": 0.56,
-        "bttsNoProbability": 0.44,
-        "over25Probability": 0.5809,
-        "under25Probability": 0.4191,
-        "homeWinProbability": 0.5784,
-        "drawProbability": 0.2247,
-        "awayWinProbability": 0.2748,
+        "totalExpectedGoals": 3.03,
+        "bttsProbability": 0.5606,
+        "bttsNoProbability": 0.4394,
+        "over25Probability": 0.5822,
+        "under25Probability": 0.4178,
+        "homeWinProbability": 0.5791,
+        "drawProbability": 0.2242,
+        "awayWinProbability": 0.2744,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1057
+          "probability": 0.1054
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1383,8 +1437,8 @@
           "eloWinProb": 0.554
         },
         "matchFingerprint": "76_internacional_vitoria_Mon 23-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-76A7C371-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-35F3F773-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1449,7 @@
       }
     },
     {
-      "id": "res_76_7_RedBullBragantino",
+      "id": "res_76_8_RedBullBragantino",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1411,20 +1465,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.07,
+        "homeExpectedGoals": 2.08,
         "awayExpectedGoals": 0.91,
         "totalExpectedGoals": 2.99,
-        "bttsProbability": 0.5283,
-        "bttsNoProbability": 0.4717,
-        "over25Probability": 0.5723,
-        "under25Probability": 0.4277,
-        "homeWinProbability": 0.6438,
-        "drawProbability": 0.2135,
-        "awayWinProbability": 0.2166,
+        "bttsProbability": 0.5288,
+        "bttsNoProbability": 0.4712,
+        "over25Probability": 0.5737,
+        "under25Probability": 0.4263,
+        "homeWinProbability": 0.6445,
+        "drawProbability": 0.2129,
+        "awayWinProbability": 0.2162,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1085
+          "probability": 0.1084
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1437,8 +1491,8 @@
           "eloWinProb": 0.661
         },
         "matchFingerprint": "76_red bull bragantino_vasco da gama_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-7F120133-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-59440EDE-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_76_8_Fluminense",
+      "id": "res_76_9_Fluminense",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1465,20 +1519,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.77,
+        "homeExpectedGoals": 2.62,
         "awayExpectedGoals": 0.5,
-        "totalExpectedGoals": 3.27,
-        "bttsProbability": 0.3667,
-        "bttsNoProbability": 0.6333,
-        "over25Probability": 0.6265,
-        "under25Probability": 0.3735,
-        "homeWinProbability": 0.8285,
-        "drawProbability": 0.1177,
-        "awayWinProbability": 0.0901,
+        "totalExpectedGoals": 3.12,
+        "bttsProbability": 0.3661,
+        "bttsNoProbability": 0.6339,
+        "over25Probability": 0.598,
+        "under25Probability": 0.402,
+        "homeWinProbability": 0.8167,
+        "drawProbability": 0.1307,
+        "awayWinProbability": 0.0947,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1463
+          "probability": 0.1515
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1486,13 +1540,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1806,
+          "homeElo": 1803,
           "awayElo": 1610,
-          "eloWinProb": 0.818
+          "eloWinProb": 0.815
         },
         "matchFingerprint": "76_fluminense_mirassol_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-133C52F3-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-1852446B-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1557,7 @@
       }
     },
     {
-      "id": "res_76_9_CAParanaense",
+      "id": "res_76_10_CAParanaense",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1519,20 +1573,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 4.22,
+        "homeExpectedGoals": 4.23,
         "awayExpectedGoals": 0.63,
-        "totalExpectedGoals": 4.85,
-        "bttsProbability": 0.4331,
-        "bttsNoProbability": 0.5669,
-        "over25Probability": 0.7971,
-        "under25Probability": 0.2029,
-        "homeWinProbability": 0.8582,
-        "drawProbability": 0.0501,
-        "awayWinProbability": 0.0668,
+        "totalExpectedGoals": 4.86,
+        "bttsProbability": 0.4329,
+        "bttsNoProbability": 0.5671,
+        "over25Probability": 0.7974,
+        "under25Probability": 0.2026,
+        "homeWinProbability": 0.8581,
+        "drawProbability": 0.0497,
+        "awayWinProbability": 0.0667,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1031
+          "probability": 0.103
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1545,8 +1599,8 @@
           "eloWinProb": 0.843
         },
         "matchFingerprint": "76_ca paranaense_clube do remo_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-7B198834-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-52328C41-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_76_10_Chapecoense",
+      "id": "res_76_11_Chapecoense",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1573,34 +1627,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.02,
+        "homeExpectedGoals": 0.95,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.02,
-        "bttsProbability": 0.5952,
-        "bttsNoProbability": 0.4048,
-        "over25Probability": 0.8255,
-        "under25Probability": 0.1745,
-        "homeWinProbability": 0.0909,
-        "drawProbability": 0.0803,
-        "awayWinProbability": 0.8237,
+        "totalExpectedGoals": 4.95,
+        "bttsProbability": 0.5708,
+        "bttsNoProbability": 0.4292,
+        "over25Probability": 0.8196,
+        "under25Probability": 0.1804,
+        "homeWinProbability": 0.0839,
+        "drawProbability": 0.0764,
+        "awayWinProbability": 0.8333,
         "predictedScore": {
-          "home": 1,
+          "home": 0,
           "away": 3,
-          "probability": 0.0719
+          "probability": 0.0759
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
+        "overUnderConfidence": 51,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1464,
-          "awayElo": 1801,
-          "eloWinProb": 0.173
+          "awayElo": 1814,
+          "eloWinProb": 0.162
         },
         "matchFingerprint": "76_chapecoense_cruzeiro_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-5D94A884-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-46A3CE22-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_76_11_Bahia",
+      "id": "res_76_12_Bahia",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sat 21-Nov-2026",
@@ -1629,14 +1683,14 @@
       "prediction": {
         "homeExpectedGoals": 2.08,
         "awayExpectedGoals": 0.84,
-        "totalExpectedGoals": 2.92,
-        "bttsProbability": 0.5035,
-        "bttsNoProbability": 0.4965,
-        "over25Probability": 0.5574,
-        "under25Probability": 0.4426,
-        "homeWinProbability": 0.675,
-        "drawProbability": 0.2101,
-        "awayWinProbability": 0.1876,
+        "totalExpectedGoals": 2.93,
+        "bttsProbability": 0.5039,
+        "bttsNoProbability": 0.4961,
+        "over25Probability": 0.5588,
+        "under25Probability": 0.4412,
+        "homeWinProbability": 0.6757,
+        "drawProbability": 0.2095,
+        "awayWinProbability": 0.1872,
         "predictedScore": {
           "home": 2,
           "away": 0,
@@ -1653,8 +1707,8 @@
           "eloWinProb": 0.718
         },
         "matchFingerprint": "76_bahia_coritiba_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-1C73AE91-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-39BA1D81-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_76_12_Palmeiras",
+      "id": "res_76_13_Palmeiras",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Sat 21-Nov-2026",
@@ -1681,20 +1735,20 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.4,
+        "homeExpectedGoals": 1.41,
         "awayExpectedGoals": 1.34,
         "totalExpectedGoals": 2.75,
-        "bttsProbability": 0.5646,
-        "bttsNoProbability": 0.4354,
-        "over25Probability": 0.5177,
-        "under25Probability": 0.4823,
-        "homeWinProbability": 0.4305,
-        "drawProbability": 0.27,
-        "awayWinProbability": 0.3939,
+        "bttsProbability": 0.5654,
+        "bttsNoProbability": 0.4346,
+        "over25Probability": 0.5187,
+        "under25Probability": 0.4813,
+        "homeWinProbability": 0.4311,
+        "drawProbability": 0.2697,
+        "awayWinProbability": 0.3935,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1281
+          "probability": 0.128
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1707,8 +1761,8 @@
           "eloWinProb": 0.526
         },
         "matchFingerprint": "76_palmeiras_flamengo_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-74F75349-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-7786F042-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1719,11 +1773,11 @@
       }
     },
     {
-      "id": "res_76_13_SaoPaulo",
+      "id": "res_76_14_SaoPaulo",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Fri 20-Nov-2026",
-      "dateIso": "2026-11-27T12:00:00.000Z",
+      "dateIso": "2026-12-04T12:00:00.000Z",
       "daysAgo": 0,
       "time": "00:30",
       "homeTeam": "Sao Paulo",
@@ -1735,20 +1789,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.32,
+        "homeExpectedGoals": 1.33,
         "awayExpectedGoals": 1.15,
         "totalExpectedGoals": 2.48,
-        "bttsProbability": 0.5102,
-        "bttsNoProbability": 0.4898,
-        "over25Probability": 0.4506,
-        "under25Probability": 0.5494,
-        "homeWinProbability": 0.4093,
-        "drawProbability": 0.2856,
-        "awayWinProbability": 0.405,
+        "bttsProbability": 0.5108,
+        "bttsNoProbability": 0.4892,
+        "over25Probability": 0.4518,
+        "under25Probability": 0.5482,
+        "homeWinProbability": 0.4132,
+        "drawProbability": 0.2851,
+        "awayWinProbability": 0.4014,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1359
+          "probability": 0.1357
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1757,12 +1811,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1693,
-          "awayElo": 1806,
-          "eloWinProb": 0.431
+          "awayElo": 1803,
+          "eloWinProb": 0.436
         },
         "matchFingerprint": "76_sao paulo_fluminense_Fri 20-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-70103400-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-11DF39B2-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
@@ -1773,7 +1827,7 @@
       }
     },
     {
-      "id": "res_76_14_VascodaGama",
+      "id": "res_76_15_VascodaGama",
       "leagueId": "76",
       "leagueName": "Brazil Serie A",
       "dateRaw": "Thu 19-Nov-2026",
@@ -1789,20 +1843,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.92,
+        "homeExpectedGoals": 1.93,
         "awayExpectedGoals": 1.04,
         "totalExpectedGoals": 2.96,
-        "bttsProbability": 0.5565,
-        "bttsNoProbability": 0.4435,
-        "over25Probability": 0.5663,
-        "under25Probability": 0.4337,
-        "homeWinProbability": 0.6098,
-        "drawProbability": 0.2323,
-        "awayWinProbability": 0.2387,
+        "bttsProbability": 0.5571,
+        "bttsNoProbability": 0.4429,
+        "over25Probability": 0.5676,
+        "under25Probability": 0.4324,
+        "homeWinProbability": 0.6105,
+        "drawProbability": 0.2318,
+        "awayWinProbability": 0.2383,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1097
+          "probability": 0.1094
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1815,68 +1869,14 @@
           "eloWinProb": 0.679
         },
         "matchFingerprint": "76_vasco da gama_internacional_Thu 19-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-4F2D00C-2026-11-27",
+        "lockedAt": "2026-11-28T15:18:11.004Z",
+        "auditHash": "SHA256-IMMUTABLE-E980B26-2026-11-28",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": true,
         "overUnderHit": true,
         "bothHit": true,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_76_15_Vitoria",
-      "leagueId": "76",
-      "leagueName": "Brazil Serie A",
-      "dateRaw": "Thu 19-Nov-2026",
-      "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "22:30",
-      "homeTeam": "Vitoria",
-      "awayTeam": "Red Bull Bragantino",
-      "score": "2-1",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "totalGoals": 3,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 1.15,
-        "awayExpectedGoals": 0.85,
-        "totalExpectedGoals": 2,
-        "bttsProbability": 0.3987,
-        "bttsNoProbability": 0.6013,
-        "over25Probability": 0.3227,
-        "under25Probability": 0.6773,
-        "homeWinProbability": 0.4347,
-        "drawProbability": 0.3198,
-        "awayWinProbability": 0.3574,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.1479
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1630,
-          "awayElo": 1719,
-          "eloWinProb": 0.466
-        },
-        "matchFingerprint": "76_vitoria_red bull bragantino_Thu 19-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-27T16:25:47.239Z",
-        "auditHash": "SHA256-IMMUTABLE-7BDB5C9D-2026-11-27",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": false,
-        "bothHit": false,
         "exactScoreHit": false
       }
     }
@@ -1947,51 +1947,51 @@
     "Cruzeiro": {
       "pos": 3,
       "team": "Cruzeiro",
-      "p": 36,
+      "p": 37,
       "hw": 11,
       "hd": 4,
       "hl": 3,
       "hf": 32,
       "ha": 19,
-      "aw": 9,
+      "aw": 10,
       "ad": 2,
       "al": 7,
-      "af": 27,
+      "af": 28,
       "aa": 31,
-      "gd": 9,
-      "pts": 66,
-      "ppg": 1.83,
+      "gd": 10,
+      "pts": 69,
+      "ppg": 1.86,
       "form": "",
-      "ycF": 2.7,
-      "ycA": 1.7,
+      "ycF": 2.6,
+      "ycA": 1.6,
       "rcF": 0.2,
       "rcA": 0.2,
-      "psF": 54,
-      "psA": 46,
-      "cF": 4.7,
-      "cA": 6.2,
-      "stF": 5.7,
-      "stA": 5.3,
-      "sntF": 4.8,
-      "sntA": 6.3
+      "psF": 53,
+      "psA": 47,
+      "cF": 4.6,
+      "cA": 5.9,
+      "stF": 5.5,
+      "stA": 5.1,
+      "sntF": 4.7,
+      "sntA": 6.1
     },
     "Fluminense": {
       "pos": 4,
       "team": "Fluminense",
-      "p": 36,
+      "p": 37,
       "hw": 13,
       "hd": 3,
-      "hl": 2,
+      "hl": 3,
       "hf": 32,
-      "ha": 17,
+      "ha": 18,
       "aw": 5,
       "ad": 6,
       "al": 7,
       "af": 25,
       "aa": 25,
-      "gd": 15,
+      "gd": 14,
       "pts": 63,
-      "ppg": 1.75,
+      "ppg": 1.7,
       "form": "",
       "ycF": 2.2,
       "ycA": 2.2,
@@ -2517,19 +2517,19 @@
     "confusionMatrix": {
       "btts": {
         "predictedYesActualYes": 5,
-        "predictedYesActualNo": 3,
-        "predictedNoActualYes": 4,
+        "predictedYesActualNo": 4,
+        "predictedNoActualYes": 3,
         "predictedNoActualNo": 3
       },
       "overUnder": {
         "predictedOverActualOver": 6,
-        "predictedOverActualUnder": 5,
-        "predictedUnderActualOver": 1,
+        "predictedOverActualUnder": 6,
+        "predictedUnderActualOver": 0,
         "predictedUnderActualUnder": 3
       }
     },
-    "logLoss": 0.6367,
-    "brierScore": 0.2242,
+    "logLoss": 0.6492,
+    "brierScore": 0.2297,
     "simulatedRoi": 8.2
   },
   "parameters": {
