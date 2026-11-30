@@ -1,322 +1,180 @@
 {
   "leagueId": "38",
   "leagueName": "Swiss Super League",
-  "timestamp": "2026-11-29T15:20:31.900Z",
+  "timestamp": "2026-11-30T18:49:17.334Z",
   "fixtures": [
     {
-      "id": "fix_38_1_FCSion",
+      "id": "fix_38_1_FCVaduz",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
-      "dateRaw": "Sun 29/11",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "15:30",
-      "homeTeam": "FC Sion",
+      "dateRaw": "Sat 05/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "17:00",
+      "homeTeam": "FC Vaduz",
       "awayTeam": "Young Boys",
       "odds": {
-        "home": 2.47,
-        "draw": 3.85,
-        "away": 2.61
+        "home": 4.6,
+        "draw": 4.92,
+        "away": 1.58
       },
       "prediction": {
-        "homeExpectedGoals": 1.81,
-        "awayExpectedGoals": 2.18,
-        "totalExpectedGoals": 3.99,
-        "bttsProbability": 0.7436,
-        "bttsNoProbability": 0.2564,
-        "over25Probability": 0.7574,
-        "under25Probability": 0.2426,
-        "homeWinProbability": 0.4019,
-        "drawProbability": 0.2131,
-        "awayWinProbability": 0.458,
+        "homeExpectedGoals": 1.22,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 5.22,
+        "bttsProbability": 0.6575,
+        "bttsNoProbability": 0.3425,
+        "over25Probability": 0.8416,
+        "under25Probability": 0.1584,
+        "homeWinProbability": 0.1312,
+        "drawProbability": 0.0912,
+        "awayWinProbability": 0.7763,
         "predictedScore": {
           "home": 1,
-          "away": 2,
-          "probability": 0.0797
+          "away": 3,
+          "probability": 0.0704
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderConfidence": 55,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1798,
-          "awayElo": 1827,
-          "eloWinProb": 0.552
+          "homeElo": 1600,
+          "awayElo": 1850,
+          "eloWinProb": 0.256
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.81,
-        "awayExpectedGoals": 2.18,
-        "totalExpectedGoals": 3.99,
-        "bttsProbability": 0.7436,
-        "bttsNoProbability": 0.2564,
-        "over25Probability": 0.7574,
-        "under25Probability": 0.2426,
-        "homeWinProbability": 0.4019,
-        "drawProbability": 0.2131,
-        "awayWinProbability": 0.458,
+        "homeExpectedGoals": 1.22,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 5.22,
+        "bttsProbability": 0.6575,
+        "bttsNoProbability": 0.3425,
+        "over25Probability": 0.8416,
+        "under25Probability": 0.1584,
+        "homeWinProbability": 0.1312,
+        "drawProbability": 0.0912,
+        "awayWinProbability": 0.7763,
         "predictedScore": {
           "home": 1,
-          "away": 2,
-          "probability": 0.0797
+          "away": 3,
+          "probability": 0.0704
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderConfidence": 55,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1798,
-          "awayElo": 1827,
-          "eloWinProb": 0.552
+          "homeElo": 1600,
+          "awayElo": 1850,
+          "eloWinProb": 0.256
         }
       },
-      "confidenceScore": 76
+      "confidenceScore": 84
     },
     {
       "id": "fix_38_2_Thun",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
-      "dateRaw": "Sun 29/11",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "15:30",
-      "homeTeam": "Thun",
-      "awayTeam": "St Gallen",
-      "odds": {
-        "home": 3.22,
-        "draw": 3.96,
-        "away": 2.06
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 3.45,
-        "totalExpectedGoals": 4.71,
-        "bttsProbability": 0.6792,
-        "bttsNoProbability": 0.3208,
-        "over25Probability": 0.824,
-        "under25Probability": 0.176,
-        "homeWinProbability": 0.211,
-        "drawProbability": 0.123,
-        "awayWinProbability": 0.6929,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0776
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1603,
-          "awayElo": 1721,
-          "eloWinProb": 0.424
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 3.45,
-        "totalExpectedGoals": 4.71,
-        "bttsProbability": 0.6792,
-        "bttsNoProbability": 0.3208,
-        "over25Probability": 0.824,
-        "under25Probability": 0.176,
-        "homeWinProbability": 0.211,
-        "drawProbability": 0.123,
-        "awayWinProbability": 0.6929,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0776
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1603,
-          "awayElo": 1721,
-          "eloWinProb": 0.424
-        }
-      },
-      "confidenceScore": 82
-    },
-    {
-      "id": "fix_38_3_FCVaduz",
-      "leagueId": "38",
-      "leagueName": "Swiss Super League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
-      "time": "17:00",
-      "homeTeam": "FC Vaduz",
-      "awayTeam": "Young Boys",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.46,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.46,
-        "bttsProbability": 0.7158,
-        "bttsNoProbability": 0.2842,
-        "over25Probability": 0.8578,
-        "under25Probability": 0.1422,
-        "homeWinProbability": 0.1549,
-        "drawProbability": 0.1028,
-        "awayWinProbability": 0.745,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0662
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 57,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1600,
-          "awayElo": 1827,
-          "eloWinProb": 0.282
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.46,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.46,
-        "bttsProbability": 0.7158,
-        "bttsNoProbability": 0.2842,
-        "over25Probability": 0.8578,
-        "under25Probability": 0.1422,
-        "homeWinProbability": 0.1549,
-        "drawProbability": 0.1028,
-        "awayWinProbability": 0.745,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0662
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 57,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1600,
-          "awayElo": 1827,
-          "eloWinProb": 0.282
-        }
-      },
-      "confidenceScore": 86
-    },
-    {
-      "id": "fix_38_4_Thun",
-      "leagueId": "38",
-      "leagueName": "Swiss Super League",
-      "dateRaw": "Sat 05/12",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "17:00",
       "homeTeam": "Thun",
       "awayTeam": "FC Luzern",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.52,
+        "draw": 3.91,
+        "away": 2.53
       },
       "prediction": {
-        "homeExpectedGoals": 1.63,
-        "awayExpectedGoals": 2.44,
-        "totalExpectedGoals": 4.06,
-        "bttsProbability": 0.7344,
-        "bttsNoProbability": 0.2656,
-        "over25Probability": 0.7672,
-        "under25Probability": 0.2328,
-        "homeWinProbability": 0.3462,
-        "drawProbability": 0.1995,
-        "awayWinProbability": 0.5215,
+        "homeExpectedGoals": 1.9,
+        "awayExpectedGoals": 2.03,
+        "totalExpectedGoals": 3.93,
+        "bttsProbability": 0.7411,
+        "bttsNoProbability": 0.2589,
+        "over25Probability": 0.7488,
+        "under25Probability": 0.2512,
+        "homeWinProbability": 0.4373,
+        "drawProbability": 0.2179,
+        "awayWinProbability": 0.4198,
         "predictedScore": {
           "home": 1,
-          "away": 2,
-          "probability": 0.083
+          "away": 1,
+          "probability": 0.0805
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 43,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1603,
+          "homeElo": 1633,
           "awayElo": 1649,
-          "eloWinProb": 0.527
+          "eloWinProb": 0.57
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.63,
-        "awayExpectedGoals": 2.44,
-        "totalExpectedGoals": 4.06,
-        "bttsProbability": 0.7344,
-        "bttsNoProbability": 0.2656,
-        "over25Probability": 0.7672,
-        "under25Probability": 0.2328,
-        "homeWinProbability": 0.3462,
-        "drawProbability": 0.1995,
-        "awayWinProbability": 0.5215,
+        "homeExpectedGoals": 1.9,
+        "awayExpectedGoals": 2.03,
+        "totalExpectedGoals": 3.93,
+        "bttsProbability": 0.7411,
+        "bttsNoProbability": 0.2589,
+        "over25Probability": 0.7488,
+        "under25Probability": 0.2512,
+        "homeWinProbability": 0.4373,
+        "drawProbability": 0.2179,
+        "awayWinProbability": 0.4198,
         "predictedScore": {
           "home": 1,
-          "away": 2,
-          "probability": 0.083
+          "away": 1,
+          "probability": 0.0805
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 43,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1603,
+          "homeElo": 1633,
           "awayElo": 1649,
-          "eloWinProb": 0.527
+          "eloWinProb": 0.57
         }
       },
-      "confidenceScore": 77
+      "confidenceScore": 75
     },
     {
-      "id": "fix_38_5_FCZurich",
+      "id": "fix_38_3_FCZurich",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "19:30",
       "homeTeam": "FC Zurich",
       "awayTeam": "FC Lugano",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 3.68,
+        "draw": 4.24,
+        "away": 1.84
       },
       "prediction": {
-        "homeExpectedGoals": 1.72,
-        "awayExpectedGoals": 3.62,
-        "totalExpectedGoals": 5.34,
-        "bttsProbability": 0.7737,
-        "bttsNoProbability": 0.2263,
-        "over25Probability": 0.8689,
-        "under25Probability": 0.1311,
-        "homeWinProbability": 0.2084,
-        "drawProbability": 0.133,
-        "awayWinProbability": 0.6843,
+        "homeExpectedGoals": 1.73,
+        "awayExpectedGoals": 3.68,
+        "totalExpectedGoals": 5.41,
+        "bttsProbability": 0.7758,
+        "bttsNoProbability": 0.2242,
+        "over25Probability": 0.8714,
+        "under25Probability": 0.1286,
+        "homeWinProbability": 0.207,
+        "drawProbability": 0.1306,
+        "awayWinProbability": 0.6856,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0653
+          "probability": 0.0642
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 44,
@@ -330,20 +188,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.72,
-        "awayExpectedGoals": 3.62,
-        "totalExpectedGoals": 5.34,
-        "bttsProbability": 0.7737,
-        "bttsNoProbability": 0.2263,
-        "over25Probability": 0.8689,
-        "under25Probability": 0.1311,
-        "homeWinProbability": 0.2084,
-        "drawProbability": 0.133,
-        "awayWinProbability": 0.6843,
+        "homeExpectedGoals": 1.73,
+        "awayExpectedGoals": 3.68,
+        "totalExpectedGoals": 5.41,
+        "bttsProbability": 0.7758,
+        "bttsNoProbability": 0.2242,
+        "over25Probability": 0.8714,
+        "under25Probability": 0.1286,
+        "homeWinProbability": 0.207,
+        "drawProbability": 0.1306,
+        "awayWinProbability": 0.6856,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0653
+          "probability": 0.0642
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 44,
@@ -359,12 +217,12 @@
       "confidenceScore": 87
     },
     {
-      "id": "fix_38_6_Basel",
+      "id": "fix_38_4_Basel",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "13:00",
       "homeTeam": "Basel",
       "awayTeam": "Servette FC",
@@ -374,20 +232,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1,
-        "awayExpectedGoals": 1.45,
-        "totalExpectedGoals": 2.45,
-        "bttsProbability": 0.4918,
-        "bttsNoProbability": 0.5082,
-        "over25Probability": 0.4438,
-        "under25Probability": 0.5562,
-        "homeWinProbability": 0.3496,
-        "drawProbability": 0.2797,
-        "awayWinProbability": 0.4685,
+        "homeExpectedGoals": 1.01,
+        "awayExpectedGoals": 1.48,
+        "totalExpectedGoals": 2.49,
+        "bttsProbability": 0.4977,
+        "bttsNoProbability": 0.5023,
+        "over25Probability": 0.4533,
+        "under25Probability": 0.5467,
+        "homeWinProbability": 0.3449,
+        "drawProbability": 0.2762,
+        "awayWinProbability": 0.4755,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1326
+          "probability": 0.1312
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -395,26 +253,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1626,
+          "homeElo": 1622,
           "awayElo": 1671,
-          "eloWinProb": 0.529
+          "eloWinProb": 0.523
         }
       },
       "pred": {
-        "homeExpectedGoals": 1,
-        "awayExpectedGoals": 1.45,
-        "totalExpectedGoals": 2.45,
-        "bttsProbability": 0.4918,
-        "bttsNoProbability": 0.5082,
-        "over25Probability": 0.4438,
-        "under25Probability": 0.5562,
-        "homeWinProbability": 0.3496,
-        "drawProbability": 0.2797,
-        "awayWinProbability": 0.4685,
+        "homeExpectedGoals": 1.01,
+        "awayExpectedGoals": 1.48,
+        "totalExpectedGoals": 2.49,
+        "bttsProbability": 0.4977,
+        "bttsNoProbability": 0.5023,
+        "over25Probability": 0.4533,
+        "under25Probability": 0.5467,
+        "homeWinProbability": 0.3449,
+        "drawProbability": 0.2762,
+        "awayWinProbability": 0.4755,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1326
+          "probability": 0.1312
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -422,20 +280,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1626,
+          "homeElo": 1622,
           "awayElo": 1671,
-          "eloWinProb": 0.529
+          "eloWinProb": 0.523
         }
       },
-      "confidenceScore": 56
+      "confidenceScore": 55
     },
     {
-      "id": "fix_38_7_LausanneSports",
+      "id": "fix_38_5_LausanneSports",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "15:30",
       "homeTeam": "Lausanne Sports",
       "awayTeam": "FC Sion",
@@ -445,16 +303,16 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.03,
+        "homeExpectedGoals": 1.05,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.03,
-        "bttsProbability": 0.6002,
-        "bttsNoProbability": 0.3998,
-        "over25Probability": 0.8268,
-        "under25Probability": 0.1732,
-        "homeWinProbability": 0.1248,
-        "drawProbability": 0.0811,
-        "awayWinProbability": 0.7892,
+        "totalExpectedGoals": 5.05,
+        "bttsProbability": 0.6054,
+        "bttsNoProbability": 0.3946,
+        "over25Probability": 0.8281,
+        "under25Probability": 0.1719,
+        "homeWinProbability": 0.1268,
+        "drawProbability": 0.0819,
+        "awayWinProbability": 0.7867,
         "predictedScore": {
           "home": 1,
           "away": 3,
@@ -467,21 +325,21 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1558,
-          "awayElo": 1798,
-          "eloWinProb": 0.267
+          "awayElo": 1795,
+          "eloWinProb": 0.271
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.03,
+        "homeExpectedGoals": 1.05,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.03,
-        "bttsProbability": 0.6002,
-        "bttsNoProbability": 0.3998,
-        "over25Probability": 0.8268,
-        "under25Probability": 0.1732,
-        "homeWinProbability": 0.1248,
-        "drawProbability": 0.0811,
-        "awayWinProbability": 0.7892,
+        "totalExpectedGoals": 5.05,
+        "bttsProbability": 0.6054,
+        "bttsNoProbability": 0.3946,
+        "over25Probability": 0.8281,
+        "under25Probability": 0.1719,
+        "homeWinProbability": 0.1268,
+        "drawProbability": 0.0819,
+        "awayWinProbability": 0.7867,
         "predictedScore": {
           "home": 1,
           "away": 3,
@@ -494,19 +352,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1558,
-          "awayElo": 1798,
-          "eloWinProb": 0.267
+          "awayElo": 1795,
+          "eloWinProb": 0.271
         }
       },
       "confidenceScore": 83
     },
     {
-      "id": "fix_38_8_StGallen",
+      "id": "fix_38_6_StGallen",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "15:30",
       "homeTeam": "St Gallen",
       "awayTeam": "Grasshopper Club",
@@ -516,20 +374,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.95,
-        "awayExpectedGoals": 0.81,
+        "homeExpectedGoals": 3.93,
+        "awayExpectedGoals": 0.83,
         "totalExpectedGoals": 4.76,
-        "bttsProbability": 0.5179,
-        "bttsNoProbability": 0.4821,
-        "over25Probability": 0.8052,
-        "under25Probability": 0.1948,
-        "homeWinProbability": 0.8146,
-        "drawProbability": 0.0705,
-        "awayWinProbability": 0.1082,
+        "bttsProbability": 0.5268,
+        "bttsNoProbability": 0.4732,
+        "over25Probability": 0.8064,
+        "under25Probability": 0.1936,
+        "homeWinProbability": 0.8104,
+        "drawProbability": 0.0725,
+        "awayWinProbability": 0.1117,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.0882
+          "probability": 0.0868
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -537,26 +395,26 @@
         "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1721,
+          "homeElo": 1715,
           "awayElo": 1593,
-          "eloWinProb": 0.752
+          "eloWinProb": 0.746
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.95,
-        "awayExpectedGoals": 0.81,
+        "homeExpectedGoals": 3.93,
+        "awayExpectedGoals": 0.83,
         "totalExpectedGoals": 4.76,
-        "bttsProbability": 0.5179,
-        "bttsNoProbability": 0.4821,
-        "over25Probability": 0.8052,
-        "under25Probability": 0.1948,
-        "homeWinProbability": 0.8146,
-        "drawProbability": 0.0705,
-        "awayWinProbability": 0.1082,
+        "bttsProbability": 0.5268,
+        "bttsNoProbability": 0.4732,
+        "over25Probability": 0.8064,
+        "under25Probability": 0.1936,
+        "homeWinProbability": 0.8104,
+        "drawProbability": 0.0725,
+        "awayWinProbability": 0.1117,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.0882
+          "probability": 0.0868
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -564,20 +422,20 @@
         "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1721,
+          "homeElo": 1715,
           "awayElo": 1593,
-          "eloWinProb": 0.752
+          "eloWinProb": 0.746
         }
       },
       "confidenceScore": 81
     },
     {
-      "id": "fix_38_9_FCZurich",
+      "id": "fix_38_7_FCZurich",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "17:00",
       "homeTeam": "FC Zurich",
       "awayTeam": "Grasshopper Club",
@@ -587,25 +445,25 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.39,
-        "awayExpectedGoals": 0.87,
-        "totalExpectedGoals": 4.26,
-        "bttsProbability": 0.5501,
-        "bttsNoProbability": 0.4499,
-        "over25Probability": 0.7751,
-        "under25Probability": 0.2249,
+        "homeExpectedGoals": 3.43,
+        "awayExpectedGoals": 0.88,
+        "totalExpectedGoals": 4.31,
+        "bttsProbability": 0.5555,
+        "bttsNoProbability": 0.4445,
+        "over25Probability": 0.7801,
+        "under25Probability": 0.2199,
         "homeWinProbability": 0.7901,
-        "drawProbability": 0.1032,
+        "drawProbability": 0.102,
         "awayWinProbability": 0.1279,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.0918
+          "probability": 0.0901
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 44,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1708,
@@ -614,25 +472,25 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.39,
-        "awayExpectedGoals": 0.87,
-        "totalExpectedGoals": 4.26,
-        "bttsProbability": 0.5501,
-        "bttsNoProbability": 0.4499,
-        "over25Probability": 0.7751,
-        "under25Probability": 0.2249,
+        "homeExpectedGoals": 3.43,
+        "awayExpectedGoals": 0.88,
+        "totalExpectedGoals": 4.31,
+        "bttsProbability": 0.5555,
+        "bttsNoProbability": 0.4445,
+        "over25Probability": 0.7801,
+        "under25Probability": 0.2199,
         "homeWinProbability": 0.7901,
-        "drawProbability": 0.1032,
+        "drawProbability": 0.102,
         "awayWinProbability": 0.1279,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.0918
+          "probability": 0.0901
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 44,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1708,
@@ -643,12 +501,12 @@
       "confidenceScore": 78
     },
     {
-      "id": "fix_38_10_StGallen",
+      "id": "fix_38_8_StGallen",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "17:00",
       "homeTeam": "St Gallen",
       "awayTeam": "FC Vaduz",
@@ -658,20 +516,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 4.33,
-        "awayExpectedGoals": 1.21,
-        "totalExpectedGoals": 5.55,
-        "bttsProbability": 0.6432,
-        "bttsNoProbability": 0.3568,
-        "over25Probability": 0.8409,
-        "under25Probability": 0.1591,
-        "homeWinProbability": 0.7805,
-        "drawProbability": 0.076,
-        "awayWinProbability": 0.1223,
+        "homeExpectedGoals": 4.31,
+        "awayExpectedGoals": 1.24,
+        "totalExpectedGoals": 5.56,
+        "bttsProbability": 0.6523,
+        "bttsNoProbability": 0.3477,
+        "over25Probability": 0.8431,
+        "under25Probability": 0.1569,
+        "homeWinProbability": 0.7756,
+        "drawProbability": 0.0783,
+        "awayWinProbability": 0.1266,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0695
+          "probability": 0.0692
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -679,26 +537,26 @@
         "overUnderConfidence": 55,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1721,
+          "homeElo": 1715,
           "awayElo": 1600,
-          "eloWinProb": 0.745
+          "eloWinProb": 0.738
         }
       },
       "pred": {
-        "homeExpectedGoals": 4.33,
-        "awayExpectedGoals": 1.21,
-        "totalExpectedGoals": 5.55,
-        "bttsProbability": 0.6432,
-        "bttsNoProbability": 0.3568,
-        "over25Probability": 0.8409,
-        "under25Probability": 0.1591,
-        "homeWinProbability": 0.7805,
-        "drawProbability": 0.076,
-        "awayWinProbability": 0.1223,
+        "homeExpectedGoals": 4.31,
+        "awayExpectedGoals": 1.24,
+        "totalExpectedGoals": 5.56,
+        "bttsProbability": 0.6523,
+        "bttsNoProbability": 0.3477,
+        "over25Probability": 0.8431,
+        "under25Probability": 0.1569,
+        "homeWinProbability": 0.7756,
+        "drawProbability": 0.0783,
+        "awayWinProbability": 0.1266,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0695
+          "probability": 0.0692
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -706,20 +564,20 @@
         "overUnderConfidence": 55,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1721,
+          "homeElo": 1715,
           "awayElo": 1600,
-          "eloWinProb": 0.745
+          "eloWinProb": 0.738
         }
       },
       "confidenceScore": 84
     },
     {
-      "id": "fix_38_11_YoungBoys",
+      "id": "fix_38_9_YoungBoys",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "19:30",
       "homeTeam": "Young Boys",
       "awayTeam": "Lausanne Sports",
@@ -729,20 +587,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.98,
+        "homeExpectedGoals": 3.1,
         "awayExpectedGoals": 0.36,
-        "totalExpectedGoals": 3.34,
-        "bttsProbability": 0.2883,
-        "bttsNoProbability": 0.7117,
-        "over25Probability": 0.6373,
-        "under25Probability": 0.3627,
-        "homeWinProbability": 0.8747,
-        "drawProbability": 0.0901,
-        "awayWinProbability": 0.0594,
+        "totalExpectedGoals": 3.46,
+        "bttsProbability": 0.2845,
+        "bttsNoProbability": 0.7155,
+        "over25Probability": 0.6575,
+        "under25Probability": 0.3425,
+        "homeWinProbability": 0.8853,
+        "drawProbability": 0.0813,
+        "awayWinProbability": 0.0526,
         "predictedScore": {
-          "home": 2,
+          "home": 3,
           "away": 0,
-          "probability": 0.1569
+          "probability": 0.1565
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -750,26 +608,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1827,
+          "homeElo": 1850,
           "awayElo": 1558,
-          "eloWinProb": 0.872
+          "eloWinProb": 0.886
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.98,
+        "homeExpectedGoals": 3.1,
         "awayExpectedGoals": 0.36,
-        "totalExpectedGoals": 3.34,
-        "bttsProbability": 0.2883,
-        "bttsNoProbability": 0.7117,
-        "over25Probability": 0.6373,
-        "under25Probability": 0.3627,
-        "homeWinProbability": 0.8747,
-        "drawProbability": 0.0901,
-        "awayWinProbability": 0.0594,
+        "totalExpectedGoals": 3.46,
+        "bttsProbability": 0.2845,
+        "bttsNoProbability": 0.7155,
+        "over25Probability": 0.6575,
+        "under25Probability": 0.3425,
+        "homeWinProbability": 0.8853,
+        "drawProbability": 0.0813,
+        "awayWinProbability": 0.0526,
         "predictedScore": {
-          "home": 2,
+          "home": 3,
           "away": 0,
-          "probability": 0.1569
+          "probability": 0.1565
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -777,20 +635,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1827,
+          "homeElo": 1850,
           "awayElo": 1558,
-          "eloWinProb": 0.872
+          "eloWinProb": 0.886
         }
       },
-      "confidenceScore": 71
+      "confidenceScore": 72
     },
     {
-      "id": "fix_38_12_FCLuzern",
+      "id": "fix_38_10_FCLuzern",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 13/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "13:00",
       "homeTeam": "FC Luzern",
       "awayTeam": "Servette FC",
@@ -800,20 +658,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.26,
-        "awayExpectedGoals": 1.58,
-        "totalExpectedGoals": 3.84,
-        "bttsProbability": 0.7144,
-        "bttsNoProbability": 0.2856,
-        "over25Probability": 0.7356,
-        "under25Probability": 0.2644,
-        "homeWinProbability": 0.5368,
-        "drawProbability": 0.2101,
-        "awayWinProbability": 0.3249,
+        "homeExpectedGoals": 2.28,
+        "awayExpectedGoals": 1.61,
+        "totalExpectedGoals": 3.89,
+        "bttsProbability": 0.7208,
+        "bttsNoProbability": 0.2792,
+        "over25Probability": 0.7432,
+        "under25Probability": 0.2568,
+        "homeWinProbability": 0.5365,
+        "drawProbability": 0.2087,
+        "awayWinProbability": 0.326,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0866
+          "probability": 0.0855
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -827,20 +685,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.26,
-        "awayExpectedGoals": 1.58,
-        "totalExpectedGoals": 3.84,
-        "bttsProbability": 0.7144,
-        "bttsNoProbability": 0.2856,
-        "over25Probability": 0.7356,
-        "under25Probability": 0.2644,
-        "homeWinProbability": 0.5368,
-        "drawProbability": 0.2101,
-        "awayWinProbability": 0.3249,
+        "homeExpectedGoals": 2.28,
+        "awayExpectedGoals": 1.61,
+        "totalExpectedGoals": 3.89,
+        "bttsProbability": 0.7208,
+        "bttsNoProbability": 0.2792,
+        "over25Probability": 0.7432,
+        "under25Probability": 0.2568,
+        "homeWinProbability": 0.5365,
+        "drawProbability": 0.2087,
+        "awayWinProbability": 0.326,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0866
+          "probability": 0.0855
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -856,12 +714,12 @@
       "confidenceScore": 74
     },
     {
-      "id": "fix_38_13_FCLugano",
+      "id": "fix_38_11_FCLugano",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 13/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "15:30",
       "homeTeam": "FC Lugano",
       "awayTeam": "Thun",
@@ -872,67 +730,67 @@
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.85,
-        "totalExpectedGoals": 5.35,
-        "bttsProbability": 0.516,
-        "bttsNoProbability": 0.484,
-        "over25Probability": 0.815,
-        "under25Probability": 0.185,
-        "homeWinProbability": 0.8542,
-        "drawProbability": 0.0517,
-        "awayWinProbability": 0.0559,
+        "awayExpectedGoals": 0.9,
+        "totalExpectedGoals": 5.4,
+        "bttsProbability": 0.5364,
+        "bttsNoProbability": 0.4636,
+        "over25Probability": 0.8186,
+        "under25Probability": 0.1814,
+        "homeWinProbability": 0.8441,
+        "drawProbability": 0.0543,
+        "awayWinProbability": 0.0643,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0815
+          "probability": 0.0772
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 50,
+        "overUnderConfidence": 51,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1892,
-          "awayElo": 1603,
-          "eloWinProb": 0.885
+          "awayElo": 1633,
+          "eloWinProb": 0.866
         }
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.85,
-        "totalExpectedGoals": 5.35,
-        "bttsProbability": 0.516,
-        "bttsNoProbability": 0.484,
-        "over25Probability": 0.815,
-        "under25Probability": 0.185,
-        "homeWinProbability": 0.8542,
-        "drawProbability": 0.0517,
-        "awayWinProbability": 0.0559,
+        "awayExpectedGoals": 0.9,
+        "totalExpectedGoals": 5.4,
+        "bttsProbability": 0.5364,
+        "bttsNoProbability": 0.4636,
+        "over25Probability": 0.8186,
+        "under25Probability": 0.1814,
+        "homeWinProbability": 0.8441,
+        "drawProbability": 0.0543,
+        "awayWinProbability": 0.0643,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0815
+          "probability": 0.0772
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 50,
+        "overUnderConfidence": 51,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1892,
-          "awayElo": 1603,
-          "eloWinProb": 0.885
+          "awayElo": 1633,
+          "eloWinProb": 0.866
         }
       },
       "confidenceScore": 82
     },
     {
-      "id": "fix_38_14_FCSion",
+      "id": "fix_38_12_FCSion",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 13/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "15:30",
       "homeTeam": "FC Sion",
       "awayTeam": "Basel",
@@ -942,68 +800,68 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.23,
-        "awayExpectedGoals": 0.86,
-        "totalExpectedGoals": 4.09,
-        "bttsProbability": 0.5469,
-        "bttsNoProbability": 0.4531,
-        "over25Probability": 0.7571,
-        "under25Probability": 0.2429,
-        "homeWinProbability": 0.8035,
-        "drawProbability": 0.1132,
-        "awayWinProbability": 0.1115,
+        "homeExpectedGoals": 2.86,
+        "awayExpectedGoals": 0.87,
+        "totalExpectedGoals": 3.73,
+        "bttsProbability": 0.5473,
+        "bttsNoProbability": 0.4527,
+        "over25Probability": 0.7109,
+        "under25Probability": 0.2891,
+        "homeWinProbability": 0.7785,
+        "drawProbability": 0.1403,
+        "awayWinProbability": 0.1244,
         "predictedScore": {
-          "home": 3,
+          "home": 2,
           "away": 0,
-          "probability": 0.094
+          "probability": 0.0978
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1798,
-          "awayElo": 1626,
-          "eloWinProb": 0.796
+          "homeElo": 1795,
+          "awayElo": 1622,
+          "eloWinProb": 0.797
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.23,
-        "awayExpectedGoals": 0.86,
-        "totalExpectedGoals": 4.09,
-        "bttsProbability": 0.5469,
-        "bttsNoProbability": 0.4531,
-        "over25Probability": 0.7571,
-        "under25Probability": 0.2429,
-        "homeWinProbability": 0.8035,
-        "drawProbability": 0.1132,
-        "awayWinProbability": 0.1115,
+        "homeExpectedGoals": 2.86,
+        "awayExpectedGoals": 0.87,
+        "totalExpectedGoals": 3.73,
+        "bttsProbability": 0.5473,
+        "bttsNoProbability": 0.4527,
+        "over25Probability": 0.7109,
+        "under25Probability": 0.2891,
+        "homeWinProbability": 0.7785,
+        "drawProbability": 0.1403,
+        "awayWinProbability": 0.1244,
         "predictedScore": {
-          "home": 3,
+          "home": 2,
           "away": 0,
-          "probability": 0.094
+          "probability": 0.0978
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1798,
-          "awayElo": 1626,
-          "eloWinProb": 0.796
+          "homeElo": 1795,
+          "awayElo": 1622,
+          "eloWinProb": 0.797
         }
       },
-      "confidenceScore": 76
+      "confidenceScore": 71
     },
     {
-      "id": "fix_38_15_GrasshopperClub",
+      "id": "fix_38_13_GrasshopperClub",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "17:00",
       "homeTeam": "Grasshopper Club",
       "awayTeam": "FC Luzern",
@@ -1013,20 +871,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.5,
-        "awayExpectedGoals": 1.56,
-        "totalExpectedGoals": 3.06,
-        "bttsProbability": 0.6198,
-        "bttsNoProbability": 0.3802,
-        "over25Probability": 0.5896,
-        "under25Probability": 0.4104,
-        "homeWinProbability": 0.4139,
-        "drawProbability": 0.2534,
-        "awayWinProbability": 0.4212,
+        "homeExpectedGoals": 1.52,
+        "awayExpectedGoals": 1.58,
+        "totalExpectedGoals": 3.1,
+        "bttsProbability": 0.6266,
+        "bttsNoProbability": 0.3734,
+        "over25Probability": 0.5985,
+        "under25Probability": 0.4015,
+        "homeWinProbability": 0.4133,
+        "drawProbability": 0.2513,
+        "awayWinProbability": 0.4231,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1163
+          "probability": 0.1146
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1040,20 +898,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.5,
-        "awayExpectedGoals": 1.56,
-        "totalExpectedGoals": 3.06,
-        "bttsProbability": 0.6198,
-        "bttsNoProbability": 0.3802,
-        "over25Probability": 0.5896,
-        "under25Probability": 0.4104,
-        "homeWinProbability": 0.4139,
-        "drawProbability": 0.2534,
-        "awayWinProbability": 0.4212,
+        "homeExpectedGoals": 1.52,
+        "awayExpectedGoals": 1.58,
+        "totalExpectedGoals": 3.1,
+        "bttsProbability": 0.6266,
+        "bttsNoProbability": 0.3734,
+        "over25Probability": 0.5985,
+        "under25Probability": 0.4015,
+        "homeWinProbability": 0.4133,
+        "drawProbability": 0.2513,
+        "awayWinProbability": 0.4231,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1163
+          "probability": 0.1146
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1066,16 +924,266 @@
           "eloWinProb": 0.513
         }
       },
-      "confidenceScore": 62
+      "confidenceScore": 63
+    },
+    {
+      "id": "fix_38_14_LausanneSports",
+      "leagueId": "38",
+      "leagueName": "Swiss Super League",
+      "dateRaw": "Sat 19/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "17:00",
+      "homeTeam": "Lausanne Sports",
+      "awayTeam": "St Gallen",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.41,
+        "awayExpectedGoals": 2.62,
+        "totalExpectedGoals": 4.03,
+        "bttsProbability": 0.7009,
+        "bttsNoProbability": 0.2991,
+        "over25Probability": 0.761,
+        "under25Probability": 0.239,
+        "homeWinProbability": 0.2507,
+        "drawProbability": 0.1835,
+        "awayWinProbability": 0.6263,
+        "predictedScore": {
+          "home": 1,
+          "away": 2,
+          "probability": 0.0859
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 42,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1558,
+          "awayElo": 1715,
+          "eloWinProb": 0.371
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.41,
+        "awayExpectedGoals": 2.62,
+        "totalExpectedGoals": 4.03,
+        "bttsProbability": 0.7009,
+        "bttsNoProbability": 0.2991,
+        "over25Probability": 0.761,
+        "under25Probability": 0.239,
+        "homeWinProbability": 0.2507,
+        "drawProbability": 0.1835,
+        "awayWinProbability": 0.6263,
+        "predictedScore": {
+          "home": 1,
+          "away": 2,
+          "probability": 0.0859
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 42,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1558,
+          "awayElo": 1715,
+          "eloWinProb": 0.371
+        }
+      },
+      "confidenceScore": 76
+    },
+    {
+      "id": "fix_38_15_Basel",
+      "leagueId": "38",
+      "leagueName": "Swiss Super League",
+      "dateRaw": "Sat 19/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "19:30",
+      "homeTeam": "Basel",
+      "awayTeam": "FC Zurich",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.18,
+        "awayExpectedGoals": 1.98,
+        "totalExpectedGoals": 3.16,
+        "bttsProbability": 0.6018,
+        "bttsNoProbability": 0.3982,
+        "over25Probability": 0.6104,
+        "under25Probability": 0.3896,
+        "homeWinProbability": 0.3057,
+        "drawProbability": 0.2287,
+        "awayWinProbability": 0.545,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1051
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1622,
+          "awayElo": 1708,
+          "eloWinProb": 0.47
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.18,
+        "awayExpectedGoals": 1.98,
+        "totalExpectedGoals": 3.16,
+        "bttsProbability": 0.6018,
+        "bttsNoProbability": 0.3982,
+        "over25Probability": 0.6104,
+        "under25Probability": 0.3896,
+        "homeWinProbability": 0.3057,
+        "drawProbability": 0.2287,
+        "awayWinProbability": 0.545,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1051
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1622,
+          "awayElo": 1708,
+          "eloWinProb": 0.47
+        }
+      },
+      "confidenceScore": 61
     }
   ],
   "results": [
     {
-      "id": "res_38_1_FCLuzern",
+      "id": "res_38_1_FCSion",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "15:30",
+      "homeTeam": "FC Sion",
+      "awayTeam": "Young Boys",
+      "score": "0-1",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "totalGoals": 1,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 1.32,
+        "awayExpectedGoals": 2.07,
+        "totalExpectedGoals": 3.39,
+        "bttsProbability": 0.6439,
+        "bttsNoProbability": 0.3561,
+        "over25Probability": 0.6561,
+        "under25Probability": 0.3439,
+        "homeWinProbability": 0.3326,
+        "drawProbability": 0.2225,
+        "awayWinProbability": 0.5218,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0977
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1795,
+          "awayElo": 1850,
+          "eloWinProb": 0.514
+        },
+        "matchFingerprint": "38_fc sion_young boys_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-658C2E51-2026-11-30",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_38_2_Thun",
+      "leagueId": "38",
+      "leagueName": "Swiss Super League",
+      "dateRaw": "Sun 29-Nov-2026",
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "15:30",
+      "homeTeam": "Thun",
+      "awayTeam": "St Gallen",
+      "score": "2-0",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "totalGoals": 2,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 1.5,
+        "awayExpectedGoals": 2.47,
+        "totalExpectedGoals": 3.97,
+        "bttsProbability": 0.7126,
+        "bttsNoProbability": 0.2874,
+        "over25Probability": 0.7538,
+        "under25Probability": 0.2462,
+        "homeWinProbability": 0.3094,
+        "drawProbability": 0.1958,
+        "awayWinProbability": 0.5607,
+        "predictedScore": {
+          "home": 1,
+          "away": 2,
+          "probability": 0.0863
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 41,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1633,
+          "awayElo": 1715,
+          "eloWinProb": 0.476
+        },
+        "matchFingerprint": "38_thun_st gallen_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-229256E6-2026-11-30",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_38_3_FCLuzern",
+      "leagueId": "38",
+      "leagueName": "Swiss Super League",
+      "dateRaw": "Sun 29-Nov-2026",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "13:00",
       "homeTeam": "FC Luzern",
@@ -1087,20 +1195,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.61,
+        "homeExpectedGoals": 1.63,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.61,
-        "bttsProbability": 0.7457,
-        "bttsNoProbability": 0.2543,
-        "over25Probability": 0.8668,
-        "under25Probability": 0.1332,
-        "homeWinProbability": 0.1585,
-        "drawProbability": 0.1095,
-        "awayWinProbability": 0.7369,
+        "totalExpectedGoals": 5.63,
+        "bttsProbability": 0.7488,
+        "bttsNoProbability": 0.2512,
+        "over25Probability": 0.8678,
+        "under25Probability": 0.1322,
+        "homeWinProbability": 0.1597,
+        "drawProbability": 0.1102,
+        "awayWinProbability": 0.7352,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0629
+          "probability": 0.0625
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1113,8 +1221,8 @@
           "eloWinProb": 0.264
         },
         "matchFingerprint": "38_fc luzern_fc lugano_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-2E722302-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-3090EECC-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1233,7 @@
       }
     },
     {
-      "id": "res_38_2_ServetteFC",
+      "id": "res_38_4_ServetteFC",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1144,17 +1252,17 @@
         "homeExpectedGoals": 0.65,
         "awayExpectedGoals": 0.2,
         "totalExpectedGoals": 0.85,
-        "bttsProbability": 0.0896,
-        "bttsNoProbability": 0.9104,
-        "over25Probability": 0.0543,
-        "under25Probability": 0.9457,
-        "homeWinProbability": 0.5236,
-        "drawProbability": 0.493,
-        "awayWinProbability": 0.156,
+        "bttsProbability": 0.0903,
+        "bttsNoProbability": 0.9097,
+        "over25Probability": 0.0553,
+        "under25Probability": 0.9447,
+        "homeWinProbability": 0.5257,
+        "drawProbability": 0.4903,
+        "awayWinProbability": 0.1556,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.4324
+          "probability": 0.4295
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 66,
@@ -1167,8 +1275,8 @@
           "eloWinProb": 0.736
         },
         "matchFingerprint": "38_servette fc_lausanne sports_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-54912610-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-3B4CAC6F-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1287,7 @@
       }
     },
     {
-      "id": "res_38_3_FCVaduz",
+      "id": "res_38_5_FCVaduz",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1195,25 +1303,25 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.49,
-        "awayExpectedGoals": 2.02,
-        "totalExpectedGoals": 4.51,
-        "bttsProbability": 0.7939,
-        "bttsNoProbability": 0.2061,
-        "over25Probability": 0.8222,
-        "under25Probability": 0.1778,
-        "homeWinProbability": 0.4681,
-        "drawProbability": 0.1963,
-        "awayWinProbability": 0.4008,
+        "homeExpectedGoals": 2.52,
+        "awayExpectedGoals": 2.05,
+        "totalExpectedGoals": 4.57,
+        "bttsProbability": 0.7992,
+        "bttsNoProbability": 0.2008,
+        "over25Probability": 0.8283,
+        "under25Probability": 0.1717,
+        "homeWinProbability": 0.4674,
+        "drawProbability": 0.1949,
+        "awayWinProbability": 0.4022,
         "predictedScore": {
           "home": 2,
           "away": 2,
-          "probability": 0.0695
+          "probability": 0.0691
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 47,
+        "bttsConfidence": 48,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
+        "overUnderConfidence": 53,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1600,
@@ -1221,8 +1329,8 @@
           "eloWinProb": 0.438
         },
         "matchFingerprint": "38_fc vaduz_fc zurich_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-7014A7E9-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-76DC9F86-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1341,7 @@
       }
     },
     {
-      "id": "res_38_4_GrasshopperClub",
+      "id": "res_38_6_GrasshopperClub",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1249,20 +1357,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.27,
-        "awayExpectedGoals": 2.11,
-        "totalExpectedGoals": 3.38,
-        "bttsProbability": 0.6359,
-        "bttsNoProbability": 0.3641,
-        "over25Probability": 0.6539,
-        "under25Probability": 0.3461,
-        "homeWinProbability": 0.3343,
-        "drawProbability": 0.2193,
-        "awayWinProbability": 0.5221,
+        "homeExpectedGoals": 1.29,
+        "awayExpectedGoals": 2.13,
+        "totalExpectedGoals": 3.42,
+        "bttsProbability": 0.6428,
+        "bttsNoProbability": 0.3572,
+        "over25Probability": 0.662,
+        "under25Probability": 0.338,
+        "homeWinProbability": 0.3374,
+        "drawProbability": 0.2179,
+        "awayWinProbability": 0.5199,
         "predictedScore": {
           "home": 1,
-          "away": 1,
-          "probability": 0.0969
+          "away": 2,
+          "probability": 0.0957
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1271,12 +1379,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1593,
-          "awayElo": 1626,
-          "eloWinProb": 0.546
+          "awayElo": 1622,
+          "eloWinProb": 0.552
         },
         "matchFingerprint": "38_grasshopper club_basel_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-1DD068E9-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-1F81C6D8-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,11 +1395,11 @@
       }
     },
     {
-      "id": "res_38_5_Basel",
+      "id": "res_38_7_Basel",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "15:30",
       "homeTeam": "Basel",
@@ -1303,20 +1411,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.45,
-        "awayExpectedGoals": 1.54,
-        "totalExpectedGoals": 2.99,
-        "bttsProbability": 0.608,
-        "bttsNoProbability": 0.392,
-        "over25Probability": 0.5745,
-        "under25Probability": 0.4255,
-        "homeWinProbability": 0.4246,
-        "drawProbability": 0.2566,
-        "awayWinProbability": 0.4084,
+        "homeExpectedGoals": 1.46,
+        "awayExpectedGoals": 1.58,
+        "totalExpectedGoals": 3.03,
+        "bttsProbability": 0.6146,
+        "bttsNoProbability": 0.3854,
+        "over25Probability": 0.5836,
+        "under25Probability": 0.4164,
+        "homeWinProbability": 0.4194,
+        "drawProbability": 0.2544,
+        "awayWinProbability": 0.415,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.119
+          "probability": 0.1173
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1324,13 +1432,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1626,
+          "homeElo": 1622,
           "awayElo": 1649,
-          "eloWinProb": 0.56
+          "eloWinProb": 0.554
         },
         "matchFingerprint": "38_basel_fc luzern_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-76D51409-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-54308F08-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,11 +1449,11 @@
       }
     },
     {
-      "id": "res_38_6_LausanneSports",
+      "id": "res_38_8_LausanneSports",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "15:30",
       "homeTeam": "Lausanne Sports",
@@ -1357,25 +1465,25 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.11,
-        "awayExpectedGoals": 2.28,
-        "totalExpectedGoals": 4.39,
-        "bttsProbability": 0.7888,
-        "bttsNoProbability": 0.2112,
-        "over25Probability": 0.8095,
-        "under25Probability": 0.1905,
-        "homeWinProbability": 0.4245,
-        "drawProbability": 0.2035,
-        "awayWinProbability": 0.4406,
+        "homeExpectedGoals": 2.13,
+        "awayExpectedGoals": 2.31,
+        "totalExpectedGoals": 4.45,
+        "bttsProbability": 0.7941,
+        "bttsNoProbability": 0.2059,
+        "over25Probability": 0.8161,
+        "under25Probability": 0.1839,
+        "homeWinProbability": 0.4234,
+        "drawProbability": 0.2017,
+        "awayWinProbability": 0.4426,
         "predictedScore": {
           "home": 2,
           "away": 2,
-          "probability": 0.0718
+          "probability": 0.0713
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 46,
+        "bttsConfidence": 47,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 50,
+        "overUnderConfidence": 51,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1558,
@@ -1383,8 +1491,8 @@
           "eloWinProb": 0.533
         },
         "matchFingerprint": "38_lausanne sports_fc vaduz_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-39A11E7E-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.332Z",
+        "auditHash": "SHA256-IMMUTABLE-7E64D73-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,11 +1503,11 @@
       }
     },
     {
-      "id": "res_38_7_FCZurich",
+      "id": "res_38_9_FCZurich",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "13:00",
       "homeTeam": "FC Zurich",
@@ -1411,34 +1519,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.71,
-        "awayExpectedGoals": 1.92,
-        "totalExpectedGoals": 4.63,
-        "bttsProbability": 0.7934,
-        "bttsNoProbability": 0.2066,
-        "over25Probability": 0.833,
-        "under25Probability": 0.167,
-        "homeWinProbability": 0.5513,
-        "drawProbability": 0.1864,
-        "awayWinProbability": 0.3227,
+        "homeExpectedGoals": 2.79,
+        "awayExpectedGoals": 1.68,
+        "totalExpectedGoals": 4.47,
+        "bttsProbability": 0.7607,
+        "bttsNoProbability": 0.2393,
+        "over25Probability": 0.815,
+        "under25Probability": 0.185,
+        "homeWinProbability": 0.5923,
+        "drawProbability": 0.179,
+        "awayWinProbability": 0.2859,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0687
+          "probability": 0.0748
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 47,
+        "bttsConfidence": 42,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 53,
+        "overUnderConfidence": 50,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1708,
-          "awayElo": 1721,
-          "eloWinProb": 0.574
+          "awayElo": 1715,
+          "eloWinProb": 0.583
         },
         "matchFingerprint": "38_fc zurich_st gallen_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-7D2FF361-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-AE3EBCE-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1557,7 @@
       }
     },
     {
-      "id": "res_38_8_FCSion",
+      "id": "res_38_10_FCSion",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 21-Nov-2026",
@@ -1465,20 +1573,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.95,
-        "awayExpectedGoals": 0.67,
-        "totalExpectedGoals": 3.62,
-        "bttsProbability": 0.4616,
-        "bttsNoProbability": 0.5384,
-        "over25Probability": 0.6905,
-        "under25Probability": 0.3095,
-        "homeWinProbability": 0.7941,
-        "drawProbability": 0.1188,
-        "awayWinProbability": 0.1216,
+        "homeExpectedGoals": 2.6,
+        "awayExpectedGoals": 0.69,
+        "totalExpectedGoals": 3.28,
+        "bttsProbability": 0.4608,
+        "bttsNoProbability": 0.5392,
+        "over25Probability": 0.632,
+        "under25Probability": 0.368,
+        "homeWinProbability": 0.7652,
+        "drawProbability": 0.1487,
+        "awayWinProbability": 0.1347,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1162
+          "probability": 0.1265
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1486,13 +1594,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1798,
+          "homeElo": 1795,
           "awayElo": 1671,
-          "eloWinProb": 0.751
+          "eloWinProb": 0.748
         },
         "matchFingerprint": "38_fc sion_servette fc_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-3EE0413B-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-2B96708D-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1611,7 @@
       }
     },
     {
-      "id": "res_38_9_FCLugano",
+      "id": "res_38_11_FCLugano",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 21-Nov-2026",
@@ -1520,19 +1628,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.26,
-        "totalExpectedGoals": 4.76,
-        "bttsProbability": 0.2102,
-        "bttsNoProbability": 0.7898,
-        "over25Probability": 0.7675,
-        "under25Probability": 0.2325,
-        "homeWinProbability": 0.8878,
-        "drawProbability": 0.0233,
+        "awayExpectedGoals": 0.27,
+        "totalExpectedGoals": 4.77,
+        "bttsProbability": 0.2132,
+        "bttsNoProbability": 0.7868,
+        "over25Probability": 0.7679,
+        "under25Probability": 0.2321,
+        "homeWinProbability": 0.8876,
+        "drawProbability": 0.0235,
         "awayWinProbability": 0.0408,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1457
+          "probability": 0.1451
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 46,
@@ -1545,8 +1653,8 @@
           "eloWinProb": 0.89
         },
         "matchFingerprint": "38_fc lugano_grasshopper club_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-4C09EBA2-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-65D8604F-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1665,7 @@
       }
     },
     {
-      "id": "res_38_10_YoungBoys",
+      "id": "res_38_12_YoungBoys",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sat 21-Nov-2026",
@@ -1574,33 +1682,33 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 2.96,
-        "totalExpectedGoals": 7.46,
-        "bttsProbability": 0.846,
-        "bttsNoProbability": 0.154,
-        "over25Probability": 0.8824,
-        "under25Probability": 0.1176,
-        "homeWinProbability": 0.6589,
-        "drawProbability": 0.1286,
-        "awayWinProbability": 0.1947,
+        "awayExpectedGoals": 3.04,
+        "totalExpectedGoals": 7.54,
+        "bttsProbability": 0.848,
+        "bttsNoProbability": 0.152,
+        "over25Probability": 0.8821,
+        "under25Probability": 0.1179,
+        "homeWinProbability": 0.6494,
+        "drawProbability": 0.1299,
+        "awayWinProbability": 0.2023,
         "predictedScore": {
           "home": 4,
-          "away": 2,
-          "probability": 0.0431
+          "away": 3,
+          "probability": 0.0425
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 55,
+        "bttsConfidence": 56,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 61,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1827,
-          "awayElo": 1603,
-          "eloWinProb": 0.841
+          "homeElo": 1850,
+          "awayElo": 1633,
+          "eloWinProb": 0.835
         },
         "matchFingerprint": "38_young boys_thun_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-55E2A383-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-2F99F658-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,11 +1719,11 @@
       }
     },
     {
-      "id": "res_38_11_ServetteFC",
+      "id": "res_38_13_ServetteFC",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 08-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "15:30",
       "homeTeam": "Servette FC",
@@ -1627,20 +1735,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.25,
-        "awayExpectedGoals": 0.73,
-        "totalExpectedGoals": 1.98,
-        "bttsProbability": 0.3767,
-        "bttsNoProbability": 0.6233,
-        "over25Probability": 0.3169,
-        "under25Probability": 0.6831,
-        "homeWinProbability": 0.5,
-        "drawProbability": 0.3115,
-        "awayWinProbability": 0.2975,
+        "homeExpectedGoals": 1.26,
+        "awayExpectedGoals": 0.74,
+        "totalExpectedGoals": 2,
+        "bttsProbability": 0.3827,
+        "bttsNoProbability": 0.6173,
+        "over25Probability": 0.3237,
+        "under25Probability": 0.6763,
+        "homeWinProbability": 0.5004,
+        "drawProbability": 0.3093,
+        "awayWinProbability": 0.2985,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1651
+          "probability": 0.1626
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1653,8 +1761,8 @@
           "eloWinProb": 0.54
         },
         "matchFingerprint": "38_servette fc_fc zurich_Sun 08-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-3EC30729-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-7E5EFF7E-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,11 +1773,11 @@
       }
     },
     {
-      "id": "res_38_12_Thun",
+      "id": "res_38_14_Thun",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 08-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "15:30",
       "homeTeam": "Thun",
@@ -1681,34 +1789,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.38,
-        "awayExpectedGoals": 3.29,
-        "totalExpectedGoals": 4.67,
-        "bttsProbability": 0.708,
-        "bttsNoProbability": 0.292,
-        "over25Probability": 0.8249,
-        "under25Probability": 0.1751,
-        "homeWinProbability": 0.2747,
-        "drawProbability": 0.138,
-        "awayWinProbability": 0.6229,
+        "homeExpectedGoals": 1.62,
+        "awayExpectedGoals": 2.72,
+        "totalExpectedGoals": 4.34,
+        "bttsProbability": 0.7464,
+        "bttsNoProbability": 0.2536,
+        "over25Probability": 0.8,
+        "under25Probability": 0.2,
+        "homeWinProbability": 0.35,
+        "drawProbability": 0.1818,
+        "awayWinProbability": 0.5271,
         "predictedScore": {
           "home": 1,
-          "away": 3,
-          "probability": 0.0768
+          "away": 2,
+          "probability": 0.0782
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
+        "overUnderConfidence": 48,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1603,
-          "awayElo": 1626,
-          "eloWinProb": 0.56
+          "homeElo": 1633,
+          "awayElo": 1622,
+          "eloWinProb": 0.608
         },
         "matchFingerprint": "38_thun_basel_Sun 08-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-276AA4E8-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-5A685AE5-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1719,11 +1827,11 @@
       }
     },
     {
-      "id": "res_38_13_StGallen",
+      "id": "res_38_15_StGallen",
       "leagueId": "38",
       "leagueName": "Swiss Super League",
       "dateRaw": "Sun 08-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "13:00",
       "homeTeam": "St Gallen",
@@ -1735,148 +1843,40 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2,
-        "awayExpectedGoals": 3.36,
-        "totalExpectedGoals": 5.36,
-        "bttsProbability": 0.8165,
-        "bttsNoProbability": 0.1835,
-        "over25Probability": 0.8798,
-        "under25Probability": 0.1202,
-        "homeWinProbability": 0.2549,
-        "drawProbability": 0.1547,
-        "awayWinProbability": 0.6297,
+        "homeExpectedGoals": 1.99,
+        "awayExpectedGoals": 3.45,
+        "totalExpectedGoals": 5.44,
+        "bttsProbability": 0.8151,
+        "bttsNoProbability": 0.1849,
+        "over25Probability": 0.8818,
+        "under25Probability": 0.1182,
+        "homeWinProbability": 0.2457,
+        "drawProbability": 0.1502,
+        "awayWinProbability": 0.6399,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0595
+          "probability": 0.0591
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 51,
+        "bttsConfidence": 50,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 61,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1721,
+          "homeElo": 1715,
           "awayElo": 1892,
-          "eloWinProb": 0.352
+          "eloWinProb": 0.344
         },
         "matchFingerprint": "38_st gallen_fc lugano_Sun 08-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-68BAE159-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:17.333Z",
+        "auditHash": "SHA256-IMMUTABLE-18680711-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": false,
         "overUnderHit": true,
         "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_38_14_GrasshopperClub",
-      "leagueId": "38",
-      "leagueName": "Swiss Super League",
-      "dateRaw": "Sat 07-Nov-2026",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "19:30",
-      "homeTeam": "Grasshopper Club",
-      "awayTeam": "Lausanne Sports",
-      "score": "1-1",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "totalGoals": 2,
-      "actualBtts": true,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 0.7,
-        "awayExpectedGoals": 0.39,
-        "totalExpectedGoals": 1.1,
-        "bttsProbability": 0.1695,
-        "bttsNoProbability": 0.8305,
-        "over25Probability": 0.0989,
-        "under25Probability": 0.9011,
-        "homeWinProbability": 0.4709,
-        "drawProbability": 0.4439,
-        "awayWinProbability": 0.2406,
-        "predictedScore": {
-          "home": 0,
-          "away": 0,
-          "probability": 0.3396
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 53,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 64,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1593,
-          "awayElo": 1558,
-          "eloWinProb": 0.64
-        },
-        "matchFingerprint": "38_grasshopper club_lausanne sports_Sat 07-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.898Z",
-        "auditHash": "SHA256-IMMUTABLE-178DF5DE-2026-11-29",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": true,
-        "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_38_15_FCLuzern",
-      "leagueId": "38",
-      "leagueName": "Swiss Super League",
-      "dateRaw": "Sat 07-Nov-2026",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "17:00",
-      "homeTeam": "FC Luzern",
-      "awayTeam": "Young Boys",
-      "score": "2-3",
-      "homeGoals": 2,
-      "awayGoals": 3,
-      "totalGoals": 5,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 1.38,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.38,
-        "bttsProbability": 0.6988,
-        "bttsNoProbability": 0.3012,
-        "over25Probability": 0.8529,
-        "under25Probability": 0.1471,
-        "homeWinProbability": 0.1712,
-        "drawProbability": 0.0993,
-        "awayWinProbability": 0.731,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0678
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 56,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1649,
-          "awayElo": 1827,
-          "eloWinProb": 0.343
-        },
-        "matchFingerprint": "38_fc luzern_young boys_Sat 07-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:31.899Z",
-        "auditHash": "SHA256-IMMUTABLE-6F73AB4B-2026-11-29",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
         "exactScoreHit": false
       }
     }
@@ -1916,51 +1916,51 @@
     "Young Boys": {
       "pos": 2,
       "team": "Young Boys",
-      "p": 14,
+      "p": 15,
       "hw": 5,
       "hd": 2,
       "hl": 1,
       "hf": 25,
       "ha": 19,
-      "aw": 4,
+      "aw": 5,
       "ad": 2,
       "al": 0,
-      "af": 19,
+      "af": 20,
       "aa": 8,
-      "gd": 17,
-      "pts": 31,
-      "ppg": 2.21,
+      "gd": 18,
+      "pts": 34,
+      "ppg": 2.26,
       "form": "",
-      "ycF": 2.3,
-      "ycA": 2,
+      "ycF": 2.4,
+      "ycA": 2.3,
       "rcF": 0,
       "rcA": 0,
-      "psF": 50,
-      "psA": 50,
-      "cF": 3.8,
+      "psF": 49,
+      "psA": 51,
+      "cF": 4.1,
       "cA": 3.7,
-      "stF": 8,
-      "stA": 5,
-      "sntF": 3.8,
-      "sntA": 5.2
+      "stF": 7.4,
+      "stA": 4.9,
+      "sntF": 4.3,
+      "sntA": 5.9
     },
     "FC Sion": {
       "pos": 3,
       "team": "FC Sion",
-      "p": 14,
+      "p": 15,
       "hw": 5,
       "hd": 1,
-      "hl": 1,
+      "hl": 2,
       "hf": 14,
-      "ha": 7,
+      "ha": 8,
       "aw": 4,
       "ad": 1,
       "al": 2,
       "af": 17,
       "aa": 11,
-      "gd": 13,
+      "gd": 12,
       "pts": 29,
-      "ppg": 2.07,
+      "ppg": 1.93,
       "form": "",
       "ycF": 1.6,
       "ycA": 2.3,
@@ -1978,7 +1978,7 @@
     "St Gallen": {
       "pos": 4,
       "team": "St Gallen",
-      "p": 14,
+      "p": 15,
       "hw": 4,
       "hd": 1,
       "hl": 2,
@@ -1986,25 +1986,25 @@
       "ha": 11,
       "aw": 3,
       "ad": 1,
-      "al": 3,
+      "al": 4,
       "af": 11,
-      "aa": 13,
-      "gd": 2,
+      "aa": 15,
+      "gd": 0,
       "pts": 23,
-      "ppg": 1.64,
+      "ppg": 1.53,
       "form": "",
-      "ycF": 2,
-      "ycA": 2,
+      "ycF": 1.8,
+      "ycA": 2.1,
       "rcF": 0.3,
       "rcA": 0.3,
-      "psF": 46,
-      "psA": 54,
-      "cF": 8.3,
-      "cA": 4.6,
-      "stF": 6.3,
+      "psF": 45,
+      "psA": 55,
+      "cF": 7.8,
+      "cA": 4.9,
+      "stF": 5.8,
       "stA": 5.1,
-      "sntF": 6.4,
-      "sntA": 6.1
+      "sntF": 6.3,
+      "sntA": 6.3
     },
     "FC Zurich": {
       "pos": 5,
@@ -2099,8 +2099,39 @@
       "sntF": 6.6,
       "sntA": 6.7
     },
-    "Basel": {
+    "Thun": {
       "pos": 8,
+      "team": "Thun",
+      "p": 15,
+      "hw": 1,
+      "hd": 2,
+      "hl": 4,
+      "hf": 9,
+      "ha": 17,
+      "aw": 4,
+      "ad": 0,
+      "al": 4,
+      "af": 22,
+      "aa": 23,
+      "gd": -9,
+      "pts": 17,
+      "ppg": 1.13,
+      "form": "",
+      "ycF": 2.1,
+      "ycA": 1.5,
+      "rcF": 0.1,
+      "rcA": 0.1,
+      "psF": 44,
+      "psA": 56,
+      "cF": 4.9,
+      "cA": 6.1,
+      "stF": 5.6,
+      "stA": 5.3,
+      "sntF": 5.6,
+      "sntA": 7.1
+    },
+    "Basel": {
+      "pos": 9,
       "team": "Basel",
       "p": 15,
       "hw": 1,
@@ -2129,37 +2160,6 @@
       "stA": 4.6,
       "sntF": 6.1,
       "sntA": 6.6
-    },
-    "Thun": {
-      "pos": 9,
-      "team": "Thun",
-      "p": 14,
-      "hw": 0,
-      "hd": 2,
-      "hl": 4,
-      "hf": 7,
-      "ha": 17,
-      "aw": 4,
-      "ad": 0,
-      "al": 4,
-      "af": 22,
-      "aa": 23,
-      "gd": -11,
-      "pts": 14,
-      "ppg": 1,
-      "form": "",
-      "ycF": 2.1,
-      "ycA": 1.5,
-      "rcF": 0.1,
-      "rcA": 0.1,
-      "psF": 44,
-      "psA": 56,
-      "cF": 4.9,
-      "cA": 6.1,
-      "stF": 5.6,
-      "stA": 5.3,
-      "sntF": 5.6,
-      "sntA": 7.1
     },
     "Grasshopper Club": {
       "pos": 10,
@@ -2258,31 +2258,31 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 10,
-    "bttsAccuracy": 66.7,
+    "bttsHits": 9,
+    "bttsAccuracy": 60,
     "overUnderEvaluated": 15,
-    "overUnderHits": 12,
-    "overUnderAccuracy": 80,
-    "overallAccuracy": 73.3,
+    "overUnderHits": 10,
+    "overUnderAccuracy": 66.7,
+    "overallAccuracy": 63.3,
     "exactScoreHits": 3,
     "exactScoreAccuracy": 20,
     "confusionMatrix": {
       "btts": {
-        "predictedYesActualYes": 7,
-        "predictedYesActualNo": 3,
-        "predictedNoActualYes": 2,
+        "predictedYesActualYes": 6,
+        "predictedYesActualNo": 5,
+        "predictedNoActualYes": 1,
         "predictedNoActualNo": 3
       },
       "overUnder": {
-        "predictedOverActualOver": 9,
-        "predictedOverActualUnder": 3,
+        "predictedOverActualOver": 8,
+        "predictedOverActualUnder": 5,
         "predictedUnderActualOver": 0,
-        "predictedUnderActualUnder": 3
+        "predictedUnderActualUnder": 2
       }
     },
-    "logLoss": 0.5086,
-    "brierScore": 0.1702,
-    "simulatedRoi": 40.1
+    "logLoss": 0.584,
+    "brierScore": 0.2059,
+    "simulatedRoi": 21
   },
   "parameters": {
     "homeAdvantage": 1.18,

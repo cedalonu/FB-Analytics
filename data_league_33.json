@@ -1,251 +1,38 @@
 {
   "leagueId": "33",
   "leagueName": "Serie A",
-  "timestamp": "2026-11-29T15:20:19.503Z",
+  "timestamp": "2026-11-30T18:49:06.699Z",
   "fixtures": [
     {
-      "id": "fix_33_1_ASRoma",
-      "leagueId": "33",
-      "leagueName": "Serie A",
-      "dateRaw": "Sun 29/11",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "17:00",
-      "homeTeam": "AS Roma",
-      "awayTeam": "Monza",
-      "odds": {
-        "home": 1.21,
-        "draw": 8.2,
-        "away": 15
-      },
-      "prediction": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.57,
-        "totalExpectedGoals": 5.07,
-        "bttsProbability": 0.3907,
-        "bttsNoProbability": 0.6093,
-        "over25Probability": 0.7942,
-        "under25Probability": 0.2058,
-        "homeWinProbability": 0.8692,
-        "drawProbability": 0.0379,
-        "awayWinProbability": 0.0499,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1078
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1857,
-          "awayElo": 1576,
-          "eloWinProb": 0.88
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.57,
-        "totalExpectedGoals": 5.07,
-        "bttsProbability": 0.3907,
-        "bttsNoProbability": 0.6093,
-        "over25Probability": 0.7942,
-        "under25Probability": 0.2058,
-        "homeWinProbability": 0.8692,
-        "drawProbability": 0.0379,
-        "awayWinProbability": 0.0499,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1078
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1857,
-          "awayElo": 1576,
-          "eloWinProb": 0.88
-        }
-      },
-      "confidenceScore": 79
-    },
-    {
-      "id": "fix_33_2_Como",
-      "leagueId": "33",
-      "leagueName": "Serie A",
-      "dateRaw": "Sun 29/11",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "19:45",
-      "homeTeam": "Como",
-      "awayTeam": "Juventus",
-      "odds": {
-        "home": 2.01,
-        "draw": 3.85,
-        "away": 3.88
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.5,
-        "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 1.7,
-        "bttsProbability": 0.1439,
-        "bttsNoProbability": 0.8561,
-        "over25Probability": 0.2417,
-        "under25Probability": 0.7583,
-        "homeWinProbability": 0.692,
-        "drawProbability": 0.249,
-        "awayWinProbability": 0.146,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.2711
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 57,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 41,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1776,
-          "awayElo": 1723,
-          "eloWinProb": 0.664
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.5,
-        "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 1.7,
-        "bttsProbability": 0.1439,
-        "bttsNoProbability": 0.8561,
-        "over25Probability": 0.2417,
-        "under25Probability": 0.7583,
-        "homeWinProbability": 0.692,
-        "drawProbability": 0.249,
-        "awayWinProbability": 0.146,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.2711
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 57,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 41,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1776,
-          "awayElo": 1723,
-          "eloWinProb": 0.664
-        }
-      },
-      "confidenceScore": 86
-    },
-    {
-      "id": "fix_33_3_Lecce",
+      "id": "fix_33_1_Cagliari",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Mon 30/11",
       "dateIso": "2026-11-30T12:00:00.000Z",
-      "daysFromNow": 1,
-      "time": "17:30",
-      "homeTeam": "Lecce",
-      "awayTeam": "Atalanta",
-      "odds": {
-        "home": 4.12,
-        "draw": 4.12,
-        "away": 1.89
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.12,
-        "awayExpectedGoals": 2.18,
-        "totalExpectedGoals": 3.3,
-        "bttsProbability": 0.6009,
-        "bttsNoProbability": 0.3991,
-        "over25Probability": 0.6383,
-        "under25Probability": 0.3617,
-        "homeWinProbability": 0.2873,
-        "drawProbability": 0.2099,
-        "awayWinProbability": 0.575,
-        "predictedScore": {
-          "home": 1,
-          "away": 2,
-          "probability": 0.0982
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1556,
-          "awayElo": 1630,
-          "eloWinProb": 0.487
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.12,
-        "awayExpectedGoals": 2.18,
-        "totalExpectedGoals": 3.3,
-        "bttsProbability": 0.6009,
-        "bttsNoProbability": 0.3991,
-        "over25Probability": 0.6383,
-        "under25Probability": 0.3617,
-        "homeWinProbability": 0.2873,
-        "drawProbability": 0.2099,
-        "awayWinProbability": 0.575,
-        "predictedScore": {
-          "home": 1,
-          "away": 2,
-          "probability": 0.0982
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1556,
-          "awayElo": 1630,
-          "eloWinProb": 0.487
-        }
-      },
-      "confidenceScore": 64
-    },
-    {
-      "id": "fix_33_4_Cagliari",
-      "leagueId": "33",
-      "leagueName": "Serie A",
-      "dateRaw": "Mon 30/11",
-      "dateIso": "2026-11-30T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "19:45",
       "homeTeam": "Cagliari",
       "awayTeam": "AC Milan",
       "odds": {
-        "home": 4.94,
-        "draw": 4.03,
+        "home": 4.93,
+        "draw": 4.04,
         "away": 1.77
       },
       "prediction": {
         "homeExpectedGoals": 0.32,
-        "awayExpectedGoals": 1.23,
-        "totalExpectedGoals": 1.55,
-        "bttsProbability": 0.1998,
-        "bttsNoProbability": 0.8002,
-        "over25Probability": 0.2033,
-        "under25Probability": 0.7967,
-        "homeWinProbability": 0.1835,
-        "drawProbability": 0.3155,
-        "awayWinProbability": 0.6114,
+        "awayExpectedGoals": 1.24,
+        "totalExpectedGoals": 1.56,
+        "bttsProbability": 0.1986,
+        "bttsNoProbability": 0.8014,
+        "over25Probability": 0.2061,
+        "under25Probability": 0.7939,
+        "homeWinProbability": 0.1818,
+        "drawProbability": 0.3119,
+        "awayWinProbability": 0.6154,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.2556
+          "probability": 0.2561
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 48,
@@ -253,26 +40,26 @@
         "overUnderConfidence": 47,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1629,
-          "awayElo": 1799,
+          "homeElo": 1625,
+          "awayElo": 1795,
           "eloWinProb": 0.353
         }
       },
       "pred": {
         "homeExpectedGoals": 0.32,
-        "awayExpectedGoals": 1.23,
-        "totalExpectedGoals": 1.55,
-        "bttsProbability": 0.1998,
-        "bttsNoProbability": 0.8002,
-        "over25Probability": 0.2033,
-        "under25Probability": 0.7967,
-        "homeWinProbability": 0.1835,
-        "drawProbability": 0.3155,
-        "awayWinProbability": 0.6114,
+        "awayExpectedGoals": 1.24,
+        "totalExpectedGoals": 1.56,
+        "bttsProbability": 0.1986,
+        "bttsNoProbability": 0.8014,
+        "over25Probability": 0.2061,
+        "under25Probability": 0.7939,
+        "homeWinProbability": 0.1818,
+        "drawProbability": 0.3119,
+        "awayWinProbability": 0.6154,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.2556
+          "probability": 0.2561
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 48,
@@ -280,256 +67,256 @@
         "overUnderConfidence": 47,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1629,
-          "awayElo": 1799,
+          "homeElo": 1625,
+          "awayElo": 1795,
           "eloWinProb": 0.353
         }
       },
       "confidenceScore": 80
     },
     {
-      "id": "fix_33_5_Bologna",
+      "id": "fix_33_2_Bologna",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Fri 04/12",
       "dateIso": "2026-12-04T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "19:45",
       "homeTeam": "Bologna",
       "awayTeam": "AS Roma",
       "odds": {
-        "home": 4.38,
-        "draw": 4.04,
-        "away": 1.85
+        "home": 4.68,
+        "draw": 4.16,
+        "away": 1.78
       },
       "prediction": {
-        "homeExpectedGoals": 0.66,
+        "homeExpectedGoals": 0.61,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.66,
-        "bttsProbability": 0.4517,
-        "bttsNoProbability": 0.5483,
-        "over25Probability": 0.7926,
-        "under25Probability": 0.2074,
-        "homeWinProbability": 0.1383,
-        "drawProbability": 0.0598,
-        "awayWinProbability": 0.7896,
+        "totalExpectedGoals": 4.61,
+        "bttsProbability": 0.4289,
+        "bttsNoProbability": 0.5711,
+        "over25Probability": 0.7878,
+        "under25Probability": 0.2122,
+        "homeWinProbability": 0.1198,
+        "drawProbability": 0.057,
+        "awayWinProbability": 0.81,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1009
+          "probability": 0.1056
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
+        "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1686,
-          "awayElo": 1857,
-          "eloWinProb": 0.352
+          "awayElo": 1895,
+          "eloWinProb": 0.304
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.66,
+        "homeExpectedGoals": 0.61,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.66,
-        "bttsProbability": 0.4517,
-        "bttsNoProbability": 0.5483,
-        "over25Probability": 0.7926,
-        "under25Probability": 0.2074,
-        "homeWinProbability": 0.1383,
-        "drawProbability": 0.0598,
-        "awayWinProbability": 0.7896,
+        "totalExpectedGoals": 4.61,
+        "bttsProbability": 0.4289,
+        "bttsNoProbability": 0.5711,
+        "over25Probability": 0.7878,
+        "under25Probability": 0.2122,
+        "homeWinProbability": 0.1198,
+        "drawProbability": 0.057,
+        "awayWinProbability": 0.81,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1009
+          "probability": 0.1056
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
+        "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1686,
-          "awayElo": 1857,
-          "eloWinProb": 0.352
+          "awayElo": 1895,
+          "eloWinProb": 0.304
         }
       },
       "confidenceScore": 79
     },
     {
-      "id": "fix_33_6_Monza",
+      "id": "fix_33_3_Monza",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "14:00",
       "homeTeam": "Monza",
       "awayTeam": "Como",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 7.31,
+        "draw": 4.84,
+        "away": 1.49
       },
       "prediction": {
-        "homeExpectedGoals": 1.51,
-        "awayExpectedGoals": 3.07,
-        "totalExpectedGoals": 4.58,
-        "bttsProbability": 0.7357,
-        "bttsNoProbability": 0.2643,
-        "over25Probability": 0.8218,
-        "under25Probability": 0.1782,
-        "homeWinProbability": 0.2131,
-        "drawProbability": 0.1571,
-        "awayWinProbability": 0.6759,
+        "homeExpectedGoals": 1.38,
+        "awayExpectedGoals": 3.34,
+        "totalExpectedGoals": 4.71,
+        "bttsProbability": 0.7079,
+        "bttsNoProbability": 0.2921,
+        "over25Probability": 0.828,
+        "under25Probability": 0.172,
+        "homeWinProbability": 0.1677,
+        "drawProbability": 0.1352,
+        "awayWinProbability": 0.7308,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0746
+          "probability": 0.0765
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 51,
+        "overUnderConfidence": 52,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1576,
-          "awayElo": 1776,
-          "eloWinProb": 0.315
+          "homeElo": 1564,
+          "awayElo": 1810,
+          "eloWinProb": 0.261
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.51,
-        "awayExpectedGoals": 3.07,
-        "totalExpectedGoals": 4.58,
-        "bttsProbability": 0.7357,
-        "bttsNoProbability": 0.2643,
-        "over25Probability": 0.8218,
-        "under25Probability": 0.1782,
-        "homeWinProbability": 0.2131,
-        "drawProbability": 0.1571,
-        "awayWinProbability": 0.6759,
+        "homeExpectedGoals": 1.38,
+        "awayExpectedGoals": 3.34,
+        "totalExpectedGoals": 4.71,
+        "bttsProbability": 0.7079,
+        "bttsNoProbability": 0.2921,
+        "over25Probability": 0.828,
+        "under25Probability": 0.172,
+        "homeWinProbability": 0.1677,
+        "drawProbability": 0.1352,
+        "awayWinProbability": 0.7308,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0746
+          "probability": 0.0765
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 51,
+        "overUnderConfidence": 52,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1576,
-          "awayElo": 1776,
-          "eloWinProb": 0.315
+          "homeElo": 1564,
+          "awayElo": 1810,
+          "eloWinProb": 0.261
         }
       },
-      "confidenceScore": 82
+      "confidenceScore": 83
     },
     {
-      "id": "fix_33_7_Frosinone",
+      "id": "fix_33_4_Frosinone",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "17:00",
       "homeTeam": "Frosinone",
       "awayTeam": "Inter Milan",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 5.35,
+        "draw": 5.4,
+        "away": 1.55
       },
       "prediction": {
-        "homeExpectedGoals": 3.03,
-        "awayExpectedGoals": 1.79,
-        "totalExpectedGoals": 4.82,
-        "bttsProbability": 0.7839,
-        "bttsNoProbability": 0.2161,
-        "over25Probability": 0.8459,
-        "under25Probability": 0.1541,
-        "homeWinProbability": 0.5499,
-        "drawProbability": 0.1672,
-        "awayWinProbability": 0.3328,
+        "homeExpectedGoals": 3.01,
+        "awayExpectedGoals": 1.8,
+        "totalExpectedGoals": 4.8,
+        "bttsProbability": 0.7852,
+        "bttsNoProbability": 0.2148,
+        "over25Probability": 0.8452,
+        "under25Probability": 0.1548,
+        "homeWinProbability": 0.5483,
+        "drawProbability": 0.1688,
+        "awayWinProbability": 0.3338,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.067
+          "probability": 0.0667
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 45,
+        "bttsConfidence": 46,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 55,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1744,
-          "awayElo": 1858,
-          "eloWinProb": 0.43
+          "awayElo": 1854,
+          "eloWinProb": 0.436
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.03,
-        "awayExpectedGoals": 1.79,
-        "totalExpectedGoals": 4.82,
-        "bttsProbability": 0.7839,
-        "bttsNoProbability": 0.2161,
-        "over25Probability": 0.8459,
-        "under25Probability": 0.1541,
-        "homeWinProbability": 0.5499,
-        "drawProbability": 0.1672,
-        "awayWinProbability": 0.3328,
+        "homeExpectedGoals": 3.01,
+        "awayExpectedGoals": 1.8,
+        "totalExpectedGoals": 4.8,
+        "bttsProbability": 0.7852,
+        "bttsNoProbability": 0.2148,
+        "over25Probability": 0.8452,
+        "under25Probability": 0.1548,
+        "homeWinProbability": 0.5483,
+        "drawProbability": 0.1688,
+        "awayWinProbability": 0.3338,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.067
+          "probability": 0.0667
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 45,
+        "bttsConfidence": 46,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 55,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1744,
-          "awayElo": 1858,
-          "eloWinProb": 0.43
+          "awayElo": 1854,
+          "eloWinProb": 0.436
         }
       },
       "confidenceScore": 85
     },
     {
-      "id": "fix_33_8_Napoli",
+      "id": "fix_33_5_Napoli",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "19:45",
       "homeTeam": "Napoli",
       "awayTeam": "Lecce",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.36,
+        "draw": 5.7,
+        "away": 9.4
       },
       "prediction": {
-        "homeExpectedGoals": 3.15,
-        "awayExpectedGoals": 0.61,
-        "totalExpectedGoals": 3.77,
-        "bttsProbability": 0.4338,
-        "bttsNoProbability": 0.5662,
-        "over25Probability": 0.7099,
-        "under25Probability": 0.2901,
-        "homeWinProbability": 0.8177,
-        "drawProbability": 0.1,
-        "awayWinProbability": 0.1071,
+        "homeExpectedGoals": 3.14,
+        "awayExpectedGoals": 0.62,
+        "totalExpectedGoals": 3.75,
+        "bttsProbability": 0.4362,
+        "bttsNoProbability": 0.5638,
+        "over25Probability": 0.7083,
+        "under25Probability": 0.2917,
+        "homeWinProbability": 0.8175,
+        "drawProbability": 0.1016,
+        "awayWinProbability": 0.1067,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.121
+          "probability": 0.1205
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -538,25 +325,25 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1699,
-          "awayElo": 1556,
-          "eloWinProb": 0.768
+          "awayElo": 1553,
+          "eloWinProb": 0.771
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.15,
-        "awayExpectedGoals": 0.61,
-        "totalExpectedGoals": 3.77,
-        "bttsProbability": 0.4338,
-        "bttsNoProbability": 0.5662,
-        "over25Probability": 0.7099,
-        "under25Probability": 0.2901,
-        "homeWinProbability": 0.8177,
-        "drawProbability": 0.1,
-        "awayWinProbability": 0.1071,
+        "homeExpectedGoals": 3.14,
+        "awayExpectedGoals": 0.62,
+        "totalExpectedGoals": 3.75,
+        "bttsProbability": 0.4362,
+        "bttsNoProbability": 0.5638,
+        "over25Probability": 0.7083,
+        "under25Probability": 0.2917,
+        "homeWinProbability": 0.8175,
+        "drawProbability": 0.1016,
+        "awayWinProbability": 0.1067,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.121
+          "probability": 0.1205
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -565,19 +352,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1699,
-          "awayElo": 1556,
-          "eloWinProb": 0.768
+          "awayElo": 1553,
+          "eloWinProb": 0.771
         }
       },
       "confidenceScore": 71
     },
     {
-      "id": "fix_33_9_Genoa",
+      "id": "fix_33_6_Genoa",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "11:30",
       "homeTeam": "Genoa",
       "awayTeam": "Torino",
@@ -587,20 +374,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.95,
-        "awayExpectedGoals": 1.09,
+        "homeExpectedGoals": 0.93,
+        "awayExpectedGoals": 1.11,
         "totalExpectedGoals": 2.04,
-        "bttsProbability": 0.415,
-        "bttsNoProbability": 0.585,
-        "over25Probability": 0.334,
-        "under25Probability": 0.666,
-        "homeWinProbability": 0.4125,
-        "drawProbability": 0.32,
-        "awayWinProbability": 0.3795,
+        "bttsProbability": 0.4141,
+        "bttsNoProbability": 0.5859,
+        "over25Probability": 0.3344,
+        "under25Probability": 0.6656,
+        "homeWinProbability": 0.4042,
+        "drawProbability": 0.3191,
+        "awayWinProbability": 0.3884,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1427
+          "probability": 0.1423
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -608,26 +395,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1633,
+          "homeElo": 1629,
           "awayElo": 1616,
-          "eloWinProb": 0.616
+          "eloWinProb": 0.61
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.95,
-        "awayExpectedGoals": 1.09,
+        "homeExpectedGoals": 0.93,
+        "awayExpectedGoals": 1.11,
         "totalExpectedGoals": 2.04,
-        "bttsProbability": 0.415,
-        "bttsNoProbability": 0.585,
-        "over25Probability": 0.334,
-        "under25Probability": 0.666,
-        "homeWinProbability": 0.4125,
-        "drawProbability": 0.32,
-        "awayWinProbability": 0.3795,
+        "bttsProbability": 0.4141,
+        "bttsNoProbability": 0.5859,
+        "over25Probability": 0.3344,
+        "under25Probability": 0.6656,
+        "homeWinProbability": 0.4042,
+        "drawProbability": 0.3191,
+        "awayWinProbability": 0.3884,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1427
+          "probability": 0.1423
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -635,20 +422,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1633,
+          "homeElo": 1629,
           "awayElo": 1616,
-          "eloWinProb": 0.616
+          "eloWinProb": 0.61
         }
       },
       "confidenceScore": 67
     },
     {
-      "id": "fix_33_10_Lazio",
+      "id": "fix_33_7_Lazio",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "14:00",
       "homeTeam": "Lazio",
       "awayTeam": "Atalanta",
@@ -658,68 +445,68 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 4.14,
-        "awayExpectedGoals": 0.46,
-        "totalExpectedGoals": 4.59,
-        "bttsProbability": 0.3398,
-        "bttsNoProbability": 0.6602,
-        "over25Probability": 0.7769,
-        "under25Probability": 0.2231,
-        "homeWinProbability": 0.8783,
-        "drawProbability": 0.0427,
-        "awayWinProbability": 0.0552,
+        "homeExpectedGoals": 3.59,
+        "awayExpectedGoals": 0.54,
+        "totalExpectedGoals": 4.13,
+        "bttsProbability": 0.3954,
+        "bttsNoProbability": 0.6046,
+        "over25Probability": 0.7501,
+        "under25Probability": 0.2499,
+        "homeWinProbability": 0.8635,
+        "drawProbability": 0.0699,
+        "awayWinProbability": 0.0713,
         "predictedScore": {
-          "home": 4,
+          "home": 3,
           "away": 0,
-          "probability": 0.1235
+          "probability": 0.1239
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 44,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1886,
-          "awayElo": 1630,
-          "eloWinProb": 0.864
+          "awayElo": 1663,
+          "eloWinProb": 0.84
         }
       },
       "pred": {
-        "homeExpectedGoals": 4.14,
-        "awayExpectedGoals": 0.46,
-        "totalExpectedGoals": 4.59,
-        "bttsProbability": 0.3398,
-        "bttsNoProbability": 0.6602,
-        "over25Probability": 0.7769,
-        "under25Probability": 0.2231,
-        "homeWinProbability": 0.8783,
-        "drawProbability": 0.0427,
-        "awayWinProbability": 0.0552,
+        "homeExpectedGoals": 3.59,
+        "awayExpectedGoals": 0.54,
+        "totalExpectedGoals": 4.13,
+        "bttsProbability": 0.3954,
+        "bttsNoProbability": 0.6046,
+        "over25Probability": 0.7501,
+        "under25Probability": 0.2499,
+        "homeWinProbability": 0.8635,
+        "drawProbability": 0.0699,
+        "awayWinProbability": 0.0713,
         "predictedScore": {
-          "home": 4,
+          "home": 3,
           "away": 0,
-          "probability": 0.1235
+          "probability": 0.1239
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 44,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1886,
-          "awayElo": 1630,
-          "eloWinProb": 0.864
+          "awayElo": 1663,
+          "eloWinProb": 0.84
         }
       },
-      "confidenceScore": 78
+      "confidenceScore": 75
     },
     {
-      "id": "fix_33_11_Juventus",
+      "id": "fix_33_8_Juventus",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "17:00",
       "homeTeam": "Juventus",
       "awayTeam": "Udinese",
@@ -729,68 +516,68 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.6,
-        "awayExpectedGoals": 0.52,
-        "totalExpectedGoals": 4.12,
-        "bttsProbability": 0.384,
-        "bttsNoProbability": 0.616,
-        "over25Probability": 0.7485,
-        "under25Probability": 0.2515,
-        "homeWinProbability": 0.8538,
-        "drawProbability": 0.0678,
-        "awayWinProbability": 0.082,
+        "homeExpectedGoals": 3.84,
+        "awayExpectedGoals": 0.6,
+        "totalExpectedGoals": 4.44,
+        "bttsProbability": 0.4233,
+        "bttsNoProbability": 0.5767,
+        "over25Probability": 0.7774,
+        "under25Probability": 0.2226,
+        "homeWinProbability": 0.8468,
+        "drawProbability": 0.0623,
+        "awayWinProbability": 0.0852,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1262
+          "probability": 0.1114
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
+        "overUnderConfidence": 44,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1723,
+          "homeElo": 1714,
           "awayElo": 1540,
-          "eloWinProb": 0.807
+          "eloWinProb": 0.798
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.6,
-        "awayExpectedGoals": 0.52,
-        "totalExpectedGoals": 4.12,
-        "bttsProbability": 0.384,
-        "bttsNoProbability": 0.616,
-        "over25Probability": 0.7485,
-        "under25Probability": 0.2515,
-        "homeWinProbability": 0.8538,
-        "drawProbability": 0.0678,
-        "awayWinProbability": 0.082,
+        "homeExpectedGoals": 3.84,
+        "awayExpectedGoals": 0.6,
+        "totalExpectedGoals": 4.44,
+        "bttsProbability": 0.4233,
+        "bttsNoProbability": 0.5767,
+        "over25Probability": 0.7774,
+        "under25Probability": 0.2226,
+        "homeWinProbability": 0.8468,
+        "drawProbability": 0.0623,
+        "awayWinProbability": 0.0852,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1262
+          "probability": 0.1114
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
+        "overUnderConfidence": 44,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1723,
+          "homeElo": 1714,
           "awayElo": 1540,
-          "eloWinProb": 0.807
+          "eloWinProb": 0.798
         }
       },
-      "confidenceScore": 75
+      "confidenceScore": 78
     },
     {
-      "id": "fix_33_12_ACMilan",
+      "id": "fix_33_9_ACMilan",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 06/12",
-      "dateIso": "2026-11-29T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "19:45",
       "homeTeam": "AC Milan",
       "awayTeam": "Parma",
@@ -801,19 +588,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 4.98,
-        "bttsProbability": 0.3436,
-        "bttsNoProbability": 0.6564,
-        "over25Probability": 0.7869,
-        "under25Probability": 0.2131,
-        "homeWinProbability": 0.8743,
-        "drawProbability": 0.0336,
-        "awayWinProbability": 0.0476,
+        "awayExpectedGoals": 0.49,
+        "totalExpectedGoals": 4.99,
+        "bttsProbability": 0.3486,
+        "bttsNoProbability": 0.6514,
+        "over25Probability": 0.7876,
+        "under25Probability": 0.2124,
+        "homeWinProbability": 0.873,
+        "drawProbability": 0.0341,
+        "awayWinProbability": 0.0486,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1177
+          "probability": 0.1167
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -821,26 +608,26 @@
         "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1799,
+          "homeElo": 1795,
           "awayElo": 1516,
-          "eloWinProb": 0.881
+          "eloWinProb": 0.879
         }
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 4.98,
-        "bttsProbability": 0.3436,
-        "bttsNoProbability": 0.6564,
-        "over25Probability": 0.7869,
-        "under25Probability": 0.2131,
-        "homeWinProbability": 0.8743,
-        "drawProbability": 0.0336,
-        "awayWinProbability": 0.0476,
+        "awayExpectedGoals": 0.49,
+        "totalExpectedGoals": 4.99,
+        "bttsProbability": 0.3486,
+        "bttsNoProbability": 0.6514,
+        "over25Probability": 0.7876,
+        "under25Probability": 0.2124,
+        "homeWinProbability": 0.873,
+        "drawProbability": 0.0341,
+        "awayWinProbability": 0.0486,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1177
+          "probability": 0.1167
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -848,20 +635,20 @@
         "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1799,
+          "homeElo": 1795,
           "awayElo": 1516,
-          "eloWinProb": 0.881
+          "eloWinProb": 0.879
         }
       },
       "confidenceScore": 79
     },
     {
-      "id": "fix_33_13_Venezia",
+      "id": "fix_33_10_Venezia",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Mon 07/12",
       "dateIso": "2026-11-30T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "17:30",
       "homeTeam": "Venezia",
       "awayTeam": "Sassuolo",
@@ -871,20 +658,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.16,
-        "awayExpectedGoals": 1.12,
+        "homeExpectedGoals": 1.14,
+        "awayExpectedGoals": 1.13,
         "totalExpectedGoals": 2.28,
-        "bttsProbability": 0.4701,
-        "bttsNoProbability": 0.5299,
-        "over25Probability": 0.3982,
-        "under25Probability": 0.6018,
-        "homeWinProbability": 0.4278,
-        "drawProbability": 0.3011,
-        "awayWinProbability": 0.3765,
+        "bttsProbability": 0.4697,
+        "bttsNoProbability": 0.5303,
+        "over25Probability": 0.3976,
+        "under25Probability": 0.6024,
+        "homeWinProbability": 0.4228,
+        "drawProbability": 0.3014,
+        "awayWinProbability": 0.3813,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1409
+          "probability": 0.141
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -898,20 +685,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.16,
-        "awayExpectedGoals": 1.12,
+        "homeExpectedGoals": 1.14,
+        "awayExpectedGoals": 1.13,
         "totalExpectedGoals": 2.28,
-        "bttsProbability": 0.4701,
-        "bttsNoProbability": 0.5299,
-        "over25Probability": 0.3982,
-        "under25Probability": 0.6018,
-        "homeWinProbability": 0.4278,
-        "drawProbability": 0.3011,
-        "awayWinProbability": 0.3765,
+        "bttsProbability": 0.4697,
+        "bttsNoProbability": 0.5303,
+        "over25Probability": 0.3976,
+        "under25Probability": 0.6024,
+        "homeWinProbability": 0.4228,
+        "drawProbability": 0.3014,
+        "awayWinProbability": 0.3813,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1409
+          "probability": 0.141
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -927,12 +714,12 @@
       "confidenceScore": 60
     },
     {
-      "id": "fix_33_14_Fiorentina",
+      "id": "fix_33_11_Fiorentina",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Mon 07/12",
       "dateIso": "2026-11-30T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "19:45",
       "homeTeam": "Fiorentina",
       "awayTeam": "Cagliari",
@@ -942,20 +729,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.35,
-        "awayExpectedGoals": 1.69,
+        "homeExpectedGoals": 1.34,
+        "awayExpectedGoals": 1.7,
         "totalExpectedGoals": 3.04,
-        "bttsProbability": 0.6101,
-        "bttsNoProbability": 0.3899,
+        "bttsProbability": 0.6092,
+        "bttsNoProbability": 0.3908,
         "over25Probability": 0.5848,
         "under25Probability": 0.4152,
-        "homeWinProbability": 0.3608,
-        "drawProbability": 0.2508,
-        "awayWinProbability": 0.4759,
+        "homeWinProbability": 0.36,
+        "drawProbability": 0.2503,
+        "awayWinProbability": 0.477,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1158
+          "probability": 0.1156
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -964,25 +751,25 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1544,
-          "awayElo": 1629,
-          "eloWinProb": 0.471
+          "awayElo": 1625,
+          "eloWinProb": 0.477
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.35,
-        "awayExpectedGoals": 1.69,
+        "homeExpectedGoals": 1.34,
+        "awayExpectedGoals": 1.7,
         "totalExpectedGoals": 3.04,
-        "bttsProbability": 0.6101,
-        "bttsNoProbability": 0.3899,
+        "bttsProbability": 0.6092,
+        "bttsNoProbability": 0.3908,
         "over25Probability": 0.5848,
         "under25Probability": 0.4152,
-        "homeWinProbability": 0.3608,
-        "drawProbability": 0.2508,
-        "awayWinProbability": 0.4759,
+        "homeWinProbability": 0.36,
+        "drawProbability": 0.2503,
+        "awayWinProbability": 0.477,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1158
+          "probability": 0.1156
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -991,19 +778,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1544,
-          "awayElo": 1629,
-          "eloWinProb": 0.471
+          "awayElo": 1625,
+          "eloWinProb": 0.477
         }
       },
       "confidenceScore": 61
     },
     {
-      "id": "fix_33_15_Udinese",
+      "id": "fix_33_12_Udinese",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Fri 11/12",
       "dateIso": "2026-12-04T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "19:45",
       "homeTeam": "Udinese",
       "awayTeam": "Frosinone",
@@ -1013,20 +800,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.96,
-        "awayExpectedGoals": 3.21,
-        "totalExpectedGoals": 4.17,
-        "bttsProbability": 0.5848,
-        "bttsNoProbability": 0.4152,
-        "over25Probability": 0.7684,
-        "under25Probability": 0.2316,
-        "homeWinProbability": 0.1567,
-        "drawProbability": 0.1211,
-        "awayWinProbability": 0.7535,
+        "homeExpectedGoals": 0.95,
+        "awayExpectedGoals": 3.25,
+        "totalExpectedGoals": 4.19,
+        "bttsProbability": 0.58,
+        "bttsNoProbability": 0.42,
+        "over25Probability": 0.7708,
+        "under25Probability": 0.2292,
+        "homeWinProbability": 0.1544,
+        "drawProbability": 0.1176,
+        "awayWinProbability": 0.7574,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0851
+          "probability": 0.0861
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1040,20 +827,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.96,
-        "awayExpectedGoals": 3.21,
-        "totalExpectedGoals": 4.17,
-        "bttsProbability": 0.5848,
-        "bttsNoProbability": 0.4152,
-        "over25Probability": 0.7684,
-        "under25Probability": 0.2316,
-        "homeWinProbability": 0.1567,
-        "drawProbability": 0.1211,
-        "awayWinProbability": 0.7535,
+        "homeExpectedGoals": 0.95,
+        "awayExpectedGoals": 3.25,
+        "totalExpectedGoals": 4.19,
+        "bttsProbability": 0.58,
+        "bttsNoProbability": 0.42,
+        "over25Probability": 0.7708,
+        "under25Probability": 0.2292,
+        "homeWinProbability": 0.1544,
+        "drawProbability": 0.1176,
+        "awayWinProbability": 0.7574,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0851
+          "probability": 0.0861
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1067,15 +854,390 @@
         }
       },
       "confidenceScore": 77
+    },
+    {
+      "id": "fix_33_13_Cagliari",
+      "leagueId": "33",
+      "leagueName": "Serie A",
+      "dateRaw": "Sat 12/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "14:00",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Venezia",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.17,
+        "awayExpectedGoals": 0.22,
+        "totalExpectedGoals": 1.39,
+        "bttsProbability": 0.141,
+        "bttsNoProbability": 0.859,
+        "over25Probability": 0.1642,
+        "under25Probability": 0.8358,
+        "homeWinProbability": 0.658,
+        "drawProbability": 0.3255,
+        "awayWinProbability": 0.1304,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.287
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 57,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 54,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1625,
+          "awayElo": 1499,
+          "eloWinProb": 0.75
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.17,
+        "awayExpectedGoals": 0.22,
+        "totalExpectedGoals": 1.39,
+        "bttsProbability": 0.141,
+        "bttsNoProbability": 0.859,
+        "over25Probability": 0.1642,
+        "under25Probability": 0.8358,
+        "homeWinProbability": 0.658,
+        "drawProbability": 0.3255,
+        "awayWinProbability": 0.1304,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.287
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 57,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 54,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1625,
+          "awayElo": 1499,
+          "eloWinProb": 0.75
+        }
+      },
+      "confidenceScore": 86
+    },
+    {
+      "id": "fix_33_14_Lecce",
+      "leagueId": "33",
+      "leagueName": "Serie A",
+      "dateRaw": "Sat 12/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "17:00",
+      "homeTeam": "Lecce",
+      "awayTeam": "Sassuolo",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.78,
+        "awayExpectedGoals": 1.55,
+        "totalExpectedGoals": 3.33,
+        "bttsProbability": 0.66,
+        "bttsNoProbability": 0.34,
+        "over25Probability": 0.6457,
+        "under25Probability": 0.3543,
+        "homeWinProbability": 0.499,
+        "drawProbability": 0.2394,
+        "awayWinProbability": 0.345,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1047
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1553,
+          "awayElo": 1527,
+          "eloWinProb": 0.628
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.78,
+        "awayExpectedGoals": 1.55,
+        "totalExpectedGoals": 3.33,
+        "bttsProbability": 0.66,
+        "bttsNoProbability": 0.34,
+        "over25Probability": 0.6457,
+        "under25Probability": 0.3543,
+        "homeWinProbability": 0.499,
+        "drawProbability": 0.2394,
+        "awayWinProbability": 0.345,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1047
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1553,
+          "awayElo": 1527,
+          "eloWinProb": 0.628
+        }
+      },
+      "confidenceScore": 66
+    },
+    {
+      "id": "fix_33_15_Como",
+      "leagueId": "33",
+      "leagueName": "Serie A",
+      "dateRaw": "Sat 12/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "19:45",
+      "homeTeam": "Como",
+      "awayTeam": "Bologna",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.26,
+        "awayExpectedGoals": 0.2,
+        "totalExpectedGoals": 1.46,
+        "bttsProbability": 0.1333,
+        "bttsNoProbability": 0.8667,
+        "over25Probability": 0.1809,
+        "under25Probability": 0.8191,
+        "homeWinProbability": 0.6802,
+        "drawProbability": 0.3018,
+        "awayWinProbability": 0.1236,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.2892
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 59,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 51,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1810,
+          "awayElo": 1686,
+          "eloWinProb": 0.748
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.26,
+        "awayExpectedGoals": 0.2,
+        "totalExpectedGoals": 1.46,
+        "bttsProbability": 0.1333,
+        "bttsNoProbability": 0.8667,
+        "over25Probability": 0.1809,
+        "under25Probability": 0.8191,
+        "homeWinProbability": 0.6802,
+        "drawProbability": 0.3018,
+        "awayWinProbability": 0.1236,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.2892
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 59,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 51,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1810,
+          "awayElo": 1686,
+          "eloWinProb": 0.748
+        }
+      },
+      "confidenceScore": 87
     }
   ],
   "results": [
     {
-      "id": "res_33_1_Sassuolo",
+      "id": "res_33_1_Lecce",
+      "leagueId": "33",
+      "leagueName": "Serie A",
+      "dateRaw": "Mon 30-Nov-2026",
+      "dateIso": "2026-11-30T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "17:30",
+      "homeTeam": "Lecce",
+      "awayTeam": "Atalanta",
+      "score": "1-2",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "totalGoals": 3,
+      "actualBtts": true,
+      "actualOver25": true,
+      "prediction": {
+        "homeExpectedGoals": 0.96,
+        "awayExpectedGoals": 2.52,
+        "totalExpectedGoals": 3.49,
+        "bttsProbability": 0.5711,
+        "bttsNoProbability": 0.4289,
+        "over25Probability": 0.6727,
+        "under25Probability": 0.3273,
+        "homeWinProbability": 0.2297,
+        "drawProbability": 0.1733,
+        "awayWinProbability": 0.6547,
+        "predictedScore": {
+          "home": 0,
+          "away": 2,
+          "probability": 0.0972
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1553,
+          "awayElo": 1663,
+          "eloWinProb": 0.436
+        },
+        "matchFingerprint": "33_lecce_atalanta_Mon 30-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-30T18:49:06.695Z",
+        "auditHash": "SHA256-IMMUTABLE-3594ECBB-2026-11-30",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": true,
+        "bothHit": true,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_33_2_Como",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "19:45",
+      "homeTeam": "Como",
+      "awayTeam": "Juventus",
+      "score": "3-0",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "totalGoals": 3,
+      "actualBtts": false,
+      "actualOver25": true,
+      "prediction": {
+        "homeExpectedGoals": 2.21,
+        "awayExpectedGoals": 0.2,
+        "totalExpectedGoals": 2.41,
+        "bttsProbability": 0.1634,
+        "bttsNoProbability": 0.8366,
+        "over25Probability": 0.4312,
+        "under25Probability": 0.5688,
+        "homeWinProbability": 0.7949,
+        "drawProbability": 0.1387,
+        "awayWinProbability": 0.1136,
+        "predictedScore": {
+          "home": 2,
+          "away": 0,
+          "probability": 0.2193
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 54,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1810,
+          "awayElo": 1714,
+          "eloWinProb": 0.716
+        },
+        "matchFingerprint": "33_como_juventus_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-6A3CCAF6-2026-11-30",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_33_3_ASRoma",
+      "leagueId": "33",
+      "leagueName": "Serie A",
+      "dateRaw": "Sun 29-Nov-2026",
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "17:00",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Monza",
+      "score": "4-0",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "totalGoals": 4,
+      "actualBtts": false,
+      "actualOver25": true,
+      "prediction": {
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.39,
+        "totalExpectedGoals": 4.89,
+        "bttsProbability": 0.2897,
+        "bttsNoProbability": 0.7103,
+        "over25Probability": 0.7788,
+        "under25Probability": 0.2212,
+        "homeWinProbability": 0.888,
+        "drawProbability": 0.0292,
+        "awayWinProbability": 0.0368,
+        "predictedScore": {
+          "home": 4,
+          "away": 0,
+          "probability": 0.129
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 45,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1895,
+          "awayElo": 1564,
+          "eloWinProb": 0.907
+        },
+        "matchFingerprint": "33_as roma_monza_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-1D9665D4-2026-11-30",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": true,
+        "bothHit": true,
+        "exactScoreHit": true
+      }
+    },
+    {
+      "id": "res_33_4_Sassuolo",
+      "leagueId": "33",
+      "leagueName": "Serie A",
+      "dateRaw": "Sun 29-Nov-2026",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "14:00",
       "homeTeam": "Sassuolo",
@@ -1087,20 +1249,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 0.98,
-        "awayExpectedGoals": 3.07,
-        "totalExpectedGoals": 4.04,
-        "bttsProbability": 0.5891,
-        "bttsNoProbability": 0.4109,
-        "over25Probability": 0.7546,
-        "under25Probability": 0.2454,
-        "homeWinProbability": 0.1771,
-        "drawProbability": 0.1317,
-        "awayWinProbability": 0.7286,
+        "homeExpectedGoals": 0.96,
+        "awayExpectedGoals": 3.12,
+        "totalExpectedGoals": 4.08,
+        "bttsProbability": 0.5848,
+        "bttsNoProbability": 0.4152,
+        "over25Probability": 0.7586,
+        "under25Probability": 0.2414,
+        "homeWinProbability": 0.1742,
+        "drawProbability": 0.1273,
+        "awayWinProbability": 0.7336,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0843
+          "probability": 0.0854
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1113,8 +1275,8 @@
           "eloWinProb": 0.351
         },
         "matchFingerprint": "33_sassuolo_napoli_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-27007294-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-72B1A3-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,11 +1287,11 @@
       }
     },
     {
-      "id": "res_33_2_Udinese",
+      "id": "res_33_5_Udinese",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "11:30",
       "homeTeam": "Udinese",
@@ -1141,16 +1303,16 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.28,
-        "awayExpectedGoals": 2.24,
-        "totalExpectedGoals": 3.52,
-        "bttsProbability": 0.6484,
-        "bttsNoProbability": 0.3516,
-        "over25Probability": 0.6805,
-        "under25Probability": 0.3195,
-        "homeWinProbability": 0.3388,
-        "drawProbability": 0.2088,
-        "awayWinProbability": 0.524,
+        "homeExpectedGoals": 1.26,
+        "awayExpectedGoals": 2.27,
+        "totalExpectedGoals": 3.53,
+        "bttsProbability": 0.6458,
+        "bttsNoProbability": 0.3542,
+        "over25Probability": 0.6821,
+        "under25Probability": 0.3179,
+        "homeWinProbability": 0.3343,
+        "drawProbability": 0.2062,
+        "awayWinProbability": 0.5301,
         "predictedScore": {
           "home": 1,
           "away": 2,
@@ -1167,8 +1329,8 @@
           "eloWinProb": 0.587
         },
         "matchFingerprint": "33_udinese_fiorentina_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-30169446-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-300C9106-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1341,7 @@
       }
     },
     {
-      "id": "res_33_3_InterMilan",
+      "id": "res_33_6_InterMilan",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1196,19 +1358,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.4,
-        "totalExpectedGoals": 4.9,
-        "bttsProbability": 0.2985,
-        "bttsNoProbability": 0.7015,
-        "over25Probability": 0.7801,
-        "under25Probability": 0.2199,
-        "homeWinProbability": 0.8643,
-        "drawProbability": 0.0299,
-        "awayWinProbability": 0.06,
+        "awayExpectedGoals": 0.41,
+        "totalExpectedGoals": 4.91,
+        "bttsProbability": 0.3015,
+        "bttsNoProbability": 0.6985,
+        "over25Probability": 0.7806,
+        "under25Probability": 0.2194,
+        "homeWinProbability": 0.864,
+        "drawProbability": 0.0301,
+        "awayWinProbability": 0.0601,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1272
+          "probability": 0.1265
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1216,13 +1378,13 @@
         "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1858,
-          "awayElo": 1633,
+          "homeElo": 1854,
+          "awayElo": 1629,
           "eloWinProb": 0.841
         },
         "matchFingerprint": "33_inter milan_genoa_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-7670CC8F-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-5F583686-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1395,7 @@
       }
     },
     {
-      "id": "res_33_4_Torino",
+      "id": "res_33_7_Torino",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1249,20 +1411,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 0.3,
+        "homeExpectedGoals": 0.29,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.3,
-        "bttsProbability": 0.2395,
-        "bttsNoProbability": 0.7605,
-        "over25Probability": 0.751,
-        "under25Probability": 0.249,
-        "homeWinProbability": 0.0868,
-        "drawProbability": 0.0371,
-        "awayWinProbability": 0.8559,
+        "totalExpectedGoals": 4.29,
+        "bttsProbability": 0.2365,
+        "bttsNoProbability": 0.7635,
+        "over25Probability": 0.7505,
+        "under25Probability": 0.2495,
+        "homeWinProbability": 0.0867,
+        "drawProbability": 0.0369,
+        "awayWinProbability": 0.8561,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1453
+          "probability": 0.1459
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 42,
@@ -1275,8 +1437,8 @@
           "eloWinProb": 0.235
         },
         "matchFingerprint": "33_torino_lazio_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-68A8F792-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-2DB1654A-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1449,7 @@
       }
     },
     {
-      "id": "res_33_5_Frosinone",
+      "id": "res_33_8_Frosinone",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1304,24 +1466,24 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.37,
-        "totalExpectedGoals": 4.87,
-        "bttsProbability": 0.2824,
-        "bttsNoProbability": 0.7176,
-        "over25Probability": 0.7778,
-        "under25Probability": 0.2222,
-        "homeWinProbability": 0.8664,
-        "drawProbability": 0.0286,
+        "awayExpectedGoals": 0.38,
+        "totalExpectedGoals": 4.88,
+        "bttsProbability": 0.2854,
+        "bttsNoProbability": 0.7146,
+        "over25Probability": 0.7782,
+        "under25Probability": 0.2218,
+        "homeWinProbability": 0.8661,
+        "drawProbability": 0.0288,
         "awayWinProbability": 0.0588,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1306
+          "probability": 0.1299
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 44,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1744,
@@ -1329,8 +1491,8 @@
           "eloWinProb": 0.844
         },
         "matchFingerprint": "33_frosinone_parma_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-31422B1F-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-343EBDDE-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1503,7 @@
       }
     },
     {
-      "id": "res_33_6_Venezia",
+      "id": "res_33_9_Venezia",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Fri 27-Nov-2026",
@@ -1358,19 +1520,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.31,
-        "awayExpectedGoals": 2.16,
-        "totalExpectedGoals": 2.47,
-        "bttsProbability": 0.24,
-        "bttsNoProbability": 0.76,
-        "over25Probability": 0.4468,
-        "under25Probability": 0.5532,
-        "homeWinProbability": 0.141,
-        "drawProbability": 0.1586,
-        "awayWinProbability": 0.7547,
+        "awayExpectedGoals": 2.19,
+        "totalExpectedGoals": 2.49,
+        "bttsProbability": 0.2378,
+        "bttsNoProbability": 0.7622,
+        "over25Probability": 0.4525,
+        "under25Probability": 0.5475,
+        "homeWinProbability": 0.14,
+        "drawProbability": 0.1549,
+        "awayWinProbability": 0.7581,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.197
+          "probability": 0.1974
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 42,
@@ -1383,8 +1545,8 @@
           "eloWinProb": 0.331
         },
         "matchFingerprint": "33_venezia_bologna_Fri 27-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-35E9E660-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.696Z",
+        "auditHash": "SHA256-IMMUTABLE-63F6A4A3-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1557,7 @@
       }
     },
     {
-      "id": "res_33_7_Monza",
+      "id": "res_33_10_Monza",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Mon 23-Nov-2026",
@@ -1411,34 +1573,34 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.84,
-        "awayExpectedGoals": 1.59,
-        "totalExpectedGoals": 5.43,
-        "bttsProbability": 0.7467,
-        "bttsNoProbability": 0.2533,
-        "over25Probability": 0.8648,
-        "under25Probability": 0.1352,
-        "homeWinProbability": 0.6983,
-        "drawProbability": 0.1165,
-        "awayWinProbability": 0.1984,
+        "homeExpectedGoals": 3.68,
+        "awayExpectedGoals": 1.64,
+        "totalExpectedGoals": 5.32,
+        "bttsProbability": 0.7594,
+        "bttsNoProbability": 0.2406,
+        "over25Probability": 0.8653,
+        "under25Probability": 0.1347,
+        "homeWinProbability": 0.6803,
+        "drawProbability": 0.1267,
+        "awayWinProbability": 0.2148,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0658
+          "probability": 0.0666
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
+        "bttsConfidence": 41,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 58,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1576,
+          "homeElo": 1564,
           "awayElo": 1544,
-          "eloWinProb": 0.636
+          "eloWinProb": 0.62
         },
         "matchFingerprint": "33_monza_fiorentina_Mon 23-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.501Z",
-        "auditHash": "SHA256-IMMUTABLE-2D901219-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.697Z",
+        "auditHash": "SHA256-IMMUTABLE-48C5F7E8-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,11 +1611,11 @@
       }
     },
     {
-      "id": "res_33_8_Atalanta",
+      "id": "res_33_11_Atalanta",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "19:45",
       "homeTeam": "Atalanta",
@@ -1465,34 +1627,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.95,
+        "homeExpectedGoals": 2.03,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.95,
-        "bttsProbability": 0.798,
-        "bttsNoProbability": 0.202,
-        "over25Probability": 0.8836,
-        "under25Probability": 0.1164,
-        "homeWinProbability": 0.1891,
-        "drawProbability": 0.1225,
-        "awayWinProbability": 0.6975,
+        "totalExpectedGoals": 6.03,
+        "bttsProbability": 0.8088,
+        "bttsNoProbability": 0.1912,
+        "over25Probability": 0.8872,
+        "under25Probability": 0.1128,
+        "homeWinProbability": 0.2116,
+        "drawProbability": 0.1254,
+        "awayWinProbability": 0.6729,
         "predictedScore": {
-          "home": 1,
+          "home": 2,
           "away": 3,
-          "probability": 0.0543
+          "probability": 0.0529
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 48,
+        "bttsConfidence": 49,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 61,
+        "overUnderConfidence": 62,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1630,
-          "awayElo": 1858,
-          "eloWinProb": 0.281
+          "homeElo": 1663,
+          "awayElo": 1854,
+          "eloWinProb": 0.326
         },
         "matchFingerprint": "33_atalanta_inter milan_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-57E9259B-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.697Z",
+        "auditHash": "SHA256-IMMUTABLE-324D0538-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,11 +1665,11 @@
       }
     },
     {
-      "id": "res_33_9_ACMilan",
+      "id": "res_33_12_ACMilan",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "17:00",
       "homeTeam": "AC Milan",
@@ -1520,19 +1682,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.44,
-        "totalExpectedGoals": 5.94,
-        "bttsProbability": 0.6886,
-        "bttsNoProbability": 0.3114,
-        "over25Probability": 0.8484,
-        "under25Probability": 0.1516,
-        "homeWinProbability": 0.735,
-        "drawProbability": 0.0797,
-        "awayWinProbability": 0.1569,
+        "awayExpectedGoals": 1.46,
+        "totalExpectedGoals": 5.96,
+        "bttsProbability": 0.6943,
+        "bttsNoProbability": 0.3057,
+        "over25Probability": 0.8497,
+        "under25Probability": 0.1503,
+        "homeWinProbability": 0.731,
+        "drawProbability": 0.0809,
+        "awayWinProbability": 0.16,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0648
+          "probability": 0.0643
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1540,13 +1702,13 @@
         "overUnderConfidence": 56,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1799,
+          "homeElo": 1795,
           "awayElo": 1744,
-          "eloWinProb": 0.666
+          "eloWinProb": 0.661
         },
         "matchFingerprint": "33_ac milan_frosinone_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-6F6FF08D-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.697Z",
+        "auditHash": "SHA256-IMMUTABLE-7D264172-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,11 +1719,11 @@
       }
     },
     {
-      "id": "res_33_10_Bologna",
+      "id": "res_33_13_Bologna",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "14:00",
       "homeTeam": "Bologna",
@@ -1573,20 +1735,20 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.15,
-        "awayExpectedGoals": 1.24,
-        "totalExpectedGoals": 3.39,
-        "bttsProbability": 0.632,
-        "bttsNoProbability": 0.368,
-        "over25Probability": 0.6568,
-        "under25Probability": 0.3432,
-        "homeWinProbability": 0.6435,
-        "drawProbability": 0.2152,
-        "awayWinProbability": 0.2155,
+        "homeExpectedGoals": 2.12,
+        "awayExpectedGoals": 1.26,
+        "totalExpectedGoals": 3.38,
+        "bttsProbability": 0.6336,
+        "bttsNoProbability": 0.3664,
+        "over25Probability": 0.654,
+        "under25Probability": 0.346,
+        "homeWinProbability": 0.6372,
+        "drawProbability": 0.2179,
+        "awayWinProbability": 0.2201,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0966
+          "probability": 0.0965
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1599,8 +1761,8 @@
           "eloWinProb": 0.771
         },
         "matchFingerprint": "33_bologna_udinese_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-14442FFE-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.697Z",
+        "auditHash": "SHA256-IMMUTABLE-4B0600D2-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,11 +1773,11 @@
       }
     },
     {
-      "id": "res_33_11_Sassuolo",
+      "id": "res_33_14_Sassuolo",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "14:00",
       "homeTeam": "Sassuolo",
@@ -1627,20 +1789,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.41,
-        "awayExpectedGoals": 1.52,
+        "homeExpectedGoals": 1.4,
+        "awayExpectedGoals": 1.53,
         "totalExpectedGoals": 2.93,
-        "bttsProbability": 0.5968,
-        "bttsNoProbability": 0.4032,
-        "over25Probability": 0.5603,
-        "under25Probability": 0.4397,
-        "homeWinProbability": 0.3785,
-        "drawProbability": 0.2597,
-        "awayWinProbability": 0.4525,
+        "bttsProbability": 0.5962,
+        "bttsNoProbability": 0.4038,
+        "over25Probability": 0.5599,
+        "under25Probability": 0.4401,
+        "homeWinProbability": 0.3775,
+        "drawProbability": 0.2596,
+        "awayWinProbability": 0.4536,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1214
+          "probability": 0.1213
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1649,12 +1811,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1527,
-          "awayElo": 1633,
-          "eloWinProb": 0.441
+          "awayElo": 1629,
+          "eloWinProb": 0.447
         },
         "matchFingerprint": "33_sassuolo_genoa_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-3854E2AA-2026-11-29",
+        "lockedAt": "2026-11-30T18:49:06.697Z",
+        "auditHash": "SHA256-IMMUTABLE-184DA967-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,11 +1827,11 @@
       }
     },
     {
-      "id": "res_33_12_Juventus",
+      "id": "res_33_15_Juventus",
       "leagueId": "33",
       "leagueName": "Serie A",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-11-29T12:00:00.000Z",
+      "dateIso": "2026-12-06T12:00:00.000Z",
       "daysAgo": 0,
       "time": "11:30",
       "homeTeam": "Juventus",
@@ -1681,202 +1843,40 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 4.48,
+        "homeExpectedGoals": 4.26,
         "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 4.68,
-        "bttsProbability": 0.1644,
-        "bttsNoProbability": 0.8356,
-        "over25Probability": 0.7606,
-        "under25Probability": 0.2394,
-        "homeWinProbability": 0.8741,
-        "drawProbability": 0.0207,
-        "awayWinProbability": 0.0574,
+        "totalExpectedGoals": 4.46,
+        "bttsProbability": 0.1669,
+        "bttsNoProbability": 0.8331,
+        "over25Probability": 0.7539,
+        "under25Probability": 0.2461,
+        "homeWinProbability": 0.8791,
+        "drawProbability": 0.0248,
+        "awayWinProbability": 0.0603,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1558
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 54,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1723,
-          "awayElo": 1499,
-          "eloWinProb": 0.841
-        },
-        "matchFingerprint": "33_juventus_venezia_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-2F409825-2026-11-29",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
-        "exactScoreHit": true
-      }
-    },
-    {
-      "id": "res_33_13_Napoli",
-      "leagueId": "33",
-      "leagueName": "Serie A",
-      "dateRaw": "Sat 21-Nov-2026",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "19:45",
-      "homeTeam": "Napoli",
-      "awayTeam": "Torino",
-      "score": "1-0",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "totalGoals": 1,
-      "actualBtts": false,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 1.61,
-        "awayExpectedGoals": 0.69,
-        "totalExpectedGoals": 2.3,
-        "bttsProbability": 0.4057,
-        "bttsNoProbability": 0.5943,
-        "over25Probability": 0.4045,
-        "under25Probability": 0.5955,
-        "homeWinProbability": 0.6282,
-        "drawProbability": 0.2596,
-        "awayWinProbability": 0.2028,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.1545
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1699,
-          "awayElo": 1616,
-          "eloWinProb": 0.701
-        },
-        "matchFingerprint": "33_napoli_torino_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-353E74DB-2026-11-29",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
-        "exactScoreHit": true
-      }
-    },
-    {
-      "id": "res_33_14_Parma",
-      "leagueId": "33",
-      "leagueName": "Serie A",
-      "dateRaw": "Sat 21-Nov-2026",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "17:00",
-      "homeTeam": "Parma",
-      "awayTeam": "AS Roma",
-      "score": "1-5",
-      "homeGoals": 1,
-      "awayGoals": 5,
-      "totalGoals": 6,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 0.32,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.32,
-        "bttsProbability": 0.2567,
-        "bttsNoProbability": 0.7433,
-        "over25Probability": 0.7542,
-        "under25Probability": 0.2458,
-        "homeWinProbability": 0.0644,
-        "drawProbability": 0.0387,
-        "awayWinProbability": 0.8772,
-        "predictedScore": {
-          "home": 0,
-          "away": 3,
-          "probability": 0.1417
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1516,
-          "awayElo": 1857,
-          "eloWinProb": 0.17
-        },
-        "matchFingerprint": "33_parma_as roma_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-4A21C40C-2026-11-29",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": true,
-        "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_33_15_Como",
-      "leagueId": "33",
-      "leagueName": "Serie A",
-      "dateRaw": "Sat 21-Nov-2026",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "14:00",
-      "homeTeam": "Como",
-      "awayTeam": "Cagliari",
-      "score": "2-0",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "totalGoals": 2,
-      "actualBtts": false,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 2.7,
-        "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 2.9,
-        "bttsProbability": 0.1696,
-        "bttsNoProbability": 0.8304,
-        "over25Probability": 0.5467,
-        "under25Probability": 0.4533,
-        "homeWinProbability": 0.8466,
-        "drawProbability": 0.0928,
-        "awayWinProbability": 0.0888,
-        "predictedScore": {
-          "home": 2,
-          "away": 0,
-          "probability": 0.2007
+          "probability": 0.1586
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 53,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
+        "overUnderConfidence": 41,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1776,
-          "awayElo": 1629,
-          "eloWinProb": 0.772
+          "homeElo": 1714,
+          "awayElo": 1499,
+          "eloWinProb": 0.834
         },
-        "matchFingerprint": "33_como_cagliari_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-11-29T15:20:19.502Z",
-        "auditHash": "SHA256-IMMUTABLE-29B23E9C-2026-11-29",
+        "matchFingerprint": "33_juventus_venezia_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-11-30T18:49:06.697Z",
+        "auditHash": "SHA256-IMMUTABLE-6BB462B8-2026-11-30",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": true,
-        "overUnderHit": false,
-        "bothHit": false,
+        "overUnderHit": true,
+        "bothHit": true,
         "exactScoreHit": true
       }
     }
@@ -1913,8 +1913,39 @@
       "sntF": 4.3,
       "sntA": 4.3
     },
-    "Inter Milan": {
+    "AS Roma": {
       "pos": 2,
+      "team": "AS Roma",
+      "p": 13,
+      "hw": 6,
+      "hd": 1,
+      "hl": 0,
+      "hf": 21,
+      "ha": 5,
+      "aw": 4,
+      "ad": 2,
+      "al": 0,
+      "af": 19,
+      "aa": 6,
+      "gd": 29,
+      "pts": 33,
+      "ppg": 2.53,
+      "form": "",
+      "ycF": 1.8,
+      "ycA": 1,
+      "rcF": 0,
+      "rcA": 0,
+      "psF": 55,
+      "psA": 45,
+      "cF": 5.7,
+      "cA": 3.5,
+      "stF": 6.2,
+      "stA": 5.3,
+      "sntF": 5.8,
+      "sntA": 5.5
+    },
+    "Inter Milan": {
+      "pos": 3,
       "team": "Inter Milan",
       "p": 13,
       "hw": 7,
@@ -1944,39 +1975,39 @@
       "sntF": 8.2,
       "sntA": 4.7
     },
-    "AS Roma": {
-      "pos": 3,
-      "team": "AS Roma",
-      "p": 12,
+    "Como": {
+      "pos": 4,
+      "team": "Como",
+      "p": 13,
       "hw": 5,
       "hd": 1,
       "hl": 0,
-      "hf": 17,
-      "ha": 5,
+      "hf": 10,
+      "ha": 1,
       "aw": 4,
-      "ad": 2,
-      "al": 0,
-      "af": 19,
-      "aa": 6,
-      "gd": 25,
-      "pts": 30,
-      "ppg": 2.5,
+      "ad": 1,
+      "al": 2,
+      "af": 13,
+      "aa": 9,
+      "gd": 13,
+      "pts": 29,
+      "ppg": 2.23,
       "form": "",
-      "ycF": 1.8,
-      "ycA": 1,
+      "ycF": 0.9,
+      "ycA": 1.9,
       "rcF": 0,
       "rcA": 0,
-      "psF": 55,
-      "psA": 45,
-      "cF": 5.7,
-      "cA": 3.5,
-      "stF": 6.2,
-      "stA": 5.3,
-      "sntF": 5.8,
-      "sntA": 5.5
+      "psF": 61,
+      "psA": 39,
+      "cF": 6,
+      "cA": 5,
+      "stF": 6.1,
+      "stA": 4.1,
+      "sntF": 7.1,
+      "sntA": 8
     },
     "AC Milan": {
-      "pos": 4,
+      "pos": 5,
       "team": "AC Milan",
       "p": 12,
       "hw": 5,
@@ -2005,37 +2036,6 @@
       "stA": 4.3,
       "sntF": 4.5,
       "sntA": 4.8
-    },
-    "Como": {
-      "pos": 5,
-      "team": "Como",
-      "p": 12,
-      "hw": 4,
-      "hd": 1,
-      "hl": 0,
-      "hf": 7,
-      "ha": 1,
-      "aw": 4,
-      "ad": 1,
-      "al": 2,
-      "af": 13,
-      "aa": 9,
-      "gd": 10,
-      "pts": 26,
-      "ppg": 2.16,
-      "form": "",
-      "ycF": 0.9,
-      "ycA": 1.9,
-      "rcF": 0,
-      "rcA": 0,
-      "psF": 61,
-      "psA": 39,
-      "cF": 6,
-      "cA": 5,
-      "stF": 6.1,
-      "stA": 4.1,
-      "sntF": 7.1,
-      "sntA": 8
     },
     "Frosinone": {
       "pos": 6,
@@ -2071,7 +2071,7 @@
     "Juventus": {
       "pos": 7,
       "team": "Juventus",
-      "p": 12,
+      "p": 13,
       "hw": 4,
       "hd": 1,
       "hl": 1,
@@ -2079,25 +2079,25 @@
       "ha": 4,
       "aw": 2,
       "ad": 2,
-      "al": 2,
+      "al": 3,
       "af": 8,
-      "aa": 8,
-      "gd": 7,
+      "aa": 11,
+      "gd": 4,
       "pts": 21,
-      "ppg": 1.75,
+      "ppg": 1.61,
       "form": "",
-      "ycF": 1.3,
-      "ycA": 1.2,
-      "rcF": 0.2,
-      "rcA": 0.2,
-      "psF": 62,
-      "psA": 38,
-      "cF": 8.8,
-      "cA": 3.7,
-      "stF": 5.8,
-      "stA": 3.7,
-      "sntF": 6.2,
-      "sntA": 5.3
+      "ycF": 1.1,
+      "ycA": 1.3,
+      "rcF": 0.1,
+      "rcA": 0.1,
+      "psF": 57,
+      "psA": 43,
+      "cF": 8,
+      "cA": 4.7,
+      "stF": 5.1,
+      "stA": 4.3,
+      "sntF": 5.9,
+      "sntA": 5.4
     },
     "Napoli": {
       "pos": 8,
@@ -2117,18 +2117,18 @@
       "pts": 19,
       "ppg": 1.46,
       "form": "",
-      "ycF": 0.6,
+      "ycF": 0.7,
       "ycA": 2,
       "rcF": 0,
       "rcA": 0,
       "psF": 56,
       "psA": 44,
-      "cF": 5.1,
+      "cF": 5.9,
       "cA": 4.9,
-      "stF": 5.1,
-      "stA": 3.9,
-      "sntF": 4.6,
-      "sntA": 6.9
+      "stF": 5.6,
+      "stA": 4,
+      "sntF": 5.1,
+      "sntA": 7.1
     },
     "Bologna": {
       "pos": 9,
@@ -2161,8 +2161,39 @@
       "sntF": 5.9,
       "sntA": 5.1
     },
-    "Genoa": {
+    "Atalanta": {
       "pos": 10,
+      "team": "Atalanta",
+      "p": 13,
+      "hw": 3,
+      "hd": 2,
+      "hl": 2,
+      "hf": 15,
+      "ha": 15,
+      "aw": 2,
+      "ad": 1,
+      "al": 3,
+      "af": 8,
+      "aa": 10,
+      "gd": -2,
+      "pts": 18,
+      "ppg": 1.38,
+      "form": "",
+      "ycF": 1.5,
+      "ycA": 1.5,
+      "rcF": 0,
+      "rcA": 0,
+      "psF": 47,
+      "psA": 53,
+      "cF": 2.2,
+      "cA": 7.2,
+      "stF": 3.8,
+      "stA": 6.3,
+      "sntF": 3.7,
+      "sntA": 8.3
+    },
+    "Genoa": {
+      "pos": 11,
       "team": "Genoa",
       "p": 13,
       "hw": 3,
@@ -2193,7 +2224,7 @@
       "sntA": 6.5
     },
     "Cagliari": {
-      "pos": 11,
+      "pos": 12,
       "team": "Cagliari",
       "p": 12,
       "hw": 2,
@@ -2222,37 +2253,6 @@
       "stA": 5,
       "sntF": 4.3,
       "sntA": 7.1
-    },
-    "Atalanta": {
-      "pos": 12,
-      "team": "Atalanta",
-      "p": 12,
-      "hw": 3,
-      "hd": 2,
-      "hl": 2,
-      "hf": 15,
-      "ha": 15,
-      "aw": 1,
-      "ad": 1,
-      "al": 3,
-      "af": 6,
-      "aa": 9,
-      "gd": -3,
-      "pts": 15,
-      "ppg": 1.25,
-      "form": "",
-      "ycF": 1.8,
-      "ycA": 1.8,
-      "rcF": 0,
-      "rcA": 0,
-      "psF": 43,
-      "psA": 57,
-      "cF": 2.4,
-      "cA": 7,
-      "stF": 4,
-      "stA": 6.4,
-      "sntF": 4.2,
-      "sntA": 9.4
     },
     "Torino": {
       "pos": 13,
@@ -2288,20 +2288,20 @@
     "Lecce": {
       "pos": 14,
       "team": "Lecce",
-      "p": 12,
+      "p": 13,
       "hw": 1,
       "hd": 0,
-      "hl": 4,
-      "hf": 5,
-      "ha": 12,
+      "hl": 5,
+      "hf": 6,
+      "ha": 14,
       "aw": 2,
       "ad": 1,
       "al": 4,
       "af": 7,
       "aa": 13,
-      "gd": -13,
+      "gd": -14,
       "pts": 10,
-      "ppg": 0.83,
+      "ppg": 0.76,
       "form": "",
       "ycF": 2,
       "ycA": 0.6,
@@ -2319,7 +2319,7 @@
     "Monza": {
       "pos": 15,
       "team": "Monza",
-      "p": 12,
+      "p": 13,
       "hw": 3,
       "hd": 0,
       "hl": 3,
@@ -2327,25 +2327,25 @@
       "ha": 9,
       "aw": 0,
       "ad": 1,
-      "al": 5,
+      "al": 6,
       "af": 8,
-      "aa": 16,
-      "gd": -5,
+      "aa": 20,
+      "gd": -9,
       "pts": 10,
-      "ppg": 0.83,
+      "ppg": 0.76,
       "form": "",
       "ycF": 1.3,
       "ycA": 2.3,
       "rcF": 0,
       "rcA": 0,
-      "psF": 45,
+      "psF": 44,
       "psA": 56,
       "cF": 4,
-      "cA": 4.7,
-      "stF": 5.3,
-      "stA": 5,
-      "sntF": 4,
-      "sntA": 4.7
+      "cA": 4.4,
+      "stF": 5,
+      "stA": 5.4,
+      "sntF": 4.7,
+      "sntA": 5.4
     },
     "Fiorentina": {
       "pos": 16,
@@ -2506,31 +2506,31 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 10,
-    "bttsAccuracy": 66.7,
+    "bttsHits": 11,
+    "bttsAccuracy": 73.3,
     "overUnderEvaluated": 15,
     "overUnderHits": 9,
     "overUnderAccuracy": 60,
-    "overallAccuracy": 63.3,
-    "exactScoreHits": 4,
-    "exactScoreAccuracy": 26.7,
+    "overallAccuracy": 66.7,
+    "exactScoreHits": 3,
+    "exactScoreAccuracy": 20,
     "confusionMatrix": {
       "btts": {
-        "predictedYesActualYes": 3,
+        "predictedYesActualYes": 4,
         "predictedYesActualNo": 4,
-        "predictedNoActualYes": 1,
+        "predictedNoActualYes": 0,
         "predictedNoActualNo": 7
       },
       "overUnder": {
-        "predictedOverActualOver": 7,
-        "predictedOverActualUnder": 6,
-        "predictedUnderActualOver": 0,
-        "predictedUnderActualUnder": 2
+        "predictedOverActualOver": 8,
+        "predictedOverActualUnder": 5,
+        "predictedUnderActualOver": 1,
+        "predictedUnderActualUnder": 1
       }
     },
-    "logLoss": 0.5991,
-    "brierScore": 0.2095,
-    "simulatedRoi": 21
+    "logLoss": 0.5639,
+    "brierScore": 0.1935,
+    "simulatedRoi": 27.3
   },
   "parameters": {
     "homeAdvantage": 1.18,
