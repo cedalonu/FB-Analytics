@@ -1,109 +1,38 @@
 {
   "leagueId": "1",
   "leagueName": "Premier League",
-  "timestamp": "2026-12-03T06:43:06.504Z",
+  "timestamp": "2026-12-04T14:33:50.396Z",
   "fixtures": [
     {
-      "id": "fix_1_1_Tottenham",
-      "leagueId": "1",
-      "leagueName": "Premier League",
-      "dateRaw": "Thu 03/12",
-      "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "20:00",
-      "homeTeam": "Tottenham",
-      "awayTeam": "Fulham",
-      "odds": {
-        "home": 1.8,
-        "draw": 3.98,
-        "away": 4.82
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.1,
-        "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 1.58,
-        "bttsProbability": 0.2614,
-        "bttsNoProbability": 0.7386,
-        "over25Probability": 0.2116,
-        "under25Probability": 0.7884,
-        "homeWinProbability": 0.5789,
-        "drawProbability": 0.3432,
-        "awayWinProbability": 0.1981,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.2197
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 46,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1695,
-          "awayElo": 1595,
-          "eloWinProb": 0.721
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.1,
-        "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 1.58,
-        "bttsProbability": 0.2614,
-        "bttsNoProbability": 0.7386,
-        "over25Probability": 0.2116,
-        "under25Probability": 0.7884,
-        "homeWinProbability": 0.5789,
-        "drawProbability": 0.3432,
-        "awayWinProbability": 0.1981,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.2197
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 46,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1695,
-          "awayElo": 1595,
-          "eloWinProb": 0.721
-        }
-      },
-      "confidenceScore": 79
-    },
-    {
-      "id": "fix_1_2_Chelsea",
+      "id": "fix_1_1_Chelsea",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "12:30",
       "homeTeam": "Chelsea",
       "awayTeam": "Liverpool",
       "odds": {
-        "home": 3.32,
-        "draw": 3.94,
-        "away": 2.17
+        "home": 3.33,
+        "draw": 3.96,
+        "away": 2.16
       },
       "prediction": {
         "homeExpectedGoals": 1.37,
-        "awayExpectedGoals": 3.8,
-        "totalExpectedGoals": 5.17,
-        "bttsProbability": 0.7009,
-        "bttsNoProbability": 0.2991,
-        "over25Probability": 0.8488,
-        "under25Probability": 0.1512,
-        "homeWinProbability": 0.2158,
-        "drawProbability": 0.1085,
-        "awayWinProbability": 0.6874,
+        "awayExpectedGoals": 3.83,
+        "totalExpectedGoals": 5.2,
+        "bttsProbability": 0.6991,
+        "bttsNoProbability": 0.3009,
+        "over25Probability": 0.8491,
+        "under25Probability": 0.1509,
+        "homeWinProbability": 0.2126,
+        "drawProbability": 0.1068,
+        "awayWinProbability": 0.6909,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0712
+          "probability": 0.0709
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -111,26 +40,26 @@
         "overUnderConfidence": 56,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1706,
+          "homeElo": 1702,
           "awayElo": 1803,
-          "eloWinProb": 0.454
+          "eloWinProb": 0.448
         }
       },
       "pred": {
         "homeExpectedGoals": 1.37,
-        "awayExpectedGoals": 3.8,
-        "totalExpectedGoals": 5.17,
-        "bttsProbability": 0.7009,
-        "bttsNoProbability": 0.2991,
-        "over25Probability": 0.8488,
-        "under25Probability": 0.1512,
-        "homeWinProbability": 0.2158,
-        "drawProbability": 0.1085,
-        "awayWinProbability": 0.6874,
+        "awayExpectedGoals": 3.83,
+        "totalExpectedGoals": 5.2,
+        "bttsProbability": 0.6991,
+        "bttsNoProbability": 0.3009,
+        "over25Probability": 0.8491,
+        "under25Probability": 0.1509,
+        "homeWinProbability": 0.2126,
+        "drawProbability": 0.1068,
+        "awayWinProbability": 0.6909,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0712
+          "probability": 0.0709
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -138,20 +67,20 @@
         "overUnderConfidence": 56,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1706,
+          "homeElo": 1702,
           "awayElo": 1803,
-          "eloWinProb": 0.454
+          "eloWinProb": 0.448
         }
       },
       "confidenceScore": 85
     },
     {
-      "id": "fix_1_3_AstonVilla",
+      "id": "fix_1_2_AstonVilla",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Aston Villa",
       "awayTeam": "Crystal Palace",
@@ -164,17 +93,17 @@
         "homeExpectedGoals": 2.51,
         "awayExpectedGoals": 0.6,
         "totalExpectedGoals": 3.11,
-        "bttsProbability": 0.4162,
-        "bttsNoProbability": 0.5838,
-        "over25Probability": 0.5961,
-        "under25Probability": 0.4039,
-        "homeWinProbability": 0.7858,
-        "drawProbability": 0.1499,
-        "awayWinProbability": 0.114,
+        "bttsProbability": 0.4168,
+        "bttsNoProbability": 0.5832,
+        "over25Probability": 0.5977,
+        "under25Probability": 0.4023,
+        "homeWinProbability": 0.7863,
+        "drawProbability": 0.1493,
+        "awayWinProbability": 0.1138,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1406
+          "probability": 0.1403
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -191,17 +120,17 @@
         "homeExpectedGoals": 2.51,
         "awayExpectedGoals": 0.6,
         "totalExpectedGoals": 3.11,
-        "bttsProbability": 0.4162,
-        "bttsNoProbability": 0.5838,
-        "over25Probability": 0.5961,
-        "under25Probability": 0.4039,
-        "homeWinProbability": 0.7858,
-        "drawProbability": 0.1499,
-        "awayWinProbability": 0.114,
+        "bttsProbability": 0.4168,
+        "bttsNoProbability": 0.5832,
+        "over25Probability": 0.5977,
+        "under25Probability": 0.4023,
+        "homeWinProbability": 0.7863,
+        "drawProbability": 0.1493,
+        "awayWinProbability": 0.1138,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1406
+          "probability": 0.1403
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -217,12 +146,12 @@
       "confidenceScore": 60
     },
     {
-      "id": "fix_1_4_Bournemouth",
+      "id": "fix_1_3_Bournemouth",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Bournemouth",
       "awayTeam": "Hull",
@@ -232,20 +161,20 @@
         "away": 8
       },
       "prediction": {
-        "homeExpectedGoals": 1.42,
+        "homeExpectedGoals": 1.43,
         "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 1.9,
+        "totalExpectedGoals": 1.91,
         "bttsProbability": 0.2964,
         "bttsNoProbability": 0.7036,
-        "over25Probability": 0.2965,
-        "under25Probability": 0.7035,
-        "homeWinProbability": 0.6235,
-        "drawProbability": 0.2829,
-        "awayWinProbability": 0.1925,
+        "over25Probability": 0.2993,
+        "under25Probability": 0.7007,
+        "homeWinProbability": 0.628,
+        "drawProbability": 0.2806,
+        "awayWinProbability": 0.1896,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2057
+          "probability": 0.2055
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -254,25 +183,25 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1758,
-          "awayElo": 1699,
-          "eloWinProb": 0.671
+          "awayElo": 1695,
+          "eloWinProb": 0.676
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.42,
+        "homeExpectedGoals": 1.43,
         "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 1.9,
+        "totalExpectedGoals": 1.91,
         "bttsProbability": 0.2964,
         "bttsNoProbability": 0.7036,
-        "over25Probability": 0.2965,
-        "under25Probability": 0.7035,
-        "homeWinProbability": 0.6235,
-        "drawProbability": 0.2829,
-        "awayWinProbability": 0.1925,
+        "over25Probability": 0.2993,
+        "under25Probability": 0.7007,
+        "homeWinProbability": 0.628,
+        "drawProbability": 0.2806,
+        "awayWinProbability": 0.1896,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2057
+          "probability": 0.2055
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -281,19 +210,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1758,
-          "awayElo": 1699,
-          "eloWinProb": 0.671
+          "awayElo": 1695,
+          "eloWinProb": 0.676
         }
       },
       "confidenceScore": 70
     },
     {
-      "id": "fix_1_5_Leeds",
+      "id": "fix_1_4_Leeds",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Leeds",
       "awayTeam": "Ipswich",
@@ -303,91 +232,91 @@
         "away": 7.19
       },
       "prediction": {
-        "homeExpectedGoals": 3.81,
+        "homeExpectedGoals": 3.84,
         "awayExpectedGoals": 0.41,
-        "totalExpectedGoals": 4.22,
-        "bttsProbability": 0.3193,
-        "bttsNoProbability": 0.6807,
-        "over25Probability": 0.7522,
-        "under25Probability": 0.2478,
-        "homeWinProbability": 0.8522,
-        "drawProbability": 0.0514,
-        "awayWinProbability": 0.088,
+        "totalExpectedGoals": 4.26,
+        "bttsProbability": 0.3177,
+        "bttsNoProbability": 0.6823,
+        "over25Probability": 0.7546,
+        "under25Probability": 0.2454,
+        "homeWinProbability": 0.8537,
+        "drawProbability": 0.05,
+        "awayWinProbability": 0.0863,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1349
+          "probability": 0.1342
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
+        "overUnderConfidence": 41,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1737,
-          "awayElo": 1589,
-          "eloWinProb": 0.773
+          "awayElo": 1585,
+          "eloWinProb": 0.777
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.81,
+        "homeExpectedGoals": 3.84,
         "awayExpectedGoals": 0.41,
-        "totalExpectedGoals": 4.22,
-        "bttsProbability": 0.3193,
-        "bttsNoProbability": 0.6807,
-        "over25Probability": 0.7522,
-        "under25Probability": 0.2478,
-        "homeWinProbability": 0.8522,
-        "drawProbability": 0.0514,
-        "awayWinProbability": 0.088,
+        "totalExpectedGoals": 4.26,
+        "bttsProbability": 0.3177,
+        "bttsNoProbability": 0.6823,
+        "over25Probability": 0.7546,
+        "under25Probability": 0.2454,
+        "homeWinProbability": 0.8537,
+        "drawProbability": 0.05,
+        "awayWinProbability": 0.0863,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1349
+          "probability": 0.1342
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
+        "overUnderConfidence": 41,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1737,
-          "awayElo": 1589,
-          "eloWinProb": 0.773
+          "awayElo": 1585,
+          "eloWinProb": 0.777
         }
       },
       "confidenceScore": 75
     },
     {
-      "id": "fix_1_6_ManUtd",
+      "id": "fix_1_5_ManUtd",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Man Utd",
       "awayTeam": "Coventry",
       "odds": {
-        "home": 1.54,
-        "draw": 4.88,
-        "away": 6.21
+        "home": 1.57,
+        "draw": 4.82,
+        "away": 5.78
       },
       "prediction": {
         "homeExpectedGoals": 2.29,
-        "awayExpectedGoals": 1.14,
-        "totalExpectedGoals": 3.43,
-        "bttsProbability": 0.6156,
-        "bttsNoProbability": 0.3844,
-        "over25Probability": 0.6639,
-        "under25Probability": 0.3361,
-        "homeWinProbability": 0.5658,
-        "drawProbability": 0.2014,
-        "awayWinProbability": 0.3016,
+        "awayExpectedGoals": 1.15,
+        "totalExpectedGoals": 3.44,
+        "bttsProbability": 0.6164,
+        "bttsNoProbability": 0.3836,
+        "over25Probability": 0.6653,
+        "under25Probability": 0.3347,
+        "homeWinProbability": 0.5664,
+        "drawProbability": 0.2009,
+        "awayWinProbability": 0.3013,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0968
+          "probability": 0.0967
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -402,19 +331,19 @@
       },
       "pred": {
         "homeExpectedGoals": 2.29,
-        "awayExpectedGoals": 1.14,
-        "totalExpectedGoals": 3.43,
-        "bttsProbability": 0.6156,
-        "bttsNoProbability": 0.3844,
-        "over25Probability": 0.6639,
-        "under25Probability": 0.3361,
-        "homeWinProbability": 0.5658,
-        "drawProbability": 0.2014,
-        "awayWinProbability": 0.3016,
+        "awayExpectedGoals": 1.15,
+        "totalExpectedGoals": 3.44,
+        "bttsProbability": 0.6164,
+        "bttsNoProbability": 0.3836,
+        "over25Probability": 0.6653,
+        "under25Probability": 0.3347,
+        "homeWinProbability": 0.5664,
+        "drawProbability": 0.2009,
+        "awayWinProbability": 0.3013,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0968
+          "probability": 0.0967
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -427,15 +356,15 @@
           "eloWinProb": 0.46
         }
       },
-      "confidenceScore": 66
+      "confidenceScore": 67
     },
     {
-      "id": "fix_1_7_NottinghamForest",
+      "id": "fix_1_6_NottinghamForest",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "17:30",
       "homeTeam": "Nottingham Forest",
       "awayTeam": "Brighton",
@@ -448,17 +377,17 @@
         "homeExpectedGoals": 0.64,
         "awayExpectedGoals": 1.77,
         "totalExpectedGoals": 2.41,
-        "bttsProbability": 0.3961,
-        "bttsNoProbability": 0.6039,
-        "over25Probability": 0.4313,
-        "under25Probability": 0.5687,
-        "homeWinProbability": 0.1936,
-        "drawProbability": 0.2362,
-        "awayWinProbability": 0.6525,
+        "bttsProbability": 0.3971,
+        "bttsNoProbability": 0.6029,
+        "over25Probability": 0.4324,
+        "under25Probability": 0.5676,
+        "homeWinProbability": 0.1937,
+        "drawProbability": 0.236,
+        "awayWinProbability": 0.6526,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1536
+          "probability": 0.1531
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -475,17 +404,17 @@
         "homeExpectedGoals": 0.64,
         "awayExpectedGoals": 1.77,
         "totalExpectedGoals": 2.41,
-        "bttsProbability": 0.3961,
-        "bttsNoProbability": 0.6039,
-        "over25Probability": 0.4313,
-        "under25Probability": 0.5687,
-        "homeWinProbability": 0.1936,
-        "drawProbability": 0.2362,
-        "awayWinProbability": 0.6525,
+        "bttsProbability": 0.3971,
+        "bttsNoProbability": 0.6029,
+        "over25Probability": 0.4324,
+        "under25Probability": 0.5676,
+        "homeWinProbability": 0.1937,
+        "drawProbability": 0.236,
+        "awayWinProbability": 0.6526,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1536
+          "probability": 0.1531
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -501,35 +430,35 @@
       "confidenceScore": 60
     },
     {
-      "id": "fix_1_8_Brentford",
+      "id": "fix_1_7_Brentford",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "20:00",
       "homeTeam": "Brentford",
       "awayTeam": "Man City",
       "odds": {
-        "home": 3.41,
-        "draw": 4,
-        "away": 2.12
+        "home": 3.58,
+        "draw": 4.05,
+        "away": 2.05
       },
       "prediction": {
         "homeExpectedGoals": 1.93,
         "awayExpectedGoals": 1.06,
-        "totalExpectedGoals": 2.99,
-        "bttsProbability": 0.5651,
-        "bttsNoProbability": 0.4349,
-        "over25Probability": 0.574,
-        "under25Probability": 0.426,
-        "homeWinProbability": 0.5523,
-        "drawProbability": 0.232,
-        "awayWinProbability": 0.2964,
+        "totalExpectedGoals": 3,
+        "bttsProbability": 0.566,
+        "bttsNoProbability": 0.434,
+        "over25Probability": 0.5755,
+        "under25Probability": 0.4245,
+        "homeWinProbability": 0.5528,
+        "drawProbability": 0.2315,
+        "awayWinProbability": 0.2961,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1091
+          "probability": 0.1088
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -545,18 +474,18 @@
       "pred": {
         "homeExpectedGoals": 1.93,
         "awayExpectedGoals": 1.06,
-        "totalExpectedGoals": 2.99,
-        "bttsProbability": 0.5651,
-        "bttsNoProbability": 0.4349,
-        "over25Probability": 0.574,
-        "under25Probability": 0.426,
-        "homeWinProbability": 0.5523,
-        "drawProbability": 0.232,
-        "awayWinProbability": 0.2964,
+        "totalExpectedGoals": 3,
+        "bttsProbability": 0.566,
+        "bttsNoProbability": 0.434,
+        "over25Probability": 0.5755,
+        "under25Probability": 0.4245,
+        "homeWinProbability": 0.5528,
+        "drawProbability": 0.2315,
+        "awayWinProbability": 0.2961,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1091
+          "probability": 0.1088
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -569,15 +498,15 @@
           "eloWinProb": 0.523
         }
       },
-      "confidenceScore": 57
+      "confidenceScore": 58
     },
     {
-      "id": "fix_1_9_Everton",
+      "id": "fix_1_8_Everton",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "14:00",
       "homeTeam": "Everton",
       "awayTeam": "Fulham",
@@ -587,91 +516,91 @@
         "away": 3.21
       },
       "prediction": {
-        "homeExpectedGoals": 1.04,
-        "awayExpectedGoals": 0.51,
-        "totalExpectedGoals": 1.55,
-        "bttsProbability": 0.264,
-        "bttsNoProbability": 0.736,
-        "over25Probability": 0.2031,
-        "under25Probability": 0.7969,
-        "homeWinProbability": 0.5467,
-        "drawProbability": 0.3543,
-        "awayWinProbability": 0.223,
+        "homeExpectedGoals": 1.05,
+        "awayExpectedGoals": 0.56,
+        "totalExpectedGoals": 1.61,
+        "bttsProbability": 0.2855,
+        "bttsNoProbability": 0.7145,
+        "over25Probability": 0.2195,
+        "under25Probability": 0.7805,
+        "homeWinProbability": 0.5347,
+        "drawProbability": 0.3495,
+        "awayWinProbability": 0.2381,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2196
+          "probability": 0.2067
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 48,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1661,
-          "awayElo": 1595,
-          "eloWinProb": 0.68
+          "awayElo": 1607,
+          "eloWinProb": 0.665
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.04,
-        "awayExpectedGoals": 0.51,
-        "totalExpectedGoals": 1.55,
-        "bttsProbability": 0.264,
-        "bttsNoProbability": 0.736,
-        "over25Probability": 0.2031,
-        "under25Probability": 0.7969,
-        "homeWinProbability": 0.5467,
-        "drawProbability": 0.3543,
-        "awayWinProbability": 0.223,
+        "homeExpectedGoals": 1.05,
+        "awayExpectedGoals": 0.56,
+        "totalExpectedGoals": 1.61,
+        "bttsProbability": 0.2855,
+        "bttsNoProbability": 0.7145,
+        "over25Probability": 0.2195,
+        "under25Probability": 0.7805,
+        "homeWinProbability": 0.5347,
+        "drawProbability": 0.3495,
+        "awayWinProbability": 0.2381,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2196
+          "probability": 0.2067
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 48,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1661,
-          "awayElo": 1595,
-          "eloWinProb": 0.68
+          "awayElo": 1607,
+          "eloWinProb": 0.665
         }
       },
-      "confidenceScore": 80
+      "confidenceScore": 78
     },
     {
-      "id": "fix_1_10_Newcastle",
+      "id": "fix_1_9_Newcastle",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "14:00",
       "homeTeam": "Newcastle",
       "awayTeam": "Sunderland",
       "odds": {
-        "home": 1.81,
-        "draw": 3.98,
-        "away": 4.72
+        "home": 1.84,
+        "draw": 3.88,
+        "away": 4.67
       },
       "prediction": {
-        "homeExpectedGoals": 2.83,
-        "awayExpectedGoals": 0.92,
-        "totalExpectedGoals": 3.75,
-        "bttsProbability": 0.564,
-        "bttsNoProbability": 0.436,
-        "over25Probability": 0.7136,
-        "under25Probability": 0.2864,
-        "homeWinProbability": 0.7629,
-        "drawProbability": 0.1458,
-        "awayWinProbability": 0.1368,
+        "homeExpectedGoals": 2.82,
+        "awayExpectedGoals": 0.93,
+        "totalExpectedGoals": 3.74,
+        "bttsProbability": 0.5663,
+        "bttsNoProbability": 0.4337,
+        "over25Probability": 0.7134,
+        "under25Probability": 0.2866,
+        "homeWinProbability": 0.7599,
+        "drawProbability": 0.1469,
+        "awayWinProbability": 0.1392,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.0944
+          "probability": 0.094
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -679,26 +608,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1699,
+          "homeElo": 1695,
           "awayElo": 1547,
-          "eloWinProb": 0.777
+          "eloWinProb": 0.773
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.83,
-        "awayExpectedGoals": 0.92,
-        "totalExpectedGoals": 3.75,
-        "bttsProbability": 0.564,
-        "bttsNoProbability": 0.436,
-        "over25Probability": 0.7136,
-        "under25Probability": 0.2864,
-        "homeWinProbability": 0.7629,
-        "drawProbability": 0.1458,
-        "awayWinProbability": 0.1368,
+        "homeExpectedGoals": 2.82,
+        "awayExpectedGoals": 0.93,
+        "totalExpectedGoals": 3.74,
+        "bttsProbability": 0.5663,
+        "bttsNoProbability": 0.4337,
+        "over25Probability": 0.7134,
+        "under25Probability": 0.2866,
+        "homeWinProbability": 0.7599,
+        "drawProbability": 0.1469,
+        "awayWinProbability": 0.1392,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.0944
+          "probability": 0.094
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -706,20 +635,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1699,
+          "homeElo": 1695,
           "awayElo": 1547,
-          "eloWinProb": 0.777
+          "eloWinProb": 0.773
         }
       },
       "confidenceScore": 71
     },
     {
-      "id": "fix_1_11_Tottenham",
+      "id": "fix_1_10_Tottenham",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "16:30",
       "homeTeam": "Tottenham",
       "awayTeam": "Arsenal",
@@ -729,20 +658,20 @@
         "away": 2.08
       },
       "prediction": {
-        "homeExpectedGoals": 0.76,
-        "awayExpectedGoals": 1.26,
-        "totalExpectedGoals": 2.02,
-        "bttsProbability": 0.3881,
-        "bttsNoProbability": 0.6119,
-        "over25Probability": 0.328,
-        "under25Probability": 0.672,
-        "homeWinProbability": 0.2682,
-        "drawProbability": 0.3088,
-        "awayWinProbability": 0.531,
+        "homeExpectedGoals": 0.75,
+        "awayExpectedGoals": 1.22,
+        "totalExpectedGoals": 1.97,
+        "bttsProbability": 0.3787,
+        "bttsNoProbability": 0.6213,
+        "over25Probability": 0.315,
+        "under25Probability": 0.685,
+        "homeWinProbability": 0.2792,
+        "drawProbability": 0.3143,
+        "awayWinProbability": 0.5165,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.16
+          "probability": 0.1631
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -750,26 +679,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1695,
+          "homeElo": 1715,
           "awayElo": 1856,
-          "eloWinProb": 0.365
+          "eloWinProb": 0.392
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.76,
-        "awayExpectedGoals": 1.26,
-        "totalExpectedGoals": 2.02,
-        "bttsProbability": 0.3881,
-        "bttsNoProbability": 0.6119,
-        "over25Probability": 0.328,
-        "under25Probability": 0.672,
-        "homeWinProbability": 0.2682,
-        "drawProbability": 0.3088,
-        "awayWinProbability": 0.531,
+        "homeExpectedGoals": 0.75,
+        "awayExpectedGoals": 1.22,
+        "totalExpectedGoals": 1.97,
+        "bttsProbability": 0.3787,
+        "bttsNoProbability": 0.6213,
+        "over25Probability": 0.315,
+        "under25Probability": 0.685,
+        "homeWinProbability": 0.2792,
+        "drawProbability": 0.3143,
+        "awayWinProbability": 0.5165,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.16
+          "probability": 0.1631
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -777,20 +706,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1695,
+          "homeElo": 1715,
           "awayElo": 1856,
-          "eloWinProb": 0.365
+          "eloWinProb": 0.392
         }
       },
-      "confidenceScore": 67
+      "confidenceScore": 69
     },
     {
-      "id": "fix_1_12_Fulham",
+      "id": "fix_1_11_Fulham",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Fulham",
       "awayTeam": "Brentford",
@@ -800,20 +729,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.03,
-        "awayExpectedGoals": 2.94,
-        "totalExpectedGoals": 3.97,
-        "bttsProbability": 0.6054,
-        "bttsNoProbability": 0.3946,
-        "over25Probability": 0.7466,
-        "under25Probability": 0.2534,
-        "homeWinProbability": 0.1853,
-        "drawProbability": 0.1439,
-        "awayWinProbability": 0.7142,
+        "homeExpectedGoals": 1.06,
+        "awayExpectedGoals": 2.89,
+        "totalExpectedGoals": 3.95,
+        "bttsProbability": 0.6139,
+        "bttsNoProbability": 0.3861,
+        "over25Probability": 0.7444,
+        "under25Probability": 0.2556,
+        "homeWinProbability": 0.1957,
+        "drawProbability": 0.1492,
+        "awayWinProbability": 0.701,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.084
+          "probability": 0.0853
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -821,26 +750,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1595,
+          "homeElo": 1607,
           "awayElo": 1770,
-          "eloWinProb": 0.347
+          "eloWinProb": 0.363
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.03,
-        "awayExpectedGoals": 2.94,
-        "totalExpectedGoals": 3.97,
-        "bttsProbability": 0.6054,
-        "bttsNoProbability": 0.3946,
-        "over25Probability": 0.7466,
-        "under25Probability": 0.2534,
-        "homeWinProbability": 0.1853,
-        "drawProbability": 0.1439,
-        "awayWinProbability": 0.7142,
+        "homeExpectedGoals": 1.06,
+        "awayExpectedGoals": 2.89,
+        "totalExpectedGoals": 3.95,
+        "bttsProbability": 0.6139,
+        "bttsNoProbability": 0.3861,
+        "over25Probability": 0.7444,
+        "under25Probability": 0.2556,
+        "homeWinProbability": 0.1957,
+        "drawProbability": 0.1492,
+        "awayWinProbability": 0.701,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.084
+          "probability": 0.0853
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -848,20 +777,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1595,
+          "homeElo": 1607,
           "awayElo": 1770,
-          "eloWinProb": 0.347
+          "eloWinProb": 0.363
         }
       },
-      "confidenceScore": 75
+      "confidenceScore": 74
     },
     {
-      "id": "fix_1_13_Ipswich",
+      "id": "fix_1_12_Ipswich",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Ipswich",
       "awayTeam": "Newcastle",
@@ -872,19 +801,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.23,
-        "awayExpectedGoals": 1.92,
-        "totalExpectedGoals": 3.15,
-        "bttsProbability": 0.6097,
-        "bttsNoProbability": 0.3903,
-        "over25Probability": 0.6095,
-        "under25Probability": 0.3905,
-        "homeWinProbability": 0.306,
-        "drawProbability": 0.2338,
-        "awayWinProbability": 0.5415,
+        "awayExpectedGoals": 1.93,
+        "totalExpectedGoals": 3.16,
+        "bttsProbability": 0.6107,
+        "bttsNoProbability": 0.3893,
+        "over25Probability": 0.6107,
+        "under25Probability": 0.3893,
+        "homeWinProbability": 0.3063,
+        "drawProbability": 0.2336,
+        "awayWinProbability": 0.5413,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.107
+          "probability": 0.1069
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -892,26 +821,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1589,
-          "awayElo": 1699,
+          "homeElo": 1585,
+          "awayElo": 1695,
           "eloWinProb": 0.436
         }
       },
       "pred": {
         "homeExpectedGoals": 1.23,
-        "awayExpectedGoals": 1.92,
-        "totalExpectedGoals": 3.15,
-        "bttsProbability": 0.6097,
-        "bttsNoProbability": 0.3903,
-        "over25Probability": 0.6095,
-        "under25Probability": 0.3905,
-        "homeWinProbability": 0.306,
-        "drawProbability": 0.2338,
-        "awayWinProbability": 0.5415,
+        "awayExpectedGoals": 1.93,
+        "totalExpectedGoals": 3.16,
+        "bttsProbability": 0.6107,
+        "bttsNoProbability": 0.3893,
+        "over25Probability": 0.6107,
+        "under25Probability": 0.3893,
+        "homeWinProbability": 0.3063,
+        "drawProbability": 0.2336,
+        "awayWinProbability": 0.5413,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.107
+          "probability": 0.1069
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -919,20 +848,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1589,
-          "awayElo": 1699,
+          "homeElo": 1585,
+          "awayElo": 1695,
           "eloWinProb": 0.436
         }
       },
       "confidenceScore": 61
     },
     {
-      "id": "fix_1_14_Liverpool",
+      "id": "fix_1_13_Liverpool",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Liverpool",
       "awayTeam": "Leeds",
@@ -945,17 +874,17 @@
         "homeExpectedGoals": 1.4,
         "awayExpectedGoals": 0.75,
         "totalExpectedGoals": 2.15,
-        "bttsProbability": 0.4055,
-        "bttsNoProbability": 0.5945,
-        "over25Probability": 0.3636,
-        "under25Probability": 0.6364,
-        "homeWinProbability": 0.5729,
-        "drawProbability": 0.2901,
-        "awayWinProbability": 0.2385,
+        "bttsProbability": 0.4063,
+        "bttsNoProbability": 0.5937,
+        "over25Probability": 0.3649,
+        "under25Probability": 0.6351,
+        "homeWinProbability": 0.5734,
+        "drawProbability": 0.2895,
+        "awayWinProbability": 0.2383,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1554
+          "probability": 0.1551
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -972,17 +901,17 @@
         "homeExpectedGoals": 1.4,
         "awayExpectedGoals": 0.75,
         "totalExpectedGoals": 2.15,
-        "bttsProbability": 0.4055,
-        "bttsNoProbability": 0.5945,
-        "over25Probability": 0.3636,
-        "under25Probability": 0.6364,
-        "homeWinProbability": 0.5729,
-        "drawProbability": 0.2901,
-        "awayWinProbability": 0.2385,
+        "bttsProbability": 0.4063,
+        "bttsNoProbability": 0.5937,
+        "over25Probability": 0.3649,
+        "under25Probability": 0.6351,
+        "homeWinProbability": 0.5734,
+        "drawProbability": 0.2895,
+        "awayWinProbability": 0.2383,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1554
+          "probability": 0.1551
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -998,12 +927,12 @@
       "confidenceScore": 64
     },
     {
-      "id": "fix_1_15_ManCity",
+      "id": "fix_1_14_ManCity",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "17:30",
       "homeTeam": "Man City",
       "awayTeam": "Chelsea",
@@ -1013,65 +942,190 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.79,
-        "awayExpectedGoals": 1.19,
-        "totalExpectedGoals": 4.98,
-        "bttsProbability": 0.6539,
-        "bttsNoProbability": 0.3461,
-        "over25Probability": 0.834,
-        "under25Probability": 0.166,
-        "homeWinProbability": 0.7715,
-        "drawProbability": 0.0998,
-        "awayWinProbability": 0.1378,
+        "homeExpectedGoals": 3.83,
+        "awayExpectedGoals": 1.18,
+        "totalExpectedGoals": 5.01,
+        "bttsProbability": 0.6515,
+        "bttsNoProbability": 0.3485,
+        "over25Probability": 0.8346,
+        "under25Probability": 0.1654,
+        "homeWinProbability": 0.7746,
+        "drawProbability": 0.0977,
+        "awayWinProbability": 0.1349,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0742
+          "probability": 0.0737
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 53,
+        "overUnderConfidence": 54,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1819,
-          "awayElo": 1706,
-          "eloWinProb": 0.736
+          "awayElo": 1702,
+          "eloWinProb": 0.74
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.79,
-        "awayExpectedGoals": 1.19,
-        "totalExpectedGoals": 4.98,
-        "bttsProbability": 0.6539,
-        "bttsNoProbability": 0.3461,
-        "over25Probability": 0.834,
-        "under25Probability": 0.166,
-        "homeWinProbability": 0.7715,
-        "drawProbability": 0.0998,
-        "awayWinProbability": 0.1378,
+        "homeExpectedGoals": 3.83,
+        "awayExpectedGoals": 1.18,
+        "totalExpectedGoals": 5.01,
+        "bttsProbability": 0.6515,
+        "bttsNoProbability": 0.3485,
+        "over25Probability": 0.8346,
+        "under25Probability": 0.1654,
+        "homeWinProbability": 0.7746,
+        "drawProbability": 0.0977,
+        "awayWinProbability": 0.1349,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0742
+          "probability": 0.0737
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 53,
+        "overUnderConfidence": 54,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1819,
-          "awayElo": 1706,
-          "eloWinProb": 0.736
+          "awayElo": 1702,
+          "eloWinProb": 0.74
         }
       },
       "confidenceScore": 83
+    },
+    {
+      "id": "fix_1_15_Arsenal",
+      "leagueId": "1",
+      "leagueName": "Premier League",
+      "dateRaw": "Sun 13/12",
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 2,
+      "time": "14:00",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Bournemouth",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 3.31,
+        "awayExpectedGoals": 0.88,
+        "totalExpectedGoals": 4.2,
+        "bttsProbability": 0.5564,
+        "bttsNoProbability": 0.4436,
+        "over25Probability": 0.7691,
+        "under25Probability": 0.2309,
+        "homeWinProbability": 0.7778,
+        "drawProbability": 0.1094,
+        "awayWinProbability": 0.138,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0911
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1856,
+          "awayElo": 1758,
+          "eloWinProb": 0.719
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 3.31,
+        "awayExpectedGoals": 0.88,
+        "totalExpectedGoals": 4.2,
+        "bttsProbability": 0.5564,
+        "bttsNoProbability": 0.4436,
+        "over25Probability": 0.7691,
+        "under25Probability": 0.2309,
+        "homeWinProbability": 0.7778,
+        "drawProbability": 0.1094,
+        "awayWinProbability": 0.138,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0911
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1856,
+          "awayElo": 1758,
+          "eloWinProb": 0.719
+        }
+      },
+      "confidenceScore": 77
     }
   ],
   "results": [
     {
-      "id": "res_1_1_AstonVilla",
+      "id": "res_1_1_Tottenham",
+      "leagueId": "1",
+      "leagueName": "Premier League",
+      "dateRaw": "Thu 03-Dec-2026",
+      "dateIso": "2026-12-10T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "20:00",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Fulham",
+      "score": "1-1",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "totalGoals": 2,
+      "actualBtts": true,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 1.09,
+        "awayExpectedGoals": 0.51,
+        "totalExpectedGoals": 1.61,
+        "bttsProbability": 0.2738,
+        "bttsNoProbability": 0.7262,
+        "over25Probability": 0.2183,
+        "under25Probability": 0.7817,
+        "homeWinProbability": 0.5746,
+        "drawProbability": 0.3435,
+        "awayWinProbability": 0.2021,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.2125
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 45,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1715,
+          "awayElo": 1607,
+          "eloWinProb": 0.73
+        },
+        "matchFingerprint": "1_tottenham_fulham_Thu 03-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-04T14:33:50.392Z",
+        "auditHash": "SHA256-IMMUTABLE-33B91105-2026-12-04",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": true,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_1_2_AstonVilla",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1090,17 +1144,17 @@
         "homeExpectedGoals": 1.36,
         "awayExpectedGoals": 0.67,
         "totalExpectedGoals": 2.03,
-        "bttsProbability": 0.369,
-        "bttsNoProbability": 0.631,
-        "over25Probability": 0.3308,
-        "under25Probability": 0.6692,
-        "homeWinProbability": 0.5584,
-        "drawProbability": 0.2954,
-        "awayWinProbability": 0.2496,
+        "bttsProbability": 0.3698,
+        "bttsNoProbability": 0.6302,
+        "over25Probability": 0.332,
+        "under25Probability": 0.668,
+        "homeWinProbability": 0.5589,
+        "drawProbability": 0.2948,
+        "awayWinProbability": 0.2494,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.172
+          "probability": 0.1717
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1113,8 +1167,8 @@
           "eloWinProb": 0.613
         },
         "matchFingerprint": "1_aston villa_everton_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.501Z",
-        "auditHash": "SHA256-IMMUTABLE-34DE472-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-31491063-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_1_2_Bournemouth",
+      "id": "res_1_3_Bournemouth",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1141,20 +1195,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.03,
+        "homeExpectedGoals": 1.04,
         "awayExpectedGoals": 0.81,
-        "totalExpectedGoals": 1.84,
-        "bttsProbability": 0.3657,
-        "bttsNoProbability": 0.6343,
-        "over25Probability": 0.2813,
-        "under25Probability": 0.7187,
-        "homeWinProbability": 0.4395,
-        "drawProbability": 0.337,
-        "awayWinProbability": 0.3415,
+        "totalExpectedGoals": 1.85,
+        "bttsProbability": 0.3666,
+        "bttsNoProbability": 0.6334,
+        "over25Probability": 0.2823,
+        "under25Probability": 0.7177,
+        "homeWinProbability": 0.44,
+        "drawProbability": 0.3365,
+        "awayWinProbability": 0.3413,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.1661
+          "probability": 0.1655
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1167,8 +1221,8 @@
           "eloWinProb": 0.527
         },
         "matchFingerprint": "1_bournemouth_brighton_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.501Z",
-        "auditHash": "SHA256-IMMUTABLE-4DDA7D90-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-769966D8-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_1_3_Brentford",
+      "id": "res_1_4_Brentford",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1197,18 +1251,18 @@
       "prediction": {
         "homeExpectedGoals": 1.17,
         "awayExpectedGoals": 0.64,
-        "totalExpectedGoals": 1.81,
-        "bttsProbability": 0.3342,
-        "bttsNoProbability": 0.6658,
-        "over25Probability": 0.2728,
-        "under25Probability": 0.7272,
-        "homeWinProbability": 0.476,
-        "drawProbability": 0.3256,
-        "awayWinProbability": 0.3123,
+        "totalExpectedGoals": 1.82,
+        "bttsProbability": 0.3349,
+        "bttsNoProbability": 0.6651,
+        "over25Probability": 0.2739,
+        "under25Probability": 0.7261,
+        "homeWinProbability": 0.4765,
+        "drawProbability": 0.3251,
+        "awayWinProbability": 0.3122,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1837
+          "probability": 0.1835
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1221,8 +1275,8 @@
           "eloWinProb": 0.47
         },
         "matchFingerprint": "1_brentford_arsenal_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.501Z",
-        "auditHash": "SHA256-IMMUTABLE-56C8791B-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-67C4EE7B-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_1_4_Newcastle",
+      "id": "res_1_5_Newcastle",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1249,20 +1303,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.71,
+        "homeExpectedGoals": 2.7,
         "awayExpectedGoals": 0.64,
         "totalExpectedGoals": 3.35,
-        "bttsProbability": 0.4411,
-        "bttsNoProbability": 0.5589,
-        "over25Probability": 0.6439,
-        "under25Probability": 0.3561,
-        "homeWinProbability": 0.7972,
-        "drawProbability": 0.135,
-        "awayWinProbability": 0.1106,
+        "bttsProbability": 0.4432,
+        "bttsNoProbability": 0.5568,
+        "over25Probability": 0.6432,
+        "under25Probability": 0.3568,
+        "homeWinProbability": 0.7946,
+        "drawProbability": 0.1362,
+        "awayWinProbability": 0.1126,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1289
+          "probability": 0.1286
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1270,13 +1324,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1699,
+          "homeElo": 1695,
           "awayElo": 1529,
-          "eloWinProb": 0.795
+          "eloWinProb": 0.791
         },
         "matchFingerprint": "1_newcastle_man utd_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-21D87438-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-4FF17538-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_1_5_Chelsea",
+      "id": "res_1_6_Chelsea",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1304,19 +1358,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.93,
-        "totalExpectedGoals": 5.43,
-        "bttsProbability": 0.5474,
-        "bttsNoProbability": 0.4526,
-        "over25Probability": 0.8206,
-        "under25Probability": 0.1794,
-        "homeWinProbability": 0.8262,
-        "drawProbability": 0.0558,
-        "awayWinProbability": 0.0812,
+        "awayExpectedGoals": 0.94,
+        "totalExpectedGoals": 5.44,
+        "bttsProbability": 0.5499,
+        "bttsNoProbability": 0.4501,
+        "over25Probability": 0.8211,
+        "under25Probability": 0.1789,
+        "homeWinProbability": 0.8245,
+        "drawProbability": 0.0562,
+        "awayWinProbability": 0.0827,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0749
+          "probability": 0.0744
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1324,13 +1378,13 @@
         "overUnderConfidence": 51,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1706,
+          "homeElo": 1702,
           "awayElo": 1507,
-          "eloWinProb": 0.82
+          "eloWinProb": 0.817
         },
         "matchFingerprint": "1_chelsea_crystal palace_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-3C7D73F6-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-25FE340D-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_1_6_Hull",
+      "id": "res_1_7_Hull",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1358,19 +1412,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 1.99,
-        "awayExpectedGoals": 0.62,
-        "totalExpectedGoals": 2.62,
-        "bttsProbability": 0.4053,
-        "bttsNoProbability": 0.5947,
-        "over25Probability": 0.4846,
-        "under25Probability": 0.5154,
-        "homeWinProbability": 0.6961,
-        "drawProbability": 0.207,
-        "awayWinProbability": 0.1687,
+        "awayExpectedGoals": 0.63,
+        "totalExpectedGoals": 2.61,
+        "bttsProbability": 0.407,
+        "bttsNoProbability": 0.593,
+        "over25Probability": 0.4841,
+        "under25Probability": 0.5159,
+        "homeWinProbability": 0.6928,
+        "drawProbability": 0.2081,
+        "awayWinProbability": 0.1713,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1452
+          "probability": 0.1446
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1378,13 +1432,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1699,
+          "homeElo": 1695,
           "awayElo": 1613,
-          "eloWinProb": 0.705
+          "eloWinProb": 0.7
         },
         "matchFingerprint": "1_hull_nottingham forest_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-393F546C-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-3791CF38-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1449,7 @@
       }
     },
     {
-      "id": "res_1_7_Liverpool",
+      "id": "res_1_8_Liverpool",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1411,20 +1465,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.5,
+        "homeExpectedGoals": 3.51,
         "awayExpectedGoals": 0.55,
-        "totalExpectedGoals": 4.05,
-        "bttsProbability": 0.4001,
-        "bttsNoProbability": 0.5999,
-        "over25Probability": 0.7427,
-        "under25Probability": 0.2573,
-        "homeWinProbability": 0.8696,
-        "drawProbability": 0.0747,
-        "awayWinProbability": 0.0644,
+        "totalExpectedGoals": 4.06,
+        "bttsProbability": 0.4004,
+        "bttsNoProbability": 0.5996,
+        "over25Probability": 0.7438,
+        "under25Probability": 0.2562,
+        "homeWinProbability": 0.8697,
+        "drawProbability": 0.0742,
+        "awayWinProbability": 0.0643,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1246
+          "probability": 0.1244
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1437,8 +1491,8 @@
           "eloWinProb": 0.864
         },
         "matchFingerprint": "1_liverpool_sunderland_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-A5C6E28-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-20108A5-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_1_8_ManCity",
+      "id": "res_1_9_ManCity",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1465,20 +1519,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.01,
+        "homeExpectedGoals": 2.02,
         "awayExpectedGoals": 0.84,
-        "totalExpectedGoals": 2.85,
-        "bttsProbability": 0.4975,
-        "bttsNoProbability": 0.5025,
-        "over25Probability": 0.5419,
-        "under25Probability": 0.4581,
-        "homeWinProbability": 0.6611,
-        "drawProbability": 0.2167,
-        "awayWinProbability": 0.1973,
+        "totalExpectedGoals": 2.86,
+        "bttsProbability": 0.4983,
+        "bttsNoProbability": 0.5017,
+        "over25Probability": 0.5434,
+        "under25Probability": 0.4566,
+        "homeWinProbability": 0.6617,
+        "drawProbability": 0.2162,
+        "awayWinProbability": 0.1971,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1169
+          "probability": 0.1167
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1491,8 +1545,8 @@
           "eloWinProb": 0.7
         },
         "matchFingerprint": "1_man city_leeds_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-122FE9D7-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.393Z",
+        "auditHash": "SHA256-IMMUTABLE-24691939-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1557,7 @@
       }
     },
     {
-      "id": "res_1_9_Coventry",
+      "id": "res_1_10_Coventry",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Tue 01-Dec-2026",
@@ -1519,20 +1573,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 3.13,
+        "homeExpectedGoals": 3.15,
         "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 4.68,
-        "bttsProbability": 0.7447,
-        "bttsNoProbability": 0.2553,
-        "over25Probability": 0.8305,
-        "under25Probability": 0.1695,
-        "homeWinProbability": 0.659,
-        "drawProbability": 0.155,
-        "awayWinProbability": 0.2305,
+        "totalExpectedGoals": 4.7,
+        "bttsProbability": 0.7435,
+        "bttsNoProbability": 0.2565,
+        "over25Probability": 0.8319,
+        "under25Probability": 0.1681,
+        "homeWinProbability": 0.664,
+        "drawProbability": 0.1531,
+        "awayWinProbability": 0.2262,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0734
+          "probability": 0.0735
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1541,12 +1595,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1622,
-          "awayElo": 1589,
-          "eloWinProb": 0.637
+          "awayElo": 1585,
+          "eloWinProb": 0.643
         },
         "matchFingerprint": "1_coventry_ipswich_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-6E7E749B-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.394Z",
+        "auditHash": "SHA256-IMMUTABLE-46A76790-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_1_10_Arsenal",
+      "id": "res_1_11_Arsenal",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1575,18 +1629,18 @@
       "prediction": {
         "homeExpectedGoals": 2.19,
         "awayExpectedGoals": 1.09,
-        "totalExpectedGoals": 3.27,
-        "bttsProbability": 0.5926,
-        "bttsNoProbability": 0.4074,
-        "over25Probability": 0.6335,
-        "under25Probability": 0.3665,
-        "homeWinProbability": 0.6255,
-        "drawProbability": 0.2086,
-        "awayWinProbability": 0.2377,
+        "totalExpectedGoals": 3.28,
+        "bttsProbability": 0.5934,
+        "bttsNoProbability": 0.4066,
+        "over25Probability": 0.635,
+        "under25Probability": 0.365,
+        "homeWinProbability": 0.6261,
+        "drawProbability": 0.2081,
+        "awayWinProbability": 0.2374,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0984
+          "probability": 0.0983
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1599,8 +1653,8 @@
           "eloWinProb": 0.643
         },
         "matchFingerprint": "1_arsenal_man city_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-58F1E1BF-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.394Z",
+        "auditHash": "SHA256-IMMUTABLE-1286F4AA-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_1_11_Brighton",
+      "id": "res_1_12_Brighton",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1627,20 +1681,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 3.33,
+        "homeExpectedGoals": 3.36,
         "awayExpectedGoals": 0.31,
-        "totalExpectedGoals": 3.64,
-        "bttsProbability": 0.2514,
-        "bttsNoProbability": 0.7486,
-        "over25Probability": 0.6832,
-        "under25Probability": 0.3168,
-        "homeWinProbability": 0.8405,
-        "drawProbability": 0.0642,
-        "awayWinProbability": 0.1042,
+        "totalExpectedGoals": 3.67,
+        "bttsProbability": 0.2503,
+        "bttsNoProbability": 0.7497,
+        "over25Probability": 0.6871,
+        "under25Probability": 0.3129,
+        "homeWinProbability": 0.8428,
+        "drawProbability": 0.0626,
+        "awayWinProbability": 0.1024,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.162
+          "probability": 0.1617
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1649,12 +1703,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1804,
-          "awayElo": 1699,
-          "eloWinProb": 0.727
+          "awayElo": 1695,
+          "eloWinProb": 0.731
         },
         "matchFingerprint": "1_brighton_newcastle_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-465886B-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.394Z",
+        "auditHash": "SHA256-IMMUTABLE-6700EA13-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_1_12_CrystalPalace",
+      "id": "res_1_13_CrystalPalace",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1681,20 +1735,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.06,
-        "awayExpectedGoals": 3.31,
-        "totalExpectedGoals": 4.38,
-        "bttsProbability": 0.6201,
-        "bttsNoProbability": 0.3799,
-        "over25Probability": 0.7917,
-        "under25Probability": 0.2083,
-        "homeWinProbability": 0.1659,
-        "drawProbability": 0.1203,
-        "awayWinProbability": 0.7428,
+        "homeExpectedGoals": 1.07,
+        "awayExpectedGoals": 3.3,
+        "totalExpectedGoals": 4.37,
+        "bttsProbability": 0.6231,
+        "bttsNoProbability": 0.3769,
+        "over25Probability": 0.7914,
+        "under25Probability": 0.2086,
+        "homeWinProbability": 0.169,
+        "drawProbability": 0.1219,
+        "awayWinProbability": 0.739,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.081
+          "probability": 0.0811
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1703,12 +1757,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1507,
-          "awayElo": 1699,
-          "eloWinProb": 0.325
+          "awayElo": 1695,
+          "eloWinProb": 0.33
         },
         "matchFingerprint": "1_crystal palace_hull_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-2F92972F-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.394Z",
+        "auditHash": "SHA256-IMMUTABLE-3ACC4176-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1719,7 +1773,7 @@
       }
     },
     {
-      "id": "res_1_13_Fulham",
+      "id": "res_1_14_Fulham",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1735,20 +1789,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.44,
-        "awayExpectedGoals": 3.3,
-        "totalExpectedGoals": 4.74,
-        "bttsProbability": 0.7226,
-        "bttsNoProbability": 0.2774,
-        "over25Probability": 0.8317,
-        "under25Probability": 0.1683,
-        "homeWinProbability": 0.2108,
-        "drawProbability": 0.1403,
-        "awayWinProbability": 0.6851,
+        "homeExpectedGoals": 1.48,
+        "awayExpectedGoals": 3.24,
+        "totalExpectedGoals": 4.72,
+        "bttsProbability": 0.7312,
+        "bttsNoProbability": 0.2688,
+        "over25Probability": 0.8319,
+        "under25Probability": 0.1681,
+        "homeWinProbability": 0.223,
+        "drawProbability": 0.1454,
+        "awayWinProbability": 0.6707,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0753
+          "probability": 0.0747
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1756,13 +1810,13 @@
         "overUnderConfidence": 53,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1595,
+          "homeElo": 1607,
           "awayElo": 1758,
-          "eloWinProb": 0.363
+          "eloWinProb": 0.379
         },
         "matchFingerprint": "1_fulham_bournemouth_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-5138E9A-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.394Z",
+        "auditHash": "SHA256-IMMUTABLE-7E13432F-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1773,7 +1827,7 @@
       }
     },
     {
-      "id": "res_1_14_Sunderland",
+      "id": "res_1_15_Sunderland",
       "leagueId": "1",
       "leagueName": "Premier League",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1790,93 +1844,39 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 0.88,
-        "totalExpectedGoals": 1.13,
-        "bttsProbability": 0.1334,
-        "bttsNoProbability": 0.8666,
-        "over25Probability": 0.105,
-        "under25Probability": 0.895,
-        "homeWinProbability": 0.1975,
-        "drawProbability": 0.4076,
-        "awayWinProbability": 0.5375,
+        "awayExpectedGoals": 0.91,
+        "totalExpectedGoals": 1.16,
+        "bttsProbability": 0.136,
+        "bttsNoProbability": 0.864,
+        "over25Probability": 0.1109,
+        "under25Probability": 0.8891,
+        "homeWinProbability": 0.1865,
+        "drawProbability": 0.399,
+        "awayWinProbability": 0.5542,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.3283
+          "probability": 0.3193
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 59,
+        "bttsConfidence": 58,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 63,
+        "overUnderConfidence": 62,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1547,
-          "awayElo": 1695,
-          "eloWinProb": 0.383
+          "awayElo": 1715,
+          "eloWinProb": 0.356
         },
         "matchFingerprint": "1_sunderland_tottenham_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-3F5D152-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:50.394Z",
+        "auditHash": "SHA256-IMMUTABLE-43DDFEB1-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": true,
         "overUnderHit": true,
         "bothHit": true,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_1_15_Everton",
-      "leagueId": "1",
-      "leagueName": "Premier League",
-      "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "12:00",
-      "homeTeam": "Everton",
-      "awayTeam": "Liverpool",
-      "score": "1-1",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "totalGoals": 2,
-      "actualBtts": true,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 0.76,
-        "awayExpectedGoals": 1.96,
-        "totalExpectedGoals": 2.71,
-        "bttsProbability": 0.4609,
-        "bttsNoProbability": 0.5391,
-        "over25Probability": 0.5089,
-        "under25Probability": 0.4911,
-        "homeWinProbability": 0.2213,
-        "drawProbability": 0.2189,
-        "awayWinProbability": 0.6358,
-        "predictedScore": {
-          "home": 0,
-          "away": 2,
-          "probability": 0.1271
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1661,
-          "awayElo": 1803,
-          "eloWinProb": 0.391
-        },
-        "matchFingerprint": "1_everton_liverpool_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:06.502Z",
-        "auditHash": "SHA256-IMMUTABLE-2F42F997-2026-12-03",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": false,
-        "bothHit": false,
         "exactScoreHit": false
       }
     }
@@ -2099,8 +2099,39 @@
       "sntF": 4.9,
       "sntA": 5.3
     },
-    "Chelsea": {
+    "Tottenham": {
       "pos": 8,
+      "team": "Tottenham",
+      "p": 13,
+      "hw": 3,
+      "hd": 2,
+      "hl": 2,
+      "hf": 10,
+      "ha": 7,
+      "aw": 2,
+      "ad": 2,
+      "al": 2,
+      "af": 5,
+      "aa": 5,
+      "gd": 3,
+      "pts": 19,
+      "ppg": 1.46,
+      "form": "",
+      "ycF": 2.3,
+      "ycA": 2.2,
+      "rcF": 0.3,
+      "rcA": 0.3,
+      "psF": 63,
+      "psA": 37,
+      "cF": 5.5,
+      "cA": 4,
+      "stF": 3.2,
+      "stA": 3.8,
+      "sntF": 4.5,
+      "sntA": 5.8
+    },
+    "Chelsea": {
+      "pos": 9,
       "team": "Chelsea",
       "p": 13,
       "hw": 4,
@@ -2131,7 +2162,7 @@
       "sntA": 2.5
     },
     "Newcastle": {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle",
       "p": 13,
       "hw": 2,
@@ -2162,7 +2193,7 @@
       "sntA": 5.8
     },
     "Hull": {
-      "pos": 10,
+      "pos": 11,
       "team": "Hull",
       "p": 13,
       "hw": 2,
@@ -2191,37 +2222,6 @@
       "stA": 5.8,
       "sntF": 4.2,
       "sntA": 4.5
-    },
-    "Tottenham": {
-      "pos": 11,
-      "team": "Tottenham",
-      "p": 12,
-      "hw": 3,
-      "hd": 1,
-      "hl": 2,
-      "hf": 9,
-      "ha": 6,
-      "aw": 2,
-      "ad": 2,
-      "al": 2,
-      "af": 5,
-      "aa": 5,
-      "gd": 3,
-      "pts": 18,
-      "ppg": 1.5,
-      "form": "",
-      "ycF": 2.3,
-      "ycA": 2.2,
-      "rcF": 0.3,
-      "rcA": 0.3,
-      "psF": 63,
-      "psA": 37,
-      "cF": 5.5,
-      "cA": 4,
-      "stF": 3.2,
-      "stA": 3.8,
-      "sntF": 4.5,
-      "sntA": 5.8
     },
     "Aston Villa": {
       "pos": 12,
@@ -2347,8 +2347,39 @@
       "sntF": 8.6,
       "sntA": 4.7
     },
-    "Ipswich": {
+    "Fulham": {
       "pos": 16,
+      "team": "Fulham",
+      "p": 13,
+      "hw": 1,
+      "hd": 2,
+      "hl": 3,
+      "hf": 8,
+      "ha": 10,
+      "aw": 1,
+      "ad": 4,
+      "al": 2,
+      "af": 5,
+      "aa": 6,
+      "gd": -3,
+      "pts": 12,
+      "ppg": 0.92,
+      "form": "",
+      "ycF": 2.4,
+      "ycA": 0.7,
+      "rcF": 0,
+      "rcA": 0,
+      "psF": 51,
+      "psA": 49,
+      "cF": 5.3,
+      "cA": 4.9,
+      "stF": 3.6,
+      "stA": 3,
+      "sntF": 3.9,
+      "sntA": 5.6
+    },
+    "Ipswich": {
+      "pos": 17,
       "team": "Ipswich",
       "p": 13,
       "hw": 2,
@@ -2377,37 +2408,6 @@
       "stA": 6.3,
       "sntF": 4.4,
       "sntA": 7.7
-    },
-    "Fulham": {
-      "pos": 17,
-      "team": "Fulham",
-      "p": 12,
-      "hw": 1,
-      "hd": 2,
-      "hl": 3,
-      "hf": 8,
-      "ha": 10,
-      "aw": 1,
-      "ad": 3,
-      "al": 2,
-      "af": 4,
-      "aa": 5,
-      "gd": -3,
-      "pts": 11,
-      "ppg": 0.91,
-      "form": "",
-      "ycF": 2.5,
-      "ycA": 0.7,
-      "rcF": 0,
-      "rcA": 0,
-      "psF": 52,
-      "psA": 48,
-      "cF": 6,
-      "cA": 4.8,
-      "stF": 3.5,
-      "stA": 3.3,
-      "sntF": 3.7,
-      "sntA": 6
     },
     "Sunderland": {
       "pos": 18,
@@ -2509,9 +2509,9 @@
     "bttsHits": 8,
     "bttsAccuracy": 53.3,
     "overUnderEvaluated": 15,
-    "overUnderHits": 10,
-    "overUnderAccuracy": 66.7,
-    "overallAccuracy": 60,
+    "overUnderHits": 11,
+    "overUnderAccuracy": 73.3,
+    "overallAccuracy": 63.3,
     "exactScoreHits": 2,
     "exactScoreAccuracy": 13.3,
     "confusionMatrix": {
@@ -2523,14 +2523,14 @@
       },
       "overUnder": {
         "predictedOverActualOver": 6,
-        "predictedOverActualUnder": 4,
+        "predictedOverActualUnder": 3,
         "predictedUnderActualOver": 1,
-        "predictedUnderActualUnder": 4
+        "predictedUnderActualUnder": 5
       }
     },
-    "logLoss": 0.6377,
-    "brierScore": 0.2252,
-    "simulatedRoi": 14.6
+    "logLoss": 0.6392,
+    "brierScore": 0.2257,
+    "simulatedRoi": 21
   },
   "parameters": {
     "homeAdvantage": 1.18,

@@ -1,7 +1,7 @@
 {
   "leagueId": "4",
   "leagueName": "League Two",
-  "timestamp": "2026-12-03T06:43:10.963Z",
+  "timestamp": "2026-12-04T14:33:55.732Z",
   "fixtures": [
     {
       "id": "fix_4_1_Tranmere",
@@ -9,14 +9,14 @@
       "leagueName": "League Two",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Tranmere",
       "awayTeam": "Salford",
       "odds": {
-        "home": 3.03,
-        "draw": 3.56,
-        "away": 2.24
+        "home": 2.97,
+        "draw": 3.57,
+        "away": 2.25
       },
       "prediction": {
         "homeExpectedGoals": 1.64,
@@ -75,12 +75,83 @@
       "confidenceScore": 74
     },
     {
-      "id": "fix_4_2_Chesterfield",
+      "id": "fix_4_2_Walsall",
+      "leagueId": "4",
+      "leagueName": "League Two",
+      "dateRaw": "Sat 05/12",
+      "dateIso": "2026-12-05T12:00:00.000Z",
+      "daysFromNow": 1,
+      "time": "15:00",
+      "homeTeam": "Walsall",
+      "awayTeam": "Crawley Town",
+      "odds": {
+        "home": 1.55,
+        "draw": 4.5,
+        "away": 5.5
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.57,
+        "awayExpectedGoals": 0.51,
+        "totalExpectedGoals": 3.08,
+        "bttsProbability": 0.3723,
+        "bttsNoProbability": 0.6277,
+        "over25Probability": 0.5904,
+        "under25Probability": 0.4096,
+        "homeWinProbability": 0.8243,
+        "drawProbability": 0.1365,
+        "awayWinProbability": 0.0838,
+        "predictedScore": {
+          "home": 2,
+          "away": 0,
+          "probability": 0.1513
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1801,
+          "awayElo": 1560,
+          "eloWinProb": 0.853
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.57,
+        "awayExpectedGoals": 0.51,
+        "totalExpectedGoals": 3.08,
+        "bttsProbability": 0.3723,
+        "bttsNoProbability": 0.6277,
+        "over25Probability": 0.5904,
+        "under25Probability": 0.4096,
+        "homeWinProbability": 0.8243,
+        "drawProbability": 0.1365,
+        "awayWinProbability": 0.0838,
+        "predictedScore": {
+          "home": 2,
+          "away": 0,
+          "probability": 0.1513
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1801,
+          "awayElo": 1560,
+          "eloWinProb": 0.853
+        }
+      },
+      "confidenceScore": 63
+    },
+    {
+      "id": "fix_4_3_Chesterfield",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "12:30",
       "homeTeam": "Chesterfield",
       "awayTeam": "Grimsby",
@@ -146,12 +217,12 @@
       "confidenceScore": 83
     },
     {
-      "id": "fix_4_3_Tranmere",
+      "id": "fix_4_4_Tranmere",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "12:30",
       "homeTeam": "Tranmere",
       "awayTeam": "York",
@@ -217,12 +288,12 @@
       "confidenceScore": 67
     },
     {
-      "id": "fix_4_4_Barnet",
+      "id": "fix_4_5_Barnet",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Barnet",
       "awayTeam": "Northampton",
@@ -288,12 +359,12 @@
       "confidenceScore": 67
     },
     {
-      "id": "fix_4_5_BristolRovers",
+      "id": "fix_4_6_BristolRovers",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Bristol Rovers",
       "awayTeam": "Accrington Stanley",
@@ -359,12 +430,12 @@
       "confidenceScore": 66
     },
     {
-      "id": "fix_4_6_Cheltenham",
+      "id": "fix_4_7_Cheltenham",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Cheltenham",
       "awayTeam": "Crewe",
@@ -430,12 +501,12 @@
       "confidenceScore": 64
     },
     {
-      "id": "fix_4_7_CrawleyTown",
+      "id": "fix_4_8_CrawleyTown",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Crawley Town",
       "awayTeam": "Newport County",
@@ -501,12 +572,12 @@
       "confidenceScore": 59
     },
     {
-      "id": "fix_4_8_Exeter",
+      "id": "fix_4_9_Exeter",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Exeter",
       "awayTeam": "Rochdale",
@@ -572,12 +643,12 @@
       "confidenceScore": 85
     },
     {
-      "id": "fix_4_9_FleetwoodTown",
+      "id": "fix_4_10_FleetwoodTown",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Fleetwood Town",
       "awayTeam": "Swindon",
@@ -643,12 +714,12 @@
       "confidenceScore": 85
     },
     {
-      "id": "fix_4_10_Oldham",
+      "id": "fix_4_11_Oldham",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Oldham",
       "awayTeam": "Gillingham",
@@ -714,12 +785,12 @@
       "confidenceScore": 56
     },
     {
-      "id": "fix_4_11_Rotherham",
+      "id": "fix_4_12_Rotherham",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Rotherham",
       "awayTeam": "Walsall",
@@ -785,12 +856,12 @@
       "confidenceScore": 78
     },
     {
-      "id": "fix_4_12_Salford",
+      "id": "fix_4_13_Salford",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Salford",
       "awayTeam": "Colchester",
@@ -856,12 +927,12 @@
       "confidenceScore": 69
     },
     {
-      "id": "fix_4_13_Shrewsbury",
+      "id": "fix_4_14_Shrewsbury",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:00",
       "homeTeam": "Shrewsbury",
       "awayTeam": "Port Vale",
@@ -927,12 +998,12 @@
       "confidenceScore": 60
     },
     {
-      "id": "fix_4_14_Colchester",
+      "id": "fix_4_15_Colchester",
       "leagueId": "4",
       "leagueName": "League Two",
       "dateRaw": "Tue 15/12",
       "dateIso": "2026-12-08T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "19:45",
       "homeTeam": "Colchester",
       "awayTeam": "Port Vale",
@@ -996,77 +1067,6 @@
         }
       },
       "confidenceScore": 69
-    },
-    {
-      "id": "fix_4_15_Crewe",
-      "leagueId": "4",
-      "leagueName": "League Two",
-      "dateRaw": "Thu 17/12",
-      "dateIso": "2026-12-03T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "20:00",
-      "homeTeam": "Crewe",
-      "awayTeam": "Salford",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.7,
-        "awayExpectedGoals": 3.11,
-        "totalExpectedGoals": 4.81,
-        "bttsProbability": 0.7704,
-        "bttsNoProbability": 0.2296,
-        "over25Probability": 0.8431,
-        "under25Probability": 0.1569,
-        "homeWinProbability": 0.2814,
-        "drawProbability": 0.1604,
-        "awayWinProbability": 0.6046,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0696
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 43,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 55,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1760,
-          "awayElo": 1849,
-          "eloWinProb": 0.466
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.7,
-        "awayExpectedGoals": 3.11,
-        "totalExpectedGoals": 4.81,
-        "bttsProbability": 0.7704,
-        "bttsNoProbability": 0.2296,
-        "over25Probability": 0.8431,
-        "under25Probability": 0.1569,
-        "homeWinProbability": 0.2814,
-        "drawProbability": 0.1604,
-        "awayWinProbability": 0.6046,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0696
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 43,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 55,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1760,
-          "awayElo": 1849,
-          "eloWinProb": 0.466
-        }
-      },
-      "confidenceScore": 84
     }
   ],
   "results": [
@@ -1113,8 +1113,8 @@
           "eloWinProb": 0.486
         },
         "matchFingerprint": "4_accrington stanley_crewe_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-5F158EF0-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.729Z",
+        "auditHash": "SHA256-IMMUTABLE-7FE7750B-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1167,8 +1167,8 @@
           "eloWinProb": 0.874
         },
         "matchFingerprint": "4_barnet_rotherham_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-42755F9C-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.729Z",
+        "auditHash": "SHA256-IMMUTABLE-634745B7-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1221,8 +1221,8 @@
           "eloWinProb": 0.656
         },
         "matchFingerprint": "4_cheltenham_rochdale_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-79F2C2B2-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.729Z",
+        "auditHash": "SHA256-IMMUTABLE-5920DC97-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1275,8 +1275,8 @@
           "eloWinProb": 0.735
         },
         "matchFingerprint": "4_chesterfield_exeter_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-76F475A0-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.729Z",
+        "auditHash": "SHA256-IMMUTABLE-6839A445-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1329,8 +1329,8 @@
           "eloWinProb": 0.351
         },
         "matchFingerprint": "4_crawley town_port vale_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-6797CB4C-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.729Z",
+        "auditHash": "SHA256-IMMUTABLE-46C5E531-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1383,8 +1383,8 @@
           "eloWinProb": 0.767
         },
         "matchFingerprint": "4_gillingham_swindon_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-6B60E323-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.729Z",
+        "auditHash": "SHA256-IMMUTABLE-73CD36C2-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1437,8 +1437,8 @@
           "eloWinProb": 0.83
         },
         "matchFingerprint": "4_grimsby_colchester_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-2F8126ED-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-EAF3E28-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1491,8 +1491,8 @@
           "eloWinProb": 0.463
         },
         "matchFingerprint": "4_newport county_walsall_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-42A1314C-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-63731A11-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1545,8 +1545,8 @@
           "eloWinProb": 0.477
         },
         "matchFingerprint": "4_northampton_fleetwood town_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-277A0F50-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-6A8268B-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1599,8 +1599,8 @@
           "eloWinProb": 0.524
         },
         "matchFingerprint": "4_oldham_bristol rovers_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-6BE0D819-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-4B0EEF54-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1653,8 +1653,8 @@
           "eloWinProb": 0.769
         },
         "matchFingerprint": "4_york_shrewsbury_Tue 01-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-2E80F56E-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-DAF0CA9-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1707,8 +1707,8 @@
           "eloWinProb": 0.36
         },
         "matchFingerprint": "4_colchester_york_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-3793099A-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-16C120D5-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1761,8 +1761,8 @@
           "eloWinProb": 0.501
         },
         "matchFingerprint": "4_crewe_grimsby_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.962Z",
-        "auditHash": "SHA256-IMMUTABLE-766DDF2C-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-68C0380F-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1815,8 +1815,8 @@
           "eloWinProb": 0.636
         },
         "matchFingerprint": "4_fleetwood town_accrington stanley_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.963Z",
-        "auditHash": "SHA256-IMMUTABLE-5E128F5D-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-3D40A6B7-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
@@ -1869,8 +1869,8 @@
           "eloWinProb": 0.623
         },
         "matchFingerprint": "4_port vale_newport county_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-03T06:43:10.963Z",
-        "auditHash": "SHA256-IMMUTABLE-8DDB165-2026-12-03",
+        "lockedAt": "2026-12-04T14:33:55.730Z",
+        "auditHash": "SHA256-IMMUTABLE-29AF9A0B-2026-12-04",
         "isImmutable": true
       },
       "evaluation": {
