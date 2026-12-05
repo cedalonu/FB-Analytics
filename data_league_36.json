@@ -1,109 +1,38 @@
 {
   "leagueId": "36",
   "leagueName": "Eredivisie",
-  "timestamp": "2026-12-04T14:34:11.918Z",
+  "timestamp": "2026-12-05T15:25:29.647Z",
   "fixtures": [
     {
-      "id": "fix_36_1_Telstar",
-      "leagueId": "36",
-      "leagueName": "Eredivisie",
-      "dateRaw": "Fri 04/12",
-      "dateIso": "2026-12-04T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "19:00",
-      "homeTeam": "Telstar",
-      "awayTeam": "FC Groningen",
-      "odds": {
-        "home": 3.01,
-        "draw": 3.8,
-        "away": 2.24
-      },
-      "prediction": {
-        "homeExpectedGoals": 2.62,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 6.62,
-        "bttsProbability": 0.8586,
-        "bttsNoProbability": 0.1414,
-        "over25Probability": 0.9043,
-        "under25Probability": 0.0957,
-        "homeWinProbability": 0.3057,
-        "drawProbability": 0.1401,
-        "awayWinProbability": 0.5665,
-        "predictedScore": {
-          "home": 2,
-          "away": 3,
-          "probability": 0.0488
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 57,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 65,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1564,
-          "awayElo": 1658,
-          "eloWinProb": 0.458
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 2.62,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 6.62,
-        "bttsProbability": 0.8586,
-        "bttsNoProbability": 0.1414,
-        "over25Probability": 0.9043,
-        "under25Probability": 0.0957,
-        "homeWinProbability": 0.3057,
-        "drawProbability": 0.1401,
-        "awayWinProbability": 0.5665,
-        "predictedScore": {
-          "home": 2,
-          "away": 3,
-          "probability": 0.0488
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 57,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 65,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1564,
-          "awayElo": 1658,
-          "eloWinProb": 0.458
-        }
-      },
-      "confidenceScore": 90
-    },
-    {
-      "id": "fix_36_2_WillemII",
+      "id": "fix_36_1_WillemII",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:30",
       "homeTeam": "Willem II",
       "awayTeam": "Feyenoord",
       "odds": {
-        "home": 13.8,
-        "draw": 8.1,
-        "away": 1.18
+        "home": 12.5,
+        "draw": 7.3,
+        "away": 1.24
       },
       "prediction": {
         "homeExpectedGoals": 0.55,
         "awayExpectedGoals": 4,
         "totalExpectedGoals": 4.55,
-        "bttsProbability": 0.3956,
-        "bttsNoProbability": 0.6044,
-        "over25Probability": 0.7809,
-        "under25Probability": 0.2191,
-        "homeWinProbability": 0.0644,
-        "drawProbability": 0.053,
-        "awayWinProbability": 0.8679,
+        "bttsProbability": 0.3966,
+        "bttsNoProbability": 0.6034,
+        "over25Probability": 0.7811,
+        "under25Probability": 0.2189,
+        "homeWinProbability": 0.0645,
+        "drawProbability": 0.0532,
+        "awayWinProbability": 0.8677,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1126
+          "probability": 0.1124
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -120,17 +49,17 @@
         "homeExpectedGoals": 0.55,
         "awayExpectedGoals": 4,
         "totalExpectedGoals": 4.55,
-        "bttsProbability": 0.3956,
-        "bttsNoProbability": 0.6044,
-        "over25Probability": 0.7809,
-        "under25Probability": 0.2191,
-        "homeWinProbability": 0.0644,
-        "drawProbability": 0.053,
-        "awayWinProbability": 0.8679,
+        "bttsProbability": 0.3966,
+        "bttsNoProbability": 0.6034,
+        "over25Probability": 0.7811,
+        "under25Probability": 0.2189,
+        "homeWinProbability": 0.0645,
+        "drawProbability": 0.0532,
+        "awayWinProbability": 0.8677,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1126
+          "probability": 0.1124
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -146,35 +75,35 @@
       "confidenceScore": 78
     },
     {
-      "id": "fix_36_3_SpartaRotterdam",
+      "id": "fix_36_2_SpartaRotterdam",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "17:45",
       "homeTeam": "Sparta Rotterdam",
       "awayTeam": "N.E.C.",
       "odds": {
-        "home": 3.3,
-        "draw": 3.96,
-        "away": 2.05
+        "home": 3.34,
+        "draw": 4.26,
+        "away": 1.99
       },
       "prediction": {
-        "homeExpectedGoals": 1.48,
-        "awayExpectedGoals": 2.92,
-        "totalExpectedGoals": 4.4,
-        "bttsProbability": 0.7261,
-        "bttsNoProbability": 0.2739,
-        "over25Probability": 0.8044,
-        "under25Probability": 0.1956,
-        "homeWinProbability": 0.3005,
-        "drawProbability": 0.1656,
-        "awayWinProbability": 0.5851,
+        "homeExpectedGoals": 1.49,
+        "awayExpectedGoals": 2.93,
+        "totalExpectedGoals": 4.42,
+        "bttsProbability": 0.7275,
+        "bttsNoProbability": 0.2725,
+        "over25Probability": 0.8062,
+        "under25Probability": 0.1938,
+        "homeWinProbability": 0.3003,
+        "drawProbability": 0.165,
+        "awayWinProbability": 0.5855,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0775
+          "probability": 0.0771
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -188,20 +117,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.48,
-        "awayExpectedGoals": 2.92,
-        "totalExpectedGoals": 4.4,
-        "bttsProbability": 0.7261,
-        "bttsNoProbability": 0.2739,
-        "over25Probability": 0.8044,
-        "under25Probability": 0.1956,
-        "homeWinProbability": 0.3005,
-        "drawProbability": 0.1656,
-        "awayWinProbability": 0.5851,
+        "homeExpectedGoals": 1.49,
+        "awayExpectedGoals": 2.93,
+        "totalExpectedGoals": 4.42,
+        "bttsProbability": 0.7275,
+        "bttsNoProbability": 0.2725,
+        "over25Probability": 0.8062,
+        "under25Probability": 0.1938,
+        "homeWinProbability": 0.3003,
+        "drawProbability": 0.165,
+        "awayWinProbability": 0.5855,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0775
+          "probability": 0.0771
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -214,41 +143,41 @@
           "eloWinProb": 0.547
         }
       },
-      "confidenceScore": 80
+      "confidenceScore": 81
     },
     {
-      "id": "fix_36_4_AZAlkmaar",
+      "id": "fix_36_3_AZAlkmaar",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "19:00",
       "homeTeam": "AZ Alkmaar",
       "awayTeam": "PSV Eindhoven",
       "odds": {
-        "home": 2.84,
-        "draw": 3.92,
-        "away": 2.3
+        "home": 2.69,
+        "draw": 3.95,
+        "away": 2.44
       },
       "prediction": {
-        "homeExpectedGoals": 1.97,
-        "awayExpectedGoals": 2.65,
-        "totalExpectedGoals": 4.62,
-        "bttsProbability": 0.7966,
-        "bttsNoProbability": 0.2034,
-        "over25Probability": 0.8322,
-        "under25Probability": 0.1678,
-        "homeWinProbability": 0.3363,
-        "drawProbability": 0.1895,
-        "awayWinProbability": 0.536,
+        "homeExpectedGoals": 1.98,
+        "awayExpectedGoals": 2.66,
+        "totalExpectedGoals": 4.63,
+        "bttsProbability": 0.798,
+        "bttsNoProbability": 0.202,
+        "over25Probability": 0.8339,
+        "under25Probability": 0.1661,
+        "homeWinProbability": 0.3362,
+        "drawProbability": 0.189,
+        "awayWinProbability": 0.5364,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0682
+          "probability": 0.0678
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 47,
+        "bttsConfidence": 48,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 53,
         "iicdScore": 0.8,
@@ -259,23 +188,23 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.97,
-        "awayExpectedGoals": 2.65,
-        "totalExpectedGoals": 4.62,
-        "bttsProbability": 0.7966,
-        "bttsNoProbability": 0.2034,
-        "over25Probability": 0.8322,
-        "under25Probability": 0.1678,
-        "homeWinProbability": 0.3363,
-        "drawProbability": 0.1895,
-        "awayWinProbability": 0.536,
+        "homeExpectedGoals": 1.98,
+        "awayExpectedGoals": 2.66,
+        "totalExpectedGoals": 4.63,
+        "bttsProbability": 0.798,
+        "bttsNoProbability": 0.202,
+        "over25Probability": 0.8339,
+        "under25Probability": 0.1661,
+        "homeWinProbability": 0.3362,
+        "drawProbability": 0.189,
+        "awayWinProbability": 0.5364,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0682
+          "probability": 0.0678
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 47,
+        "bttsConfidence": 48,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 53,
         "iicdScore": 0.8,
@@ -288,35 +217,35 @@
       "confidenceScore": 83
     },
     {
-      "id": "fix_36_5_FortunaSittard",
+      "id": "fix_36_4_FortunaSittard",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 05/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "20:00",
       "homeTeam": "Fortuna Sittard",
       "awayTeam": "PEC Zwolle",
       "odds": {
-        "home": 2.23,
-        "draw": 3.65,
-        "away": 3.14
+        "home": 2.19,
+        "draw": 3.63,
+        "away": 3.29
       },
       "prediction": {
         "homeExpectedGoals": 1.5,
         "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 2.57,
-        "bttsProbability": 0.5173,
-        "bttsNoProbability": 0.4827,
-        "over25Probability": 0.4734,
-        "under25Probability": 0.5266,
-        "homeWinProbability": 0.5545,
-        "drawProbability": 0.2733,
-        "awayWinProbability": 0.2678,
+        "totalExpectedGoals": 2.58,
+        "bttsProbability": 0.5192,
+        "bttsNoProbability": 0.4808,
+        "over25Probability": 0.4758,
+        "under25Probability": 0.5242,
+        "homeWinProbability": 0.5547,
+        "drawProbability": 0.2727,
+        "awayWinProbability": 0.2679,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1303
+          "probability": 0.13
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -332,18 +261,18 @@
       "pred": {
         "homeExpectedGoals": 1.5,
         "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 2.57,
-        "bttsProbability": 0.5173,
-        "bttsNoProbability": 0.4827,
-        "over25Probability": 0.4734,
-        "under25Probability": 0.5266,
-        "homeWinProbability": 0.5545,
-        "drawProbability": 0.2733,
-        "awayWinProbability": 0.2678,
+        "totalExpectedGoals": 2.58,
+        "bttsProbability": 0.5192,
+        "bttsNoProbability": 0.4808,
+        "over25Probability": 0.4758,
+        "under25Probability": 0.5242,
+        "homeWinProbability": 0.5547,
+        "drawProbability": 0.2727,
+        "awayWinProbability": 0.2679,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1303
+          "probability": 0.13
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -356,15 +285,15 @@
           "eloWinProb": 0.723
         }
       },
-      "confidenceScore": 53
+      "confidenceScore": 52
     },
     {
-      "id": "fix_36_6_SCHeerenveen",
+      "id": "fix_36_5_SCHeerenveen",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "11:15",
       "homeTeam": "SC Heerenveen",
       "awayTeam": "SC Cambuur",
@@ -374,20 +303,20 @@
         "away": 5.36
       },
       "prediction": {
-        "homeExpectedGoals": 2.49,
-        "awayExpectedGoals": 1.25,
-        "totalExpectedGoals": 3.74,
-        "bttsProbability": 0.6561,
-        "bttsNoProbability": 0.3439,
-        "over25Probability": 0.7173,
-        "under25Probability": 0.2827,
-        "homeWinProbability": 0.6701,
-        "drawProbability": 0.1884,
+        "homeExpectedGoals": 2.5,
+        "awayExpectedGoals": 1.26,
+        "totalExpectedGoals": 3.75,
+        "bttsProbability": 0.6578,
+        "bttsNoProbability": 0.3422,
+        "over25Probability": 0.7195,
+        "under25Probability": 0.2805,
+        "homeWinProbability": 0.6703,
+        "drawProbability": 0.1879,
         "awayWinProbability": 0.2047,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.092
+          "probability": 0.0918
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -401,20 +330,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.49,
-        "awayExpectedGoals": 1.25,
-        "totalExpectedGoals": 3.74,
-        "bttsProbability": 0.6561,
-        "bttsNoProbability": 0.3439,
-        "over25Probability": 0.7173,
-        "under25Probability": 0.2827,
-        "homeWinProbability": 0.6701,
-        "drawProbability": 0.1884,
+        "homeExpectedGoals": 2.5,
+        "awayExpectedGoals": 1.26,
+        "totalExpectedGoals": 3.75,
+        "bttsProbability": 0.6578,
+        "bttsNoProbability": 0.3422,
+        "over25Probability": 0.7195,
+        "under25Probability": 0.2805,
+        "homeWinProbability": 0.6703,
+        "drawProbability": 0.1879,
         "awayWinProbability": 0.2047,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.092
+          "probability": 0.0918
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -430,12 +359,12 @@
       "confidenceScore": 72
     },
     {
-      "id": "fix_36_7_Ajax",
+      "id": "fix_36_6_Ajax",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "13:30",
       "homeTeam": "Ajax",
       "awayTeam": "FC Utrecht",
@@ -448,22 +377,22 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.95,
         "totalExpectedGoals": 5.45,
-        "bttsProbability": 0.5533,
-        "bttsNoProbability": 0.4467,
-        "over25Probability": 0.8217,
-        "under25Probability": 0.1783,
-        "homeWinProbability": 0.8386,
-        "drawProbability": 0.0566,
-        "awayWinProbability": 0.0683,
+        "bttsProbability": 0.5546,
+        "bttsNoProbability": 0.4454,
+        "over25Probability": 0.8219,
+        "under25Probability": 0.1781,
+        "homeWinProbability": 0.8383,
+        "drawProbability": 0.0568,
+        "awayWinProbability": 0.0684,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0736
+          "probability": 0.0734
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 51,
+        "overUnderConfidence": 52,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1855,
@@ -475,22 +404,22 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.95,
         "totalExpectedGoals": 5.45,
-        "bttsProbability": 0.5533,
-        "bttsNoProbability": 0.4467,
-        "over25Probability": 0.8217,
-        "under25Probability": 0.1783,
-        "homeWinProbability": 0.8386,
-        "drawProbability": 0.0566,
-        "awayWinProbability": 0.0683,
+        "bttsProbability": 0.5546,
+        "bttsNoProbability": 0.4454,
+        "over25Probability": 0.8219,
+        "under25Probability": 0.1781,
+        "homeWinProbability": 0.8383,
+        "drawProbability": 0.0568,
+        "awayWinProbability": 0.0684,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0736
+          "probability": 0.0734
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 51,
+        "overUnderConfidence": 52,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1855,
@@ -501,12 +430,12 @@
       "confidenceScore": 82
     },
     {
-      "id": "fix_36_8_GoAheadEagles",
+      "id": "fix_36_7_GoAheadEagles",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "13:30",
       "homeTeam": "Go Ahead Eagles",
       "awayTeam": "Twente",
@@ -516,25 +445,25 @@
         "away": 1.6
       },
       "prediction": {
-        "homeExpectedGoals": 0.87,
-        "awayExpectedGoals": 3.29,
-        "totalExpectedGoals": 4.17,
-        "bttsProbability": 0.5517,
-        "bttsNoProbability": 0.4483,
-        "over25Probability": 0.7656,
-        "under25Probability": 0.2344,
-        "homeWinProbability": 0.1439,
-        "drawProbability": 0.1098,
-        "awayWinProbability": 0.772,
+        "homeExpectedGoals": 0.88,
+        "awayExpectedGoals": 3.31,
+        "totalExpectedGoals": 4.18,
+        "bttsProbability": 0.5529,
+        "bttsNoProbability": 0.4471,
+        "over25Probability": 0.7674,
+        "under25Probability": 0.2326,
+        "homeWinProbability": 0.1437,
+        "drawProbability": 0.1091,
+        "awayWinProbability": 0.7723,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0924
+          "probability": 0.092
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
+        "overUnderConfidence": 43,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1653,
@@ -543,25 +472,25 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.87,
-        "awayExpectedGoals": 3.29,
-        "totalExpectedGoals": 4.17,
-        "bttsProbability": 0.5517,
-        "bttsNoProbability": 0.4483,
-        "over25Probability": 0.7656,
-        "under25Probability": 0.2344,
-        "homeWinProbability": 0.1439,
-        "drawProbability": 0.1098,
-        "awayWinProbability": 0.772,
+        "homeExpectedGoals": 0.88,
+        "awayExpectedGoals": 3.31,
+        "totalExpectedGoals": 4.18,
+        "bttsProbability": 0.5529,
+        "bttsNoProbability": 0.4471,
+        "over25Probability": 0.7674,
+        "under25Probability": 0.2326,
+        "homeWinProbability": 0.1437,
+        "drawProbability": 0.1091,
+        "awayWinProbability": 0.7723,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0924
+          "probability": 0.092
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
+        "overUnderConfidence": 43,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1653,
@@ -572,12 +501,12 @@
       "confidenceScore": 77
     },
     {
-      "id": "fix_36_9_ADODenHaag",
+      "id": "fix_36_8_ADODenHaag",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 06/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:45",
       "homeTeam": "ADO Den Haag",
       "awayTeam": "Excelsior",
@@ -588,24 +517,24 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.66,
-        "awayExpectedGoals": 2.76,
-        "totalExpectedGoals": 4.42,
-        "bttsProbability": 0.7549,
-        "bttsNoProbability": 0.2451,
-        "over25Probability": 0.8091,
-        "under25Probability": 0.1909,
-        "homeWinProbability": 0.2976,
-        "drawProbability": 0.1801,
-        "awayWinProbability": 0.5802,
+        "awayExpectedGoals": 2.77,
+        "totalExpectedGoals": 4.43,
+        "bttsProbability": 0.7563,
+        "bttsNoProbability": 0.2437,
+        "over25Probability": 0.8109,
+        "under25Probability": 0.1891,
+        "homeWinProbability": 0.2975,
+        "drawProbability": 0.1795,
+        "awayWinProbability": 0.5806,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0762
+          "probability": 0.0758
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 41,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 49,
+        "overUnderConfidence": 50,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1543,
@@ -615,24 +544,24 @@
       },
       "pred": {
         "homeExpectedGoals": 1.66,
-        "awayExpectedGoals": 2.76,
-        "totalExpectedGoals": 4.42,
-        "bttsProbability": 0.7549,
-        "bttsNoProbability": 0.2451,
-        "over25Probability": 0.8091,
-        "under25Probability": 0.1909,
-        "homeWinProbability": 0.2976,
-        "drawProbability": 0.1801,
-        "awayWinProbability": 0.5802,
+        "awayExpectedGoals": 2.77,
+        "totalExpectedGoals": 4.43,
+        "bttsProbability": 0.7563,
+        "bttsNoProbability": 0.2437,
+        "over25Probability": 0.8109,
+        "under25Probability": 0.1891,
+        "homeWinProbability": 0.2975,
+        "drawProbability": 0.1795,
+        "awayWinProbability": 0.5806,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0762
+          "probability": 0.0758
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 41,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 49,
+        "overUnderConfidence": 50,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1543,
@@ -643,12 +572,12 @@
       "confidenceScore": 81
     },
     {
-      "id": "fix_36_10_FCUtrecht",
+      "id": "fix_36_9_FCUtrecht",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:30",
       "homeTeam": "FC Utrecht",
       "awayTeam": "Fortuna Sittard",
@@ -659,19 +588,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 3.24,
-        "totalExpectedGoals": 4.49,
-        "bttsProbability": 0.6772,
-        "bttsNoProbability": 0.3228,
-        "over25Probability": 0.8076,
-        "under25Probability": 0.1924,
-        "homeWinProbability": 0.2153,
-        "drawProbability": 0.1357,
-        "awayWinProbability": 0.6848,
+        "awayExpectedGoals": 3.25,
+        "totalExpectedGoals": 4.51,
+        "bttsProbability": 0.6784,
+        "bttsNoProbability": 0.3216,
+        "over25Probability": 0.8092,
+        "under25Probability": 0.1908,
+        "homeWinProbability": 0.2152,
+        "drawProbability": 0.1351,
+        "awayWinProbability": 0.6852,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0794
+          "probability": 0.0793
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -686,19 +615,19 @@
       },
       "pred": {
         "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 3.24,
-        "totalExpectedGoals": 4.49,
-        "bttsProbability": 0.6772,
-        "bttsNoProbability": 0.3228,
-        "over25Probability": 0.8076,
-        "under25Probability": 0.1924,
-        "homeWinProbability": 0.2153,
-        "drawProbability": 0.1357,
-        "awayWinProbability": 0.6848,
+        "awayExpectedGoals": 3.25,
+        "totalExpectedGoals": 4.51,
+        "bttsProbability": 0.6784,
+        "bttsNoProbability": 0.3216,
+        "over25Probability": 0.8092,
+        "under25Probability": 0.1908,
+        "homeWinProbability": 0.2152,
+        "drawProbability": 0.1351,
+        "awayWinProbability": 0.6852,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0794
+          "probability": 0.0793
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -714,12 +643,12 @@
       "confidenceScore": 81
     },
     {
-      "id": "fix_36_11_SCHeerenveen",
+      "id": "fix_36_10_SCHeerenveen",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "17:45",
       "homeTeam": "SC Heerenveen",
       "awayTeam": "Go Ahead Eagles",
@@ -732,17 +661,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.62,
         "totalExpectedGoals": 5.12,
-        "bttsProbability": 0.4181,
-        "bttsNoProbability": 0.5819,
-        "over25Probability": 0.7985,
-        "under25Probability": 0.2015,
-        "homeWinProbability": 0.8298,
-        "drawProbability": 0.0406,
-        "awayWinProbability": 0.0875,
+        "bttsProbability": 0.4193,
+        "bttsNoProbability": 0.5807,
+        "over25Probability": 0.7987,
+        "under25Probability": 0.2013,
+        "homeWinProbability": 0.8297,
+        "drawProbability": 0.0407,
+        "awayWinProbability": 0.0876,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1021
+          "probability": 0.1018
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -759,17 +688,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.62,
         "totalExpectedGoals": 5.12,
-        "bttsProbability": 0.4181,
-        "bttsNoProbability": 0.5819,
-        "over25Probability": 0.7985,
-        "under25Probability": 0.2015,
-        "homeWinProbability": 0.8298,
-        "drawProbability": 0.0406,
-        "awayWinProbability": 0.0875,
+        "bttsProbability": 0.4193,
+        "bttsNoProbability": 0.5807,
+        "over25Probability": 0.7987,
+        "under25Probability": 0.2013,
+        "homeWinProbability": 0.8297,
+        "drawProbability": 0.0407,
+        "awayWinProbability": 0.0876,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1021
+          "probability": 0.1018
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -785,12 +714,12 @@
       "confidenceScore": 80
     },
     {
-      "id": "fix_36_12_PECZwolle",
+      "id": "fix_36_11_PECZwolle",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "20:00",
       "homeTeam": "PEC Zwolle",
       "awayTeam": "Excelsior",
@@ -801,19 +730,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.97,
-        "awayExpectedGoals": 2.13,
-        "totalExpectedGoals": 3.1,
-        "bttsProbability": 0.5508,
-        "bttsNoProbability": 0.4492,
-        "over25Probability": 0.5969,
-        "under25Probability": 0.4031,
-        "homeWinProbability": 0.3035,
-        "drawProbability": 0.2097,
-        "awayWinProbability": 0.5592,
+        "awayExpectedGoals": 2.14,
+        "totalExpectedGoals": 3.11,
+        "bttsProbability": 0.5525,
+        "bttsNoProbability": 0.4475,
+        "over25Probability": 0.5994,
+        "under25Probability": 0.4006,
+        "homeWinProbability": 0.3033,
+        "drawProbability": 0.209,
+        "awayWinProbability": 0.5597,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.1025
+          "probability": 0.1021
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -828,19 +757,19 @@
       },
       "pred": {
         "homeExpectedGoals": 0.97,
-        "awayExpectedGoals": 2.13,
-        "totalExpectedGoals": 3.1,
-        "bttsProbability": 0.5508,
-        "bttsNoProbability": 0.4492,
-        "over25Probability": 0.5969,
-        "under25Probability": 0.4031,
-        "homeWinProbability": 0.3035,
-        "drawProbability": 0.2097,
-        "awayWinProbability": 0.5592,
+        "awayExpectedGoals": 2.14,
+        "totalExpectedGoals": 3.11,
+        "bttsProbability": 0.5525,
+        "bttsNoProbability": 0.4475,
+        "over25Probability": 0.5994,
+        "under25Probability": 0.4006,
+        "homeWinProbability": 0.3033,
+        "drawProbability": 0.209,
+        "awayWinProbability": 0.5597,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.1025
+          "probability": 0.1021
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -856,12 +785,12 @@
       "confidenceScore": 60
     },
     {
-      "id": "fix_36_13_PSVEindhoven",
+      "id": "fix_36_12_PSVEindhoven",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "11:15",
       "homeTeam": "PSV Eindhoven",
       "awayTeam": "Telstar",
@@ -878,9 +807,9 @@
         "bttsNoProbability": 0.8359,
         "over25Probability": 0.7611,
         "under25Probability": 0.2389,
-        "homeWinProbability": 0.9007,
+        "homeWinProbability": 0.8995,
         "drawProbability": 0.0203,
-        "awayWinProbability": 0.0298,
+        "awayWinProbability": 0.0311,
         "predictedScore": {
           "home": 4,
           "away": 0,
@@ -893,8 +822,8 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1922,
-          "awayElo": 1564,
-          "eloWinProb": 0.919
+          "awayElo": 1572,
+          "eloWinProb": 0.916
         }
       },
       "pred": {
@@ -905,9 +834,9 @@
         "bttsNoProbability": 0.8359,
         "over25Probability": 0.7611,
         "under25Probability": 0.2389,
-        "homeWinProbability": 0.9007,
+        "homeWinProbability": 0.8995,
         "drawProbability": 0.0203,
-        "awayWinProbability": 0.0298,
+        "awayWinProbability": 0.0311,
         "predictedScore": {
           "home": 4,
           "away": 0,
@@ -920,19 +849,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1922,
-          "awayElo": 1564,
-          "eloWinProb": 0.919
+          "awayElo": 1572,
+          "eloWinProb": 0.916
         }
       },
       "confidenceScore": 84
     },
     {
-      "id": "fix_36_14_FCGroningen",
+      "id": "fix_36_13_FCGroningen",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "13:30",
       "homeTeam": "FC Groningen",
       "awayTeam": "Feyenoord",
@@ -942,68 +871,68 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.85,
+        "homeExpectedGoals": 1.89,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.85,
-        "bttsProbability": 0.7842,
-        "bttsNoProbability": 0.2158,
-        "over25Probability": 0.879,
-        "under25Probability": 0.121,
-        "homeWinProbability": 0.2137,
-        "drawProbability": 0.1189,
-        "awayWinProbability": 0.6754,
+        "totalExpectedGoals": 5.89,
+        "bttsProbability": 0.7904,
+        "bttsNoProbability": 0.2096,
+        "over25Probability": 0.881,
+        "under25Probability": 0.119,
+        "homeWinProbability": 0.2208,
+        "drawProbability": 0.1205,
+        "awayWinProbability": 0.6672,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0569
+          "probability": 0.0558
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 45,
+        "bttsConfidence": 46,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 61,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1658,
+          "homeElo": 1666,
           "awayElo": 1813,
-          "eloWinProb": 0.373
+          "eloWinProb": 0.384
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.85,
+        "homeExpectedGoals": 1.89,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.85,
-        "bttsProbability": 0.7842,
-        "bttsNoProbability": 0.2158,
-        "over25Probability": 0.879,
-        "under25Probability": 0.121,
-        "homeWinProbability": 0.2137,
-        "drawProbability": 0.1189,
-        "awayWinProbability": 0.6754,
+        "totalExpectedGoals": 5.89,
+        "bttsProbability": 0.7904,
+        "bttsNoProbability": 0.2096,
+        "over25Probability": 0.881,
+        "under25Probability": 0.119,
+        "homeWinProbability": 0.2208,
+        "drawProbability": 0.1205,
+        "awayWinProbability": 0.6672,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0569
+          "probability": 0.0558
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 45,
+        "bttsConfidence": 46,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 61,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1658,
+          "homeElo": 1666,
           "awayElo": 1813,
-          "eloWinProb": 0.373
+          "eloWinProb": 0.384
         }
       },
       "confidenceScore": 88
     },
     {
-      "id": "fix_36_15_WillemII",
+      "id": "fix_36_14_WillemII",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-06T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "13:30",
       "homeTeam": "Willem II",
       "awayTeam": "ADO Den Haag",
@@ -1015,14 +944,14 @@
       "prediction": {
         "homeExpectedGoals": 0.93,
         "awayExpectedGoals": 1.08,
-        "totalExpectedGoals": 2.01,
-        "bttsProbability": 0.4078,
-        "bttsNoProbability": 0.5922,
-        "over25Probability": 0.3258,
-        "under25Probability": 0.6742,
-        "homeWinProbability": 0.3554,
-        "drawProbability": 0.3226,
-        "awayWinProbability": 0.4348,
+        "totalExpectedGoals": 2.02,
+        "bttsProbability": 0.4095,
+        "bttsNoProbability": 0.5905,
+        "over25Probability": 0.3279,
+        "under25Probability": 0.6721,
+        "homeWinProbability": 0.3555,
+        "drawProbability": 0.3219,
+        "awayWinProbability": 0.4352,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -1042,14 +971,14 @@
       "pred": {
         "homeExpectedGoals": 0.93,
         "awayExpectedGoals": 1.08,
-        "totalExpectedGoals": 2.01,
-        "bttsProbability": 0.4078,
-        "bttsNoProbability": 0.5922,
-        "over25Probability": 0.3258,
-        "under25Probability": 0.6742,
-        "homeWinProbability": 0.3554,
-        "drawProbability": 0.3226,
-        "awayWinProbability": 0.4348,
+        "totalExpectedGoals": 2.02,
+        "bttsProbability": 0.4095,
+        "bttsNoProbability": 0.5905,
+        "over25Probability": 0.3279,
+        "under25Probability": 0.6721,
+        "homeWinProbability": 0.3555,
+        "drawProbability": 0.3219,
+        "awayWinProbability": 0.4352,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -1067,11 +996,136 @@
         }
       },
       "confidenceScore": 67
+    },
+    {
+      "id": "fix_36_15_AZAlkmaar",
+      "leagueId": "36",
+      "leagueName": "Eredivisie",
+      "dateRaw": "Sun 13/12",
+      "dateIso": "2026-12-06T12:00:00.000Z",
+      "daysFromNow": 1,
+      "time": "15:45",
+      "homeTeam": "AZ Alkmaar",
+      "awayTeam": "N.E.C.",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 3.01,
+        "awayExpectedGoals": 0.91,
+        "totalExpectedGoals": 3.92,
+        "bttsProbability": 0.5639,
+        "bttsNoProbability": 0.4361,
+        "over25Probability": 0.7376,
+        "under25Probability": 0.2624,
+        "homeWinProbability": 0.791,
+        "drawProbability": 0.1315,
+        "awayWinProbability": 0.1157,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0902
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1811,
+          "awayElo": 1618,
+          "eloWinProb": 0.815
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 3.01,
+        "awayExpectedGoals": 0.91,
+        "totalExpectedGoals": 3.92,
+        "bttsProbability": 0.5639,
+        "bttsNoProbability": 0.4361,
+        "over25Probability": 0.7376,
+        "under25Probability": 0.2624,
+        "homeWinProbability": 0.791,
+        "drawProbability": 0.1315,
+        "awayWinProbability": 0.1157,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0902
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1811,
+          "awayElo": 1618,
+          "eloWinProb": 0.815
+        }
+      },
+      "confidenceScore": 74
     }
   ],
   "results": [
     {
-      "id": "res_36_1_N.E.C.",
+      "id": "res_36_1_Telstar",
+      "leagueId": "36",
+      "leagueName": "Eredivisie",
+      "dateRaw": "Fri 04-Dec-2026",
+      "dateIso": "2026-12-11T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "19:00",
+      "homeTeam": "Telstar",
+      "awayTeam": "FC Groningen",
+      "score": "1-1",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "totalGoals": 2,
+      "actualBtts": true,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 2.28,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 6.28,
+        "bttsProbability": 0.834,
+        "bttsNoProbability": 0.166,
+        "over25Probability": 0.8959,
+        "under25Probability": 0.1041,
+        "homeWinProbability": 0.2773,
+        "drawProbability": 0.1326,
+        "awayWinProbability": 0.6017,
+        "predictedScore": {
+          "home": 2,
+          "away": 3,
+          "probability": 0.052
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 53,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 63,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1572,
+          "awayElo": 1666,
+          "eloWinProb": 0.458
+        },
+        "matchFingerprint": "36_telstar_fc groningen_Fri 04-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-05T15:25:29.643Z",
+        "auditHash": "SHA256-IMMUTABLE-7A815B7A-2026-12-05",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_36_2_N.E.C.",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1090,17 +1144,17 @@
         "homeExpectedGoals": 0.4,
         "awayExpectedGoals": 4,
         "totalExpectedGoals": 4.4,
-        "bttsProbability": 0.3099,
-        "bttsNoProbability": 0.6901,
-        "over25Probability": 0.7641,
-        "under25Probability": 0.2359,
-        "homeWinProbability": 0.0975,
-        "drawProbability": 0.0439,
-        "awayWinProbability": 0.8407,
+        "bttsProbability": 0.3108,
+        "bttsNoProbability": 0.6892,
+        "over25Probability": 0.7643,
+        "under25Probability": 0.2357,
+        "homeWinProbability": 0.0976,
+        "drawProbability": 0.044,
+        "awayWinProbability": 0.8406,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1305
+          "probability": 0.1304
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1113,8 +1167,8 @@
           "eloWinProb": 0.259
         },
         "matchFingerprint": "36_n.e.c._twente_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-4946ABFD-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.643Z",
+        "auditHash": "SHA256-IMMUTABLE-3E9D2B73-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_36_2_PECZwolle",
+      "id": "res_36_3_PECZwolle",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1142,19 +1196,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.66,
-        "awayExpectedGoals": 3.48,
-        "totalExpectedGoals": 4.15,
-        "bttsProbability": 0.4592,
-        "bttsNoProbability": 0.5408,
-        "over25Probability": 0.7565,
-        "under25Probability": 0.2435,
-        "homeWinProbability": 0.1412,
-        "drawProbability": 0.084,
-        "awayWinProbability": 0.7872,
+        "awayExpectedGoals": 3.5,
+        "totalExpectedGoals": 4.16,
+        "bttsProbability": 0.4602,
+        "bttsNoProbability": 0.5398,
+        "over25Probability": 0.7582,
+        "under25Probability": 0.2418,
+        "homeWinProbability": 0.141,
+        "drawProbability": 0.0834,
+        "awayWinProbability": 0.7874,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1115
+          "probability": 0.111
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1167,8 +1221,8 @@
           "eloWinProb": 0.339
         },
         "matchFingerprint": "36_pec zwolle_az alkmaar_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-DD60911-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-1BF14A80-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_36_3_Feyenoord",
+      "id": "res_36_4_Feyenoord",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1197,18 +1251,18 @@
       "prediction": {
         "homeExpectedGoals": 1.36,
         "awayExpectedGoals": 2.11,
-        "totalExpectedGoals": 3.46,
-        "bttsProbability": 0.6559,
-        "bttsNoProbability": 0.3441,
-        "over25Probability": 0.6702,
-        "under25Probability": 0.3298,
-        "homeWinProbability": 0.3414,
-        "drawProbability": 0.22,
-        "awayWinProbability": 0.5145,
+        "totalExpectedGoals": 3.47,
+        "bttsProbability": 0.6576,
+        "bttsNoProbability": 0.3424,
+        "over25Probability": 0.6726,
+        "under25Probability": 0.3274,
+        "homeWinProbability": 0.3413,
+        "drawProbability": 0.2194,
+        "awayWinProbability": 0.515,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.095
+          "probability": 0.0945
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1221,8 +1275,8 @@
           "eloWinProb": 0.533
         },
         "matchFingerprint": "36_feyenoord_ajax_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-3E4C4DBC-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-2E03449-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_36_4_FortunaSittard",
+      "id": "res_36_5_FortunaSittard",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1250,19 +1304,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 1.17,
-        "awayExpectedGoals": 2.7,
-        "totalExpectedGoals": 3.86,
-        "bttsProbability": 0.642,
-        "bttsNoProbability": 0.358,
-        "over25Probability": 0.7348,
-        "under25Probability": 0.2652,
-        "homeWinProbability": 0.261,
-        "drawProbability": 0.1693,
-        "awayWinProbability": 0.6247,
+        "awayExpectedGoals": 2.71,
+        "totalExpectedGoals": 3.88,
+        "bttsProbability": 0.6436,
+        "bttsNoProbability": 0.3564,
+        "over25Probability": 0.7369,
+        "under25Probability": 0.2631,
+        "homeWinProbability": 0.2608,
+        "drawProbability": 0.1686,
+        "awayWinProbability": 0.6252,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0891
+          "probability": 0.0888
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1275,8 +1329,8 @@
           "eloWinProb": 0.49
         },
         "matchFingerprint": "36_fortuna sittard_sc heerenveen_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-283E0EBC-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-3F1A2234-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_36_5_ADODenHaag",
+      "id": "res_36_6_ADODenHaag",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 29-Nov-2026",
@@ -1303,20 +1357,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.01,
-        "awayExpectedGoals": 2.58,
-        "totalExpectedGoals": 5.59,
-        "bttsProbability": 0.8644,
-        "bttsNoProbability": 0.1356,
-        "over25Probability": 0.8999,
-        "under25Probability": 0.1001,
-        "homeWinProbability": 0.4832,
-        "drawProbability": 0.1738,
-        "awayWinProbability": 0.3927,
+        "homeExpectedGoals": 3.02,
+        "awayExpectedGoals": 2.59,
+        "totalExpectedGoals": 5.61,
+        "bttsProbability": 0.8652,
+        "bttsNoProbability": 0.1348,
+        "over25Probability": 0.9008,
+        "under25Probability": 0.0992,
+        "homeWinProbability": 0.4831,
+        "drawProbability": 0.1734,
+        "awayWinProbability": 0.3928,
         "predictedScore": {
           "home": 3,
           "away": 2,
-          "probability": 0.0565
+          "probability": 0.0564
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 58,
@@ -1329,8 +1383,8 @@
           "eloWinProb": 0.503
         },
         "matchFingerprint": "36_ado den haag_fc utrecht_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-FE821B6-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-21DF9E6B-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_36_6_SCCambuur",
+      "id": "res_36_7_SCCambuur",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1357,20 +1411,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 4.22,
-        "awayExpectedGoals": 2.56,
-        "totalExpectedGoals": 6.78,
-        "bttsProbability": 0.8448,
-        "bttsNoProbability": 0.1552,
-        "over25Probability": 0.895,
-        "under25Probability": 0.105,
-        "homeWinProbability": 0.6489,
-        "drawProbability": 0.1304,
-        "awayWinProbability": 0.2208,
+        "homeExpectedGoals": 4.24,
+        "awayExpectedGoals": 2.57,
+        "totalExpectedGoals": 6.8,
+        "bttsProbability": 0.8447,
+        "bttsNoProbability": 0.1553,
+        "over25Probability": 0.8946,
+        "under25Probability": 0.1054,
+        "homeWinProbability": 0.6485,
+        "drawProbability": 0.1301,
+        "awayWinProbability": 0.2207,
         "predictedScore": {
           "home": 4,
           "away": 2,
-          "probability": 0.0492
+          "probability": 0.0491
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 55,
@@ -1383,8 +1437,8 @@
           "eloWinProb": 0.729
         },
         "matchFingerprint": "36_sc cambuur_sparta rotterdam_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-67A2A6F8-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-4C66879C-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1449,7 @@
       }
     },
     {
-      "id": "res_36_7_PSVEindhoven",
+      "id": "res_36_8_PSVEindhoven",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1414,17 +1468,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.32,
         "totalExpectedGoals": 4.82,
-        "bttsProbability": 0.2501,
-        "bttsNoProbability": 0.7499,
-        "over25Probability": 0.7731,
-        "under25Probability": 0.2269,
-        "homeWinProbability": 0.8788,
+        "bttsProbability": 0.2509,
+        "bttsNoProbability": 0.7491,
+        "over25Probability": 0.7732,
+        "under25Probability": 0.2268,
+        "homeWinProbability": 0.8787,
         "drawProbability": 0.0262,
         "awayWinProbability": 0.0479,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1373
+          "probability": 0.1372
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1437,8 +1491,8 @@
           "eloWinProb": 0.872
         },
         "matchFingerprint": "36_psv eindhoven_go ahead eagles_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-370E00F3-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-6BB8EFDC-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_36_8_Excelsior",
+      "id": "res_36_9_Excelsior",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 28-Nov-2026",
@@ -1466,19 +1520,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.8,
-        "awayExpectedGoals": 1.03,
-        "totalExpectedGoals": 1.83,
-        "bttsProbability": 0.3625,
-        "bttsNoProbability": 0.6375,
-        "over25Probability": 0.2776,
-        "under25Probability": 0.7224,
-        "homeWinProbability": 0.4182,
-        "drawProbability": 0.3385,
-        "awayWinProbability": 0.3618,
+        "awayExpectedGoals": 1.04,
+        "totalExpectedGoals": 1.84,
+        "bttsProbability": 0.3637,
+        "bttsNoProbability": 0.6363,
+        "over25Probability": 0.2802,
+        "under25Probability": 0.7198,
+        "homeWinProbability": 0.4112,
+        "drawProbability": 0.3367,
+        "awayWinProbability": 0.3699,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.1682
+          "probability": 0.1667
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1487,12 +1541,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1640,
-          "awayElo": 1564,
-          "eloWinProb": 0.692
+          "awayElo": 1572,
+          "eloWinProb": 0.683
         },
         "matchFingerprint": "36_excelsior_telstar_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-2904EDD5-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-1E3D4AC-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,11 +1557,11 @@
       }
     },
     {
-      "id": "res_36_9_FCGroningen",
+      "id": "res_36_10_FCGroningen",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Fri 27-Nov-2026",
-      "dateIso": "2026-12-04T12:00:00.000Z",
+      "dateIso": "2026-12-11T12:00:00.000Z",
       "daysAgo": 0,
       "time": "19:00",
       "homeTeam": "FC Groningen",
@@ -1522,17 +1576,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.74,
         "totalExpectedGoals": 5.24,
-        "bttsProbability": 0.4735,
-        "bttsNoProbability": 0.5265,
-        "over25Probability": 0.8077,
-        "under25Probability": 0.1923,
-        "homeWinProbability": 0.8411,
-        "drawProbability": 0.0466,
-        "awayWinProbability": 0.0723,
+        "bttsProbability": 0.4709,
+        "bttsNoProbability": 0.5291,
+        "over25Probability": 0.8072,
+        "under25Probability": 0.1928,
+        "homeWinProbability": 0.8437,
+        "drawProbability": 0.0463,
+        "awayWinProbability": 0.0699,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0904
+          "probability": 0.091
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1540,13 +1594,13 @@
         "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1658,
+          "homeElo": 1666,
           "awayElo": 1449,
-          "eloWinProb": 0.829
+          "eloWinProb": 0.835
         },
         "matchFingerprint": "36_fc groningen_willem ii_Fri 27-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-6A14EF89-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-10BFD045-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_36_10_GoAheadEagles",
+      "id": "res_36_11_GoAheadEagles",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1573,20 +1627,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.93,
+        "homeExpectedGoals": 1.94,
         "awayExpectedGoals": 1.69,
-        "totalExpectedGoals": 3.61,
-        "bttsProbability": 0.7005,
-        "bttsNoProbability": 0.2995,
-        "over25Probability": 0.6985,
-        "under25Probability": 0.3015,
-        "homeWinProbability": 0.4502,
-        "drawProbability": 0.2279,
-        "awayWinProbability": 0.4009,
+        "totalExpectedGoals": 3.63,
+        "bttsProbability": 0.7023,
+        "bttsNoProbability": 0.2977,
+        "over25Probability": 0.7009,
+        "under25Probability": 0.2991,
+        "homeWinProbability": 0.4503,
+        "drawProbability": 0.2274,
+        "awayWinProbability": 0.4011,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0928
+          "probability": 0.0923
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1599,8 +1653,8 @@
           "eloWinProb": 0.48
         },
         "matchFingerprint": "36_go ahead eagles_fortuna sittard_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-77D49880-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-294BCD1C-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_36_11_Ajax",
+      "id": "res_36_12_Ajax",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1628,19 +1682,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.29,
-        "totalExpectedGoals": 4.79,
-        "bttsProbability": 0.2305,
-        "bttsNoProbability": 0.7695,
-        "over25Probability": 0.7703,
-        "under25Probability": 0.2297,
+        "awayExpectedGoals": 0.3,
+        "totalExpectedGoals": 4.8,
+        "bttsProbability": 0.2313,
+        "bttsNoProbability": 0.7687,
+        "over25Probability": 0.7704,
+        "under25Probability": 0.2296,
         "homeWinProbability": 0.8889,
-        "drawProbability": 0.0247,
+        "drawProbability": 0.0248,
         "awayWinProbability": 0.0387,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1415
+          "probability": 0.1413
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 43,
@@ -1653,8 +1707,8 @@
           "eloWinProb": 0.898
         },
         "matchFingerprint": "36_ajax_ado den haag_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-6C7B9057-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-1AE1CAA7-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_36_12_SpartaRotterdam",
+      "id": "res_36_13_SpartaRotterdam",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1684,17 +1738,17 @@
         "homeExpectedGoals": 0.92,
         "awayExpectedGoals": 4,
         "totalExpectedGoals": 4.92,
-        "bttsProbability": 0.5606,
-        "bttsNoProbability": 0.4394,
-        "over25Probability": 0.8171,
-        "under25Probability": 0.1829,
-        "homeWinProbability": 0.1254,
-        "drawProbability": 0.0748,
-        "awayWinProbability": 0.7928,
+        "bttsProbability": 0.5618,
+        "bttsNoProbability": 0.4382,
+        "over25Probability": 0.8174,
+        "under25Probability": 0.1826,
+        "homeWinProbability": 0.1255,
+        "drawProbability": 0.075,
+        "awayWinProbability": 0.7925,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.078
+          "probability": 0.0778
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1707,8 +1761,8 @@
           "eloWinProb": 0.285
         },
         "matchFingerprint": "36_sparta rotterdam_az alkmaar_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-10F96F51-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-6C979F6F-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1719,7 +1773,7 @@
       }
     },
     {
-      "id": "res_36_13_Twente",
+      "id": "res_36_14_Twente",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sun 22-Nov-2026",
@@ -1738,17 +1792,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.31,
         "totalExpectedGoals": 4.81,
-        "bttsProbability": 0.2389,
-        "bttsNoProbability": 0.7611,
-        "over25Probability": 0.7715,
-        "under25Probability": 0.2285,
-        "homeWinProbability": 0.9037,
-        "drawProbability": 0.0253,
+        "bttsProbability": 0.2397,
+        "bttsNoProbability": 0.7603,
+        "over25Probability": 0.7716,
+        "under25Probability": 0.2284,
+        "homeWinProbability": 0.9036,
+        "drawProbability": 0.0254,
         "awayWinProbability": 0.0236,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1397
+          "probability": 0.1395
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 42,
@@ -1761,8 +1815,8 @@
           "eloWinProb": 0.941
         },
         "matchFingerprint": "36_twente_willem ii_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-2D15F93B-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-4B8CABC7-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1773,7 +1827,7 @@
       }
     },
     {
-      "id": "res_36_14_FCGroningen",
+      "id": "res_36_15_FCGroningen",
       "leagueId": "36",
       "leagueName": "Eredivisie",
       "dateRaw": "Sat 21-Nov-2026",
@@ -1789,34 +1843,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.56,
-        "awayExpectedGoals": 3.66,
-        "totalExpectedGoals": 5.22,
-        "bttsProbability": 0.7447,
-        "bttsNoProbability": 0.2553,
-        "over25Probability": 0.859,
-        "under25Probability": 0.141,
-        "homeWinProbability": 0.2115,
-        "drawProbability": 0.1247,
-        "awayWinProbability": 0.6857,
+        "homeExpectedGoals": 1.6,
+        "awayExpectedGoals": 3.63,
+        "totalExpectedGoals": 5.23,
+        "bttsProbability": 0.7523,
+        "bttsNoProbability": 0.2477,
+        "over25Probability": 0.8608,
+        "under25Probability": 0.1392,
+        "homeWinProbability": 0.2196,
+        "drawProbability": 0.1278,
+        "awayWinProbability": 0.6763,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.069
+          "probability": 0.0684
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 57,
+        "overUnderConfidence": 58,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1658,
+          "homeElo": 1666,
           "awayElo": 1804,
-          "eloWinProb": 0.385
+          "eloWinProb": 0.396
         },
         "matchFingerprint": "36_fc groningen_sc heerenveen_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-BA19628-2026-12-04",
+        "lockedAt": "2026-12-05T15:25:29.644Z",
+        "auditHash": "SHA256-IMMUTABLE-2C859A49-2026-12-05",
         "isImmutable": true
       },
       "evaluation": {
@@ -1824,60 +1878,6 @@
         "overUnderHit": true,
         "bothHit": true,
         "exactScoreHit": true
-      }
-    },
-    {
-      "id": "res_36_15_Telstar",
-      "leagueId": "36",
-      "leagueName": "Eredivisie",
-      "dateRaw": "Sat 21-Nov-2026",
-      "dateIso": "2026-12-05T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "20:00",
-      "homeTeam": "Telstar",
-      "awayTeam": "PEC Zwolle",
-      "score": "1-3",
-      "homeGoals": 1,
-      "awayGoals": 3,
-      "totalGoals": 4,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 1.65,
-        "awayExpectedGoals": 2.13,
-        "totalExpectedGoals": 3.78,
-        "bttsProbability": 0.7146,
-        "bttsNoProbability": 0.2854,
-        "over25Probability": 0.7253,
-        "under25Probability": 0.2747,
-        "homeWinProbability": 0.3669,
-        "drawProbability": 0.2177,
-        "awayWinProbability": 0.4904,
-        "predictedScore": {
-          "home": 1,
-          "away": 2,
-          "probability": 0.0855
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1564,
-          "awayElo": 1630,
-          "eloWinProb": 0.499
-        },
-        "matchFingerprint": "36_telstar_pec zwolle_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-04T14:34:11.915Z",
-        "auditHash": "SHA256-IMMUTABLE-3E0166F2-2026-12-04",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
-        "exactScoreHit": false
       }
     }
   ],
@@ -2195,33 +2195,33 @@
     "FC Groningen": {
       "pos": 11,
       "team": "FC Groningen",
-      "p": 14,
+      "p": 15,
       "hw": 2,
       "hd": 2,
       "hl": 4,
       "hf": 15,
       "ha": 18,
       "aw": 2,
-      "ad": 2,
+      "ad": 3,
       "al": 2,
-      "af": 16,
-      "aa": 14,
+      "af": 17,
+      "aa": 15,
       "gd": -1,
-      "pts": 16,
-      "ppg": 1.14,
+      "pts": 17,
+      "ppg": 1.13,
       "form": "",
-      "ycF": 1.5,
-      "ycA": 0.5,
+      "ycF": 1.6,
+      "ycA": 0.7,
       "rcF": 0,
       "rcA": 0,
-      "psF": 43,
-      "psA": 57,
-      "cF": 2.3,
-      "cA": 7.3,
-      "stF": 6.2,
-      "stA": 6.3,
-      "sntF": 2.3,
-      "sntA": 8.2
+      "psF": 45,
+      "psA": 55,
+      "cF": 2.7,
+      "cA": 6.7,
+      "stF": 6.4,
+      "stA": 5.9,
+      "sntF": 2.9,
+      "sntA": 7.6
     },
     "PEC Zwolle": {
       "pos": 12,
@@ -2350,20 +2350,20 @@
     "Telstar": {
       "pos": 16,
       "team": "Telstar",
-      "p": 14,
+      "p": 15,
       "hw": 1,
-      "hd": 2,
+      "hd": 3,
       "hl": 4,
-      "hf": 13,
-      "ha": 20,
+      "hf": 14,
+      "ha": 21,
       "aw": 1,
       "ad": 2,
       "al": 4,
       "af": 6,
       "aa": 9,
       "gd": -10,
-      "pts": 10,
-      "ppg": 0.71,
+      "pts": 11,
+      "ppg": 0.73,
       "form": "",
       "ycF": 1.6,
       "ycA": 1.3,
@@ -2447,9 +2447,9 @@
     "bttsHits": 11,
     "bttsAccuracy": 73.3,
     "overUnderEvaluated": 15,
-    "overUnderHits": 10,
-    "overUnderAccuracy": 66.7,
-    "overallAccuracy": 70,
+    "overUnderHits": 9,
+    "overUnderAccuracy": 60,
+    "overallAccuracy": 66.7,
     "exactScoreHits": 4,
     "exactScoreAccuracy": 26.7,
     "confusionMatrix": {
@@ -2460,15 +2460,15 @@
         "predictedNoActualNo": 4
       },
       "overUnder": {
-        "predictedOverActualOver": 9,
-        "predictedOverActualUnder": 5,
+        "predictedOverActualOver": 8,
+        "predictedOverActualUnder": 6,
         "predictedUnderActualOver": 0,
         "predictedUnderActualUnder": 1
       }
     },
-    "logLoss": 0.568,
-    "brierScore": 0.1937,
-    "simulatedRoi": 33.7
+    "logLoss": 0.6279,
+    "brierScore": 0.2163,
+    "simulatedRoi": 27.3
   },
   "parameters": {
     "homeAdvantage": 1.18,
