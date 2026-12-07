@@ -1,7 +1,7 @@
 {
   "leagueId": "18",
   "leagueName": "Europa League",
-  "timestamp": "2026-12-06T15:27:46.634Z",
+  "timestamp": "2026-12-07T18:53:00.458Z",
   "fixtures": [
     {
       "id": "fix_18_1_Anderlecht",
@@ -9,7 +9,7 @@
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Anderlecht",
       "awayTeam": "Hoffenheim",
@@ -80,7 +80,7 @@
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Ararat Armenia",
       "awayTeam": "N.E.C.",
@@ -151,7 +151,7 @@
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "AZ Alkmaar",
       "awayTeam": "Sturm Graz",
@@ -222,7 +222,7 @@
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Hapoel Be'er Sheva",
       "awayTeam": "Juventus",
@@ -293,7 +293,7 @@
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Jagiellonia Bialystok",
       "awayTeam": "Crystal Palace",
@@ -364,7 +364,7 @@
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Marseille",
       "awayTeam": "Celta de Vigo",
@@ -430,12 +430,83 @@
       "confidenceScore": 95
     },
     {
-      "id": "fix_18_7_OmoniaNicosia",
+      "id": "fix_18_7_NKCelje",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
+      "time": "17:45",
+      "homeTeam": "NK Celje",
+      "awayTeam": "Olympiacos",
+      "odds": {
+        "home": 5.73,
+        "draw": 4.36,
+        "away": 1.59
+      },
+      "prediction": {
+        "homeExpectedGoals": 0.25,
+        "awayExpectedGoals": 1.07,
+        "totalExpectedGoals": 1.32,
+        "bttsProbability": 0.1493,
+        "bttsNoProbability": 0.8507,
+        "over25Probability": 0.1467,
+        "under25Probability": 0.8533,
+        "homeWinProbability": 0.1747,
+        "drawProbability": 0.353,
+        "awayWinProbability": 0.5958,
+        "predictedScore": {
+          "home": 0,
+          "away": 1,
+          "probability": 0.2816
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 42,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 42,
+        "iicdScore": 0.6,
+        "eloBlend": {
+          "homeElo": 1539,
+          "awayElo": 1714,
+          "eloWinProb": 0.347
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 0.25,
+        "awayExpectedGoals": 1.07,
+        "totalExpectedGoals": 1.32,
+        "bttsProbability": 0.1493,
+        "bttsNoProbability": 0.8507,
+        "over25Probability": 0.1467,
+        "under25Probability": 0.8533,
+        "homeWinProbability": 0.1747,
+        "drawProbability": 0.353,
+        "awayWinProbability": 0.5958,
+        "predictedScore": {
+          "home": 0,
+          "away": 1,
+          "probability": 0.2816
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 42,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 42,
+        "iicdScore": 0.6,
+        "eloBlend": {
+          "homeElo": 1539,
+          "awayElo": 1714,
+          "eloWinProb": 0.347
+        }
+      },
+      "confidenceScore": 85
+    },
+    {
+      "id": "fix_18_8_OmoniaNicosia",
+      "leagueId": "18",
+      "leagueName": "Europa League",
+      "dateRaw": "Thu 10/12",
+      "dateIso": "2026-12-10T12:00:00.000Z",
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Omonia Nicosia",
       "awayTeam": "Celtic",
@@ -501,12 +572,12 @@
       "confidenceScore": 82
     },
     {
-      "id": "fix_18_8_Rennes",
+      "id": "fix_18_9_Rennes",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:45",
       "homeTeam": "Rennes",
       "awayTeam": "Dinamo Zagreb",
@@ -572,12 +643,12 @@
       "confidenceScore": 95
     },
     {
-      "id": "fix_18_9_ACMilan",
+      "id": "fix_18_10_ACMilan",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "AC Milan",
       "awayTeam": "Sunderland",
@@ -643,12 +714,12 @@
       "confidenceScore": 80
     },
     {
-      "id": "fix_18_10_Benfica",
+      "id": "fix_18_11_Benfica",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "Benfica",
       "awayTeam": "OFI Crete",
@@ -714,12 +785,12 @@
       "confidenceScore": 77
     },
     {
-      "id": "fix_18_11_Bournemouth",
+      "id": "fix_18_12_Bournemouth",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "Bournemouth",
       "awayTeam": "Plzen",
@@ -785,12 +856,12 @@
       "confidenceScore": 83
     },
     {
-      "id": "fix_18_12_LechPoznan",
+      "id": "fix_18_13_LechPoznan",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "Lech Poznan",
       "awayTeam": "Ferencvaros",
@@ -856,12 +927,12 @@
       "confidenceScore": 79
     },
     {
-      "id": "fix_18_13_Leverkusen",
+      "id": "fix_18_14_Leverkusen",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "Leverkusen",
       "awayTeam": "Besiktas",
@@ -927,12 +998,12 @@
       "confidenceScore": 59
     },
     {
-      "id": "fix_18_14_LevskiSofia",
+      "id": "fix_18_15_LevskiSofia",
       "leagueId": "18",
       "leagueName": "Europa League",
       "dateRaw": "Thu 10/12",
       "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "Levski Sofia",
       "awayTeam": "Lillestrom",
@@ -996,77 +1067,6 @@
         }
       },
       "confidenceScore": 95
-    },
-    {
-      "id": "fix_18_15_NKCelje",
-      "leagueId": "18",
-      "leagueName": "Europa League",
-      "dateRaw": "Thu 10/12",
-      "dateIso": "2026-12-10T12:00:00.000Z",
-      "daysFromNow": 4,
-      "time": "20:00",
-      "homeTeam": "NK Celje",
-      "awayTeam": "Olympiacos",
-      "odds": {
-        "home": 5.73,
-        "draw": 4.36,
-        "away": 1.59
-      },
-      "prediction": {
-        "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 1.32,
-        "bttsProbability": 0.1493,
-        "bttsNoProbability": 0.8507,
-        "over25Probability": 0.1467,
-        "under25Probability": 0.8533,
-        "homeWinProbability": 0.1747,
-        "drawProbability": 0.353,
-        "awayWinProbability": 0.5958,
-        "predictedScore": {
-          "home": 0,
-          "away": 1,
-          "probability": 0.2816
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 42,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.6,
-        "eloBlend": {
-          "homeElo": 1539,
-          "awayElo": 1714,
-          "eloWinProb": 0.347
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 1.32,
-        "bttsProbability": 0.1493,
-        "bttsNoProbability": 0.8507,
-        "over25Probability": 0.1467,
-        "under25Probability": 0.8533,
-        "homeWinProbability": 0.1747,
-        "drawProbability": 0.353,
-        "awayWinProbability": 0.5958,
-        "predictedScore": {
-          "home": 0,
-          "away": 1,
-          "probability": 0.2816
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 42,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.6,
-        "eloBlend": {
-          "homeElo": 1539,
-          "awayElo": 1714,
-          "eloWinProb": 0.347
-        }
-      },
-      "confidenceScore": 85
     }
   ],
   "results": [
@@ -1113,8 +1113,8 @@
           "eloWinProb": 0.733
         },
         "matchFingerprint": "18_crystal palace_real sociedad_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.631Z",
-        "auditHash": "SHA256-IMMUTABLE-4E31A451-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-6D15B48A-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1167,8 +1167,8 @@
           "eloWinProb": 0.873
         },
         "matchFingerprint": "18_ferencvaros_nk celje_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.631Z",
-        "auditHash": "SHA256-IMMUTABLE-1287292E-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-C5CE70B-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1221,8 +1221,8 @@
           "eloWinProb": 0.76
         },
         "matchFingerprint": "18_hoffenheim_sturm graz_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-3831E406-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-5715F420-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1275,8 +1275,8 @@
           "eloWinProb": 0.863
         },
         "matchFingerprint": "18_juventus_omonia nicosia_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-5302BC6D-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-341EAC53-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1329,8 +1329,8 @@
           "eloWinProb": 0.753
         },
         "matchFingerprint": "18_n.e.c._rennes_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-697955EE-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-77A299F8-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1383,8 +1383,8 @@
           "eloWinProb": 0.438
         },
         "matchFingerprint": "18_ofi crete_anderlecht_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-1F67E23D-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-83D223-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1437,8 +1437,8 @@
           "eloWinProb": 0.819
         },
         "matchFingerprint": "18_olympique lyonnais_lillestrom_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-426E1E62-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-61522E7C-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1491,8 +1491,8 @@
           "eloWinProb": 0.34
         },
         "matchFingerprint": "18_sparta prague_az alkmaar_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-4295EDF5-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-6179FE0F-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1545,8 +1545,8 @@
           "eloWinProb": 0.768
         },
         "matchFingerprint": "18_sunderland_jagiellonia bialystok_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-3BDC12C6-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-5AC022E0-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1599,8 +1599,8 @@
           "eloWinProb": 0.608
         },
         "matchFingerprint": "18_torreense_celtic_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-4B4DF60C-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-6A320626-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1653,8 +1653,8 @@
           "eloWinProb": 0.89
         },
         "matchFingerprint": "18_besiktas_hapoel be'er sheva_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-67030A8F-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.455Z",
+        "auditHash": "SHA256-IMMUTABLE-481EFA75-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1707,8 +1707,8 @@
           "eloWinProb": 0.152
         },
         "matchFingerprint": "18_celta de vigo_bournemouth_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-3FA8F4FD-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.456Z",
+        "auditHash": "SHA256-IMMUTABLE-20C4E4C4-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1761,8 +1761,8 @@
           "eloWinProb": 0.36
         },
         "matchFingerprint": "18_dinamo zagreb_leverkusen_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.632Z",
-        "auditHash": "SHA256-IMMUTABLE-DA4DB18-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.456Z",
+        "auditHash": "SHA256-IMMUTABLE-113F3521-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1815,8 +1815,8 @@
           "eloWinProb": 0.51
         },
         "matchFingerprint": "18_marseille_levski sofia_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.633Z",
-        "auditHash": "SHA256-IMMUTABLE-2CDC623B-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.456Z",
+        "auditHash": "SHA256-IMMUTABLE-4BC07255-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
@@ -1869,8 +1869,8 @@
           "eloWinProb": 0.74
         },
         "matchFingerprint": "18_olympiacos_ac milan_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-06T15:27:46.633Z",
-        "auditHash": "SHA256-IMMUTABLE-ADB726E-2026-12-06",
+        "lockedAt": "2026-12-07T18:53:00.456Z",
+        "auditHash": "SHA256-IMMUTABLE-14089DAC-2026-12-07",
         "isImmutable": true
       },
       "evaluation": {
