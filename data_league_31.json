@@ -1,109 +1,38 @@
 {
   "leagueId": "31",
   "leagueName": "La Liga",
-  "timestamp": "2026-12-10T22:14:28.924Z",
+  "timestamp": "2026-12-11T23:06:42.750Z",
   "fixtures": [
     {
-      "id": "fix_31_1_Elche",
-      "leagueId": "31",
-      "leagueName": "La Liga",
-      "dateRaw": "Fri 11/12",
-      "dateIso": "2026-12-11T12:00:00.000Z",
-      "daysFromNow": 1,
-      "time": "20:00",
-      "homeTeam": "Elche",
-      "awayTeam": "Sevilla",
-      "odds": {
-        "home": 4.09,
-        "draw": 3.72,
-        "away": 1.99
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.07,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.07,
-        "bttsProbability": 0.6131,
-        "bttsNoProbability": 0.3869,
-        "over25Probability": 0.83,
-        "under25Probability": 0.17,
-        "homeWinProbability": 0.1541,
-        "drawProbability": 0.0832,
-        "awayWinProbability": 0.7585,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0717
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 53,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1538,
-          "awayElo": 1714,
-          "eloWinProb": 0.345
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.07,
-        "awayExpectedGoals": 4,
-        "totalExpectedGoals": 5.07,
-        "bttsProbability": 0.6131,
-        "bttsNoProbability": 0.3869,
-        "over25Probability": 0.83,
-        "under25Probability": 0.17,
-        "homeWinProbability": 0.1541,
-        "drawProbability": 0.0832,
-        "awayWinProbability": 0.7585,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0717
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 53,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1538,
-          "awayElo": 1714,
-          "eloWinProb": 0.345
-        }
-      },
-      "confidenceScore": 83
-    },
-    {
-      "id": "fix_31_2_Levante",
+      "id": "fix_31_1_Levante",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "13:00",
       "homeTeam": "Levante",
       "awayTeam": "Alaves",
       "odds": {
-        "home": 2.68,
-        "draw": 3.57,
-        "away": 2.76
+        "home": 2.81,
+        "draw": 3.5,
+        "away": 2.68
       },
       "prediction": {
-        "homeExpectedGoals": 2.12,
-        "awayExpectedGoals": 1.57,
-        "totalExpectedGoals": 3.7,
-        "bttsProbability": 0.7015,
-        "bttsNoProbability": 0.2985,
-        "over25Probability": 0.7123,
-        "under25Probability": 0.2877,
-        "homeWinProbability": 0.4773,
-        "drawProbability": 0.2187,
+        "homeExpectedGoals": 2.14,
+        "awayExpectedGoals": 1.59,
+        "totalExpectedGoals": 3.72,
+        "bttsProbability": 0.7046,
+        "bttsNoProbability": 0.2954,
+        "over25Probability": 0.7163,
+        "under25Probability": 0.2837,
+        "homeWinProbability": 0.4778,
+        "drawProbability": 0.2178,
         "awayWinProbability": 0.3794,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0879
+          "probability": 0.0875
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -117,20 +46,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.12,
-        "awayExpectedGoals": 1.57,
-        "totalExpectedGoals": 3.7,
-        "bttsProbability": 0.7015,
-        "bttsNoProbability": 0.2985,
-        "over25Probability": 0.7123,
-        "under25Probability": 0.2877,
-        "homeWinProbability": 0.4773,
-        "drawProbability": 0.2187,
+        "homeExpectedGoals": 2.14,
+        "awayExpectedGoals": 1.59,
+        "totalExpectedGoals": 3.72,
+        "bttsProbability": 0.7046,
+        "bttsNoProbability": 0.2954,
+        "over25Probability": 0.7163,
+        "under25Probability": 0.2837,
+        "homeWinProbability": 0.4778,
+        "drawProbability": 0.2178,
         "awayWinProbability": 0.3794,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0879
+          "probability": 0.0875
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -143,15 +72,15 @@
           "eloWinProb": 0.44
         }
       },
-      "confidenceScore": 71
+      "confidenceScore": 72
     },
     {
-      "id": "fix_31_3_Villarreal",
+      "id": "fix_31_2_Villarreal",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:15",
       "homeTeam": "Villarreal",
       "awayTeam": "Rayo Vallecano",
@@ -161,20 +90,20 @@
         "away": 4.93
       },
       "prediction": {
-        "homeExpectedGoals": 2.62,
-        "awayExpectedGoals": 0.69,
-        "totalExpectedGoals": 3.31,
-        "bttsProbability": 0.4645,
-        "bttsNoProbability": 0.5355,
-        "over25Probability": 0.6379,
-        "under25Probability": 0.3621,
-        "homeWinProbability": 0.7482,
-        "drawProbability": 0.147,
-        "awayWinProbability": 0.1526,
+        "homeExpectedGoals": 2.64,
+        "awayExpectedGoals": 0.7,
+        "totalExpectedGoals": 3.34,
+        "bttsProbability": 0.4671,
+        "bttsNoProbability": 0.5329,
+        "over25Probability": 0.642,
+        "under25Probability": 0.358,
+        "homeWinProbability": 0.749,
+        "drawProbability": 0.1458,
+        "awayWinProbability": 0.1524,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.125
+          "probability": 0.1239
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -188,20 +117,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.62,
-        "awayExpectedGoals": 0.69,
-        "totalExpectedGoals": 3.31,
-        "bttsProbability": 0.4645,
-        "bttsNoProbability": 0.5355,
-        "over25Probability": 0.6379,
-        "under25Probability": 0.3621,
-        "homeWinProbability": 0.7482,
-        "drawProbability": 0.147,
-        "awayWinProbability": 0.1526,
+        "homeExpectedGoals": 2.64,
+        "awayExpectedGoals": 0.7,
+        "totalExpectedGoals": 3.34,
+        "bttsProbability": 0.4671,
+        "bttsNoProbability": 0.5329,
+        "over25Probability": 0.642,
+        "under25Probability": 0.358,
+        "homeWinProbability": 0.749,
+        "drawProbability": 0.1458,
+        "awayWinProbability": 0.1524,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.125
+          "probability": 0.1239
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -217,35 +146,35 @@
       "confidenceScore": 64
     },
     {
-      "id": "fix_31_4_Malaga",
+      "id": "fix_31_3_Malaga",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "17:30",
       "homeTeam": "Malaga",
       "awayTeam": "Barcelona",
       "odds": {
         "home": 20,
-        "draw": 10,
-        "away": 1.15
+        "draw": 10.7,
+        "away": 1.14
       },
       "prediction": {
-        "homeExpectedGoals": 0.46,
+        "homeExpectedGoals": 0.47,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.46,
-        "bttsProbability": 0.346,
-        "bttsNoProbability": 0.654,
-        "over25Probability": 0.7711,
-        "under25Probability": 0.2289,
-        "homeWinProbability": 0.0361,
-        "drawProbability": 0.0476,
-        "awayWinProbability": 0.8997,
+        "totalExpectedGoals": 4.47,
+        "bttsProbability": 0.3478,
+        "bttsNoProbability": 0.6522,
+        "over25Probability": 0.7714,
+        "under25Probability": 0.2286,
+        "homeWinProbability": 0.0362,
+        "drawProbability": 0.0478,
+        "awayWinProbability": 0.8995,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.123
+          "probability": 0.1226
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -259,20 +188,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.46,
+        "homeExpectedGoals": 0.47,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.46,
-        "bttsProbability": 0.346,
-        "bttsNoProbability": 0.654,
-        "over25Probability": 0.7711,
-        "under25Probability": 0.2289,
-        "homeWinProbability": 0.0361,
-        "drawProbability": 0.0476,
-        "awayWinProbability": 0.8997,
+        "totalExpectedGoals": 4.47,
+        "bttsProbability": 0.3478,
+        "bttsNoProbability": 0.6522,
+        "over25Probability": 0.7714,
+        "under25Probability": 0.2286,
+        "homeWinProbability": 0.0362,
+        "drawProbability": 0.0478,
+        "awayWinProbability": 0.8995,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.123
+          "probability": 0.1226
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -288,31 +217,31 @@
       "confidenceScore": 77
     },
     {
-      "id": "fix_31_5_RealBetis",
+      "id": "fix_31_4_RealBetis",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 12/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "20:00",
       "homeTeam": "Real Betis",
       "awayTeam": "Racing Santander",
       "odds": {
-        "home": 1.44,
-        "draw": 5.39,
-        "away": 7.4
+        "home": 1.47,
+        "draw": 5.34,
+        "away": 6.78
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.03,
-        "totalExpectedGoals": 5.53,
-        "bttsProbability": 0.5825,
-        "bttsNoProbability": 0.4175,
-        "over25Probability": 0.8271,
-        "under25Probability": 0.1729,
-        "homeWinProbability": 0.7953,
-        "drawProbability": 0.0609,
-        "awayWinProbability": 0.1089,
+        "awayExpectedGoals": 1.04,
+        "totalExpectedGoals": 5.54,
+        "bttsProbability": 0.5846,
+        "bttsNoProbability": 0.4154,
+        "over25Probability": 0.8275,
+        "under25Probability": 0.1725,
+        "homeWinProbability": 0.7948,
+        "drawProbability": 0.0612,
+        "awayWinProbability": 0.1091,
         "predictedScore": {
           "home": 4,
           "away": 1,
@@ -331,15 +260,15 @@
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.03,
-        "totalExpectedGoals": 5.53,
-        "bttsProbability": 0.5825,
-        "bttsNoProbability": 0.4175,
-        "over25Probability": 0.8271,
-        "under25Probability": 0.1729,
-        "homeWinProbability": 0.7953,
-        "drawProbability": 0.0609,
-        "awayWinProbability": 0.1089,
+        "awayExpectedGoals": 1.04,
+        "totalExpectedGoals": 5.54,
+        "bttsProbability": 0.5846,
+        "bttsNoProbability": 0.4154,
+        "over25Probability": 0.8275,
+        "under25Probability": 0.1725,
+        "homeWinProbability": 0.7948,
+        "drawProbability": 0.0612,
+        "awayWinProbability": 0.1091,
         "predictedScore": {
           "home": 4,
           "away": 1,
@@ -359,12 +288,12 @@
       "confidenceScore": 83
     },
     {
-      "id": "fix_31_6_AtleticoMadrid",
+      "id": "fix_31_5_AtleticoMadrid",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "13:00",
       "homeTeam": "Atletico Madrid",
       "awayTeam": "Valencia",
@@ -374,20 +303,20 @@
         "away": 10.6
       },
       "prediction": {
-        "homeExpectedGoals": 2.19,
-        "awayExpectedGoals": 0.96,
-        "totalExpectedGoals": 3.15,
-        "bttsProbability": 0.5533,
-        "bttsNoProbability": 0.4467,
-        "over25Probability": 0.6074,
-        "under25Probability": 0.3926,
-        "homeWinProbability": 0.7112,
-        "drawProbability": 0.2044,
-        "awayWinProbability": 0.1547,
+        "homeExpectedGoals": 2.2,
+        "awayExpectedGoals": 0.97,
+        "totalExpectedGoals": 3.17,
+        "bttsProbability": 0.5563,
+        "bttsNoProbability": 0.4437,
+        "over25Probability": 0.6117,
+        "under25Probability": 0.3883,
+        "homeWinProbability": 0.712,
+        "drawProbability": 0.2033,
+        "awayWinProbability": 0.1546,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1024
+          "probability": 0.1016
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -401,20 +330,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.19,
-        "awayExpectedGoals": 0.96,
-        "totalExpectedGoals": 3.15,
-        "bttsProbability": 0.5533,
-        "bttsNoProbability": 0.4467,
-        "over25Probability": 0.6074,
-        "under25Probability": 0.3926,
-        "homeWinProbability": 0.7112,
-        "drawProbability": 0.2044,
-        "awayWinProbability": 0.1547,
+        "homeExpectedGoals": 2.2,
+        "awayExpectedGoals": 0.97,
+        "totalExpectedGoals": 3.17,
+        "bttsProbability": 0.5563,
+        "bttsNoProbability": 0.4437,
+        "over25Probability": 0.6117,
+        "under25Probability": 0.3883,
+        "homeWinProbability": 0.712,
+        "drawProbability": 0.2033,
+        "awayWinProbability": 0.1546,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1024
+          "probability": 0.1016
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -430,12 +359,12 @@
       "confidenceScore": 61
     },
     {
-      "id": "fix_31_7_DeportivodeLaCoruna",
+      "id": "fix_31_6_DeportivodeLaCoruna",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "15:15",
       "homeTeam": "Deportivo de La Coruna",
       "awayTeam": "Athletic Bilbao",
@@ -445,20 +374,20 @@
         "away": 2.29
       },
       "prediction": {
-        "homeExpectedGoals": 1.03,
-        "awayExpectedGoals": 2.31,
-        "totalExpectedGoals": 3.35,
-        "bttsProbability": 0.584,
-        "bttsNoProbability": 0.416,
-        "over25Probability": 0.6472,
-        "under25Probability": 0.3528,
-        "homeWinProbability": 0.2594,
-        "drawProbability": 0.1954,
-        "awayWinProbability": 0.6119,
+        "homeExpectedGoals": 1.04,
+        "awayExpectedGoals": 2.33,
+        "totalExpectedGoals": 3.37,
+        "bttsProbability": 0.587,
+        "bttsNoProbability": 0.413,
+        "over25Probability": 0.6514,
+        "under25Probability": 0.3486,
+        "homeWinProbability": 0.2592,
+        "drawProbability": 0.1943,
+        "awayWinProbability": 0.6127,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0973
+          "probability": 0.0971
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -472,20 +401,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.03,
-        "awayExpectedGoals": 2.31,
-        "totalExpectedGoals": 3.35,
-        "bttsProbability": 0.584,
-        "bttsNoProbability": 0.416,
-        "over25Probability": 0.6472,
-        "under25Probability": 0.3528,
-        "homeWinProbability": 0.2594,
-        "drawProbability": 0.1954,
-        "awayWinProbability": 0.6119,
+        "homeExpectedGoals": 1.04,
+        "awayExpectedGoals": 2.33,
+        "totalExpectedGoals": 3.37,
+        "bttsProbability": 0.587,
+        "bttsNoProbability": 0.413,
+        "over25Probability": 0.6514,
+        "under25Probability": 0.3486,
+        "homeWinProbability": 0.2592,
+        "drawProbability": 0.1943,
+        "awayWinProbability": 0.6127,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0973
+          "probability": 0.0971
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -501,35 +430,35 @@
       "confidenceScore": 65
     },
     {
-      "id": "fix_31_8_RealSociedad",
+      "id": "fix_31_7_RealSociedad",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "17:30",
       "homeTeam": "Real Sociedad",
       "awayTeam": "Getafe",
       "odds": {
-        "home": 1.64,
-        "draw": 4.37,
-        "away": 5.6
+        "home": 1.6,
+        "draw": 4.42,
+        "away": 6.06
       },
       "prediction": {
-        "homeExpectedGoals": 2.13,
+        "homeExpectedGoals": 2.15,
         "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 2.33,
-        "bttsProbability": 0.1619,
-        "bttsNoProbability": 0.8381,
-        "over25Probability": 0.4107,
-        "under25Probability": 0.5893,
-        "homeWinProbability": 0.7951,
-        "drawProbability": 0.1482,
-        "awayWinProbability": 0.1075,
+        "totalExpectedGoals": 2.35,
+        "bttsProbability": 0.1622,
+        "bttsNoProbability": 0.8378,
+        "over25Probability": 0.4143,
+        "under25Probability": 0.5857,
+        "homeWinProbability": 0.7964,
+        "drawProbability": 0.1465,
+        "awayWinProbability": 0.1073,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.2207
+          "probability": 0.2205
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 54,
@@ -543,20 +472,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.13,
+        "homeExpectedGoals": 2.15,
         "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 2.33,
-        "bttsProbability": 0.1619,
-        "bttsNoProbability": 0.8381,
-        "over25Probability": 0.4107,
-        "under25Probability": 0.5893,
-        "homeWinProbability": 0.7951,
-        "drawProbability": 0.1482,
-        "awayWinProbability": 0.1075,
+        "totalExpectedGoals": 2.35,
+        "bttsProbability": 0.1622,
+        "bttsNoProbability": 0.8378,
+        "over25Probability": 0.4143,
+        "under25Probability": 0.5857,
+        "homeWinProbability": 0.7964,
+        "drawProbability": 0.1465,
+        "awayWinProbability": 0.1073,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.2207
+          "probability": 0.2205
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 54,
@@ -572,35 +501,35 @@
       "confidenceScore": 84
     },
     {
-      "id": "fix_31_9_RealMadrid",
+      "id": "fix_31_8_RealMadrid",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 13/12",
       "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "20:00",
       "homeTeam": "Real Madrid",
       "awayTeam": "Osasuna",
       "odds": {
-        "home": 1.18,
-        "draw": 8.9,
-        "away": 19
+        "home": 1.15,
+        "draw": 10,
+        "away": 21
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.51,
-        "totalExpectedGoals": 5.01,
-        "bttsProbability": 0.3631,
-        "bttsNoProbability": 0.6369,
-        "over25Probability": 0.7899,
-        "under25Probability": 0.2101,
-        "homeWinProbability": 0.8612,
-        "drawProbability": 0.0354,
+        "awayExpectedGoals": 0.52,
+        "totalExpectedGoals": 5.02,
+        "bttsProbability": 0.365,
+        "bttsNoProbability": 0.635,
+        "over25Probability": 0.7902,
+        "under25Probability": 0.2098,
+        "homeWinProbability": 0.861,
+        "drawProbability": 0.0355,
         "awayWinProbability": 0.0596,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1136
+          "probability": 0.1132
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -615,19 +544,19 @@
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.51,
-        "totalExpectedGoals": 5.01,
-        "bttsProbability": 0.3631,
-        "bttsNoProbability": 0.6369,
-        "over25Probability": 0.7899,
-        "under25Probability": 0.2101,
-        "homeWinProbability": 0.8612,
-        "drawProbability": 0.0354,
+        "awayExpectedGoals": 0.52,
+        "totalExpectedGoals": 5.02,
+        "bttsProbability": 0.365,
+        "bttsNoProbability": 0.635,
+        "over25Probability": 0.7902,
+        "under25Probability": 0.2098,
+        "homeWinProbability": 0.861,
+        "drawProbability": 0.0355,
         "awayWinProbability": 0.0596,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1136
+          "probability": 0.1132
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -643,12 +572,12 @@
       "confidenceScore": 79
     },
     {
-      "id": "fix_31_10_Espanyol",
+      "id": "fix_31_9_Espanyol",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Mon 14/12",
       "dateIso": "2026-12-14T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "20:00",
       "homeTeam": "Espanyol",
       "awayTeam": "Celta de Vigo",
@@ -658,23 +587,23 @@
         "away": 2.81
       },
       "prediction": {
-        "homeExpectedGoals": 0.92,
+        "homeExpectedGoals": 0.93,
         "awayExpectedGoals": 0.27,
-        "totalExpectedGoals": 1.19,
-        "bttsProbability": 0.1459,
-        "bttsNoProbability": 0.8541,
-        "over25Probability": 0.1178,
-        "under25Probability": 0.8822,
-        "homeWinProbability": 0.5571,
-        "drawProbability": 0.3939,
+        "totalExpectedGoals": 1.2,
+        "bttsProbability": 0.1473,
+        "bttsNoProbability": 0.8527,
+        "over25Probability": 0.1195,
+        "under25Probability": 0.8805,
+        "homeWinProbability": 0.5582,
+        "drawProbability": 0.3921,
         "awayWinProbability": 0.1869,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.3095
+          "probability": 0.3071
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 57,
+        "bttsConfidence": 56,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 61,
         "iicdScore": 0.8,
@@ -685,23 +614,23 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.92,
+        "homeExpectedGoals": 0.93,
         "awayExpectedGoals": 0.27,
-        "totalExpectedGoals": 1.19,
-        "bttsProbability": 0.1459,
-        "bttsNoProbability": 0.8541,
-        "over25Probability": 0.1178,
-        "under25Probability": 0.8822,
-        "homeWinProbability": 0.5571,
-        "drawProbability": 0.3939,
+        "totalExpectedGoals": 1.2,
+        "bttsProbability": 0.1473,
+        "bttsNoProbability": 0.8527,
+        "over25Probability": 0.1195,
+        "under25Probability": 0.8805,
+        "homeWinProbability": 0.5582,
+        "drawProbability": 0.3921,
         "awayWinProbability": 0.1869,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.3095
+          "probability": 0.3071
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 57,
+        "bttsConfidence": 56,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 61,
         "iicdScore": 0.8,
@@ -714,12 +643,12 @@
       "confidenceScore": 88
     },
     {
-      "id": "fix_31_11_Sevilla",
+      "id": "fix_31_10_Sevilla",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "13:00",
       "homeTeam": "Sevilla",
       "awayTeam": "Racing Santander",
@@ -729,68 +658,68 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.95,
-        "totalExpectedGoals": 5.45,
-        "bttsProbability": 0.5545,
-        "bttsNoProbability": 0.4455,
-        "over25Probability": 0.8219,
-        "under25Probability": 0.1781,
-        "homeWinProbability": 0.7885,
-        "drawProbability": 0.0568,
-        "awayWinProbability": 0.1183,
+        "homeExpectedGoals": 4.19,
+        "awayExpectedGoals": 0.85,
+        "totalExpectedGoals": 5.04,
+        "bttsProbability": 0.528,
+        "bttsNoProbability": 0.472,
+        "over25Probability": 0.8152,
+        "under25Probability": 0.1848,
+        "homeWinProbability": 0.8012,
+        "drawProbability": 0.0629,
+        "awayWinProbability": 0.1168,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0734
+          "probability": 0.0834
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
+        "overUnderConfidence": 50,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1714,
+          "homeElo": 1719,
           "awayElo": 1618,
-          "eloWinProb": 0.716
+          "eloWinProb": 0.722
         }
       },
       "pred": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.95,
-        "totalExpectedGoals": 5.45,
-        "bttsProbability": 0.5545,
-        "bttsNoProbability": 0.4455,
-        "over25Probability": 0.8219,
-        "under25Probability": 0.1781,
-        "homeWinProbability": 0.7885,
-        "drawProbability": 0.0568,
-        "awayWinProbability": 0.1183,
+        "homeExpectedGoals": 4.19,
+        "awayExpectedGoals": 0.85,
+        "totalExpectedGoals": 5.04,
+        "bttsProbability": 0.528,
+        "bttsNoProbability": 0.472,
+        "over25Probability": 0.8152,
+        "under25Probability": 0.1848,
+        "homeWinProbability": 0.8012,
+        "drawProbability": 0.0629,
+        "awayWinProbability": 0.1168,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0734
+          "probability": 0.0834
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 52,
+        "overUnderConfidence": 50,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1714,
+          "homeElo": 1719,
           "awayElo": 1618,
-          "eloWinProb": 0.716
+          "eloWinProb": 0.722
         }
       },
       "confidenceScore": 82
     },
     {
-      "id": "fix_31_12_Valencia",
+      "id": "fix_31_11_Valencia",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "15:15",
       "homeTeam": "Valencia",
       "awayTeam": "Espanyol",
@@ -801,19 +730,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.37,
-        "awayExpectedGoals": 1.65,
-        "totalExpectedGoals": 2.02,
-        "bttsProbability": 0.256,
-        "bttsNoProbability": 0.744,
-        "over25Probability": 0.3296,
-        "under25Probability": 0.6704,
-        "homeWinProbability": 0.2389,
-        "drawProbability": 0.2364,
-        "awayWinProbability": 0.6072,
+        "awayExpectedGoals": 1.66,
+        "totalExpectedGoals": 2.04,
+        "bttsProbability": 0.258,
+        "bttsNoProbability": 0.742,
+        "over25Probability": 0.3332,
+        "under25Probability": 0.6668,
+        "homeWinProbability": 0.2388,
+        "drawProbability": 0.2348,
+        "awayWinProbability": 0.6083,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.2133
+          "probability": 0.2119
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -828,19 +757,19 @@
       },
       "pred": {
         "homeExpectedGoals": 0.37,
-        "awayExpectedGoals": 1.65,
-        "totalExpectedGoals": 2.02,
-        "bttsProbability": 0.256,
-        "bttsNoProbability": 0.744,
-        "over25Probability": 0.3296,
-        "under25Probability": 0.6704,
-        "homeWinProbability": 0.2389,
-        "drawProbability": 0.2364,
-        "awayWinProbability": 0.6072,
+        "awayExpectedGoals": 1.66,
+        "totalExpectedGoals": 2.04,
+        "bttsProbability": 0.258,
+        "bttsNoProbability": 0.742,
+        "over25Probability": 0.3332,
+        "under25Probability": 0.6668,
+        "homeWinProbability": 0.2388,
+        "drawProbability": 0.2348,
+        "awayWinProbability": 0.6083,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.2133
+          "probability": 0.2119
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -856,12 +785,12 @@
       "confidenceScore": 74
     },
     {
-      "id": "fix_31_13_Osasuna",
+      "id": "fix_31_12_Osasuna",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "17:30",
       "homeTeam": "Osasuna",
       "awayTeam": "Villarreal",
@@ -871,25 +800,25 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.96,
+        "homeExpectedGoals": 0.97,
         "awayExpectedGoals": 0.63,
-        "totalExpectedGoals": 1.59,
-        "bttsProbability": 0.2956,
-        "bttsNoProbability": 0.7044,
-        "over25Probability": 0.2141,
-        "under25Probability": 0.7859,
-        "homeWinProbability": 0.4471,
-        "drawProbability": 0.3619,
-        "awayWinProbability": 0.3177,
+        "totalExpectedGoals": 1.6,
+        "bttsProbability": 0.2981,
+        "bttsNoProbability": 0.7019,
+        "over25Probability": 0.2168,
+        "under25Probability": 0.7832,
+        "homeWinProbability": 0.4478,
+        "drawProbability": 0.3605,
+        "awayWinProbability": 0.3179,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2113
+          "probability": 0.2092
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 46,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1618,
@@ -898,25 +827,25 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.96,
+        "homeExpectedGoals": 0.97,
         "awayExpectedGoals": 0.63,
-        "totalExpectedGoals": 1.59,
-        "bttsProbability": 0.2956,
-        "bttsNoProbability": 0.7044,
-        "over25Probability": 0.2141,
-        "under25Probability": 0.7859,
-        "homeWinProbability": 0.4471,
-        "drawProbability": 0.3619,
-        "awayWinProbability": 0.3177,
+        "totalExpectedGoals": 1.6,
+        "bttsProbability": 0.2981,
+        "bttsNoProbability": 0.7019,
+        "over25Probability": 0.2168,
+        "under25Probability": 0.7832,
+        "homeWinProbability": 0.4478,
+        "drawProbability": 0.3605,
+        "awayWinProbability": 0.3179,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2113
+          "probability": 0.2092
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 46,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1618,
@@ -924,15 +853,15 @@
           "eloWinProb": 0.509
         }
       },
-      "confidenceScore": 79
+      "confidenceScore": 78
     },
     {
-      "id": "fix_31_14_Barcelona",
+      "id": "fix_31_13_Barcelona",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-12T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "20:00",
       "homeTeam": "Barcelona",
       "awayTeam": "Real Sociedad",
@@ -943,15 +872,15 @@
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.17,
-        "totalExpectedGoals": 5.67,
-        "bttsProbability": 0.6227,
-        "bttsNoProbability": 0.3773,
-        "over25Probability": 0.8348,
-        "under25Probability": 0.1652,
-        "homeWinProbability": 0.8358,
-        "drawProbability": 0.0673,
-        "awayWinProbability": 0.0642,
+        "awayExpectedGoals": 1.18,
+        "totalExpectedGoals": 5.68,
+        "bttsProbability": 0.6249,
+        "bttsNoProbability": 0.3751,
+        "over25Probability": 0.8353,
+        "under25Probability": 0.1647,
+        "homeWinProbability": 0.8352,
+        "drawProbability": 0.0676,
+        "awayWinProbability": 0.0645,
         "predictedScore": {
           "home": 4,
           "away": 1,
@@ -970,15 +899,15 @@
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.17,
-        "totalExpectedGoals": 5.67,
-        "bttsProbability": 0.6227,
-        "bttsNoProbability": 0.3773,
-        "over25Probability": 0.8348,
-        "under25Probability": 0.1652,
-        "homeWinProbability": 0.8358,
-        "drawProbability": 0.0673,
-        "awayWinProbability": 0.0642,
+        "awayExpectedGoals": 1.18,
+        "totalExpectedGoals": 5.68,
+        "bttsProbability": 0.6249,
+        "bttsNoProbability": 0.3751,
+        "over25Probability": 0.8353,
+        "under25Probability": 0.1647,
+        "homeWinProbability": 0.8352,
+        "drawProbability": 0.0676,
+        "awayWinProbability": 0.0645,
         "predictedScore": {
           "home": 4,
           "away": 1,
@@ -995,15 +924,15 @@
           "eloWinProb": 0.895
         }
       },
-      "confidenceScore": 83
+      "confidenceScore": 84
     },
     {
-      "id": "fix_31_15_RayoVallecano",
+      "id": "fix_31_14_RayoVallecano",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 20/12",
       "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "13:00",
       "homeTeam": "Rayo Vallecano",
       "awayTeam": "Malaga",
@@ -1013,20 +942,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.71,
+        "homeExpectedGoals": 2.73,
         "awayExpectedGoals": 0.47,
-        "totalExpectedGoals": 3.18,
-        "bttsProbability": 0.3492,
-        "bttsNoProbability": 0.6508,
-        "over25Probability": 0.6094,
-        "under25Probability": 0.3906,
-        "homeWinProbability": 0.8074,
-        "drawProbability": 0.1198,
-        "awayWinProbability": 0.1104,
+        "totalExpectedGoals": 3.2,
+        "bttsProbability": 0.3513,
+        "bttsNoProbability": 0.6487,
+        "over25Probability": 0.6135,
+        "under25Probability": 0.3865,
+        "homeWinProbability": 0.8081,
+        "drawProbability": 0.1186,
+        "awayWinProbability": 0.1102,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.153
+          "probability": 0.1518
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1040,20 +969,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.71,
+        "homeExpectedGoals": 2.73,
         "awayExpectedGoals": 0.47,
-        "totalExpectedGoals": 3.18,
-        "bttsProbability": 0.3492,
-        "bttsNoProbability": 0.6508,
-        "over25Probability": 0.6094,
-        "under25Probability": 0.3906,
-        "homeWinProbability": 0.8074,
-        "drawProbability": 0.1198,
-        "awayWinProbability": 0.1104,
+        "totalExpectedGoals": 3.2,
+        "bttsProbability": 0.3513,
+        "bttsNoProbability": 0.6487,
+        "over25Probability": 0.6135,
+        "under25Probability": 0.3865,
+        "homeWinProbability": 0.8081,
+        "drawProbability": 0.1186,
+        "awayWinProbability": 0.1102,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.153
+          "probability": 0.1518
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1067,11 +996,136 @@
         }
       },
       "confidenceScore": 65
+    },
+    {
+      "id": "fix_31_15_CeltadeVigo",
+      "leagueId": "31",
+      "leagueName": "La Liga",
+      "dateRaw": "Sun 20/12",
+      "dateIso": "2026-12-13T12:00:00.000Z",
+      "daysFromNow": 2,
+      "time": "15:15",
+      "homeTeam": "Celta de Vigo",
+      "awayTeam": "Atletico Madrid",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 0.62,
+        "awayExpectedGoals": 2.06,
+        "totalExpectedGoals": 2.68,
+        "bttsProbability": 0.408,
+        "bttsNoProbability": 0.592,
+        "over25Probability": 0.4999,
+        "under25Probability": 0.5001,
+        "homeWinProbability": 0.1599,
+        "drawProbability": 0.1991,
+        "awayWinProbability": 0.7098,
+        "predictedScore": {
+          "home": 0,
+          "away": 2,
+          "probability": 0.1454
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1573,
+          "awayElo": 1802,
+          "eloWinProb": 0.28
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 0.62,
+        "awayExpectedGoals": 2.06,
+        "totalExpectedGoals": 2.68,
+        "bttsProbability": 0.408,
+        "bttsNoProbability": 0.592,
+        "over25Probability": 0.4999,
+        "under25Probability": 0.5001,
+        "homeWinProbability": 0.1599,
+        "drawProbability": 0.1991,
+        "awayWinProbability": 0.7098,
+        "predictedScore": {
+          "home": 0,
+          "away": 2,
+          "probability": 0.1454
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1573,
+          "awayElo": 1802,
+          "eloWinProb": 0.28
+        }
+      },
+      "confidenceScore": 59
     }
   ],
   "results": [
     {
-      "id": "res_31_1_RayoVallecano",
+      "id": "res_31_1_Elche",
+      "leagueId": "31",
+      "leagueName": "La Liga",
+      "dateRaw": "Fri 11-Dec-2026",
+      "dateIso": "2026-12-11T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "20:00",
+      "homeTeam": "Elche",
+      "awayTeam": "Sevilla",
+      "score": "0-0",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "totalGoals": 0,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 0.83,
+        "awayExpectedGoals": 3.74,
+        "totalExpectedGoals": 4.57,
+        "bttsProbability": 0.53,
+        "bttsNoProbability": 0.47,
+        "over25Probability": 0.7966,
+        "under25Probability": 0.2034,
+        "homeWinProbability": 0.1475,
+        "drawProbability": 0.0816,
+        "awayWinProbability": 0.7753,
+        "predictedScore": {
+          "home": 0,
+          "away": 3,
+          "probability": 0.0906
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 47,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1544,
+          "awayElo": 1719,
+          "eloWinProb": 0.347
+        },
+        "matchFingerprint": "31_elche_sevilla_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-11T23:06:42.748Z",
+        "auditHash": "SHA256-IMMUTABLE-46E54979-2026-12-11",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_31_2_RayoVallecano",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Wed 09-Dec-2026",
@@ -1087,20 +1141,20 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.06,
-        "awayExpectedGoals": 2.66,
-        "totalExpectedGoals": 3.73,
-        "bttsProbability": 0.6091,
-        "bttsNoProbability": 0.3909,
-        "over25Probability": 0.713,
-        "under25Probability": 0.287,
-        "homeWinProbability": 0.2313,
-        "drawProbability": 0.1668,
-        "awayWinProbability": 0.6563,
+        "homeExpectedGoals": 1.07,
+        "awayExpectedGoals": 2.68,
+        "totalExpectedGoals": 3.75,
+        "bttsProbability": 0.6119,
+        "bttsNoProbability": 0.3881,
+        "over25Probability": 0.7168,
+        "under25Probability": 0.2832,
+        "homeWinProbability": 0.2311,
+        "drawProbability": 0.1658,
+        "awayWinProbability": 0.657,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0908
+          "probability": 0.0903
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1113,8 +1167,8 @@
           "eloWinProb": 0.431
         },
         "matchFingerprint": "31_rayo vallecano_athletic bilbao_Wed 09-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.920Z",
-        "auditHash": "SHA256-IMMUTABLE-4FD6122B-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.748Z",
+        "auditHash": "SHA256-IMMUTABLE-7792D6D6-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_31_2_Sevilla",
+      "id": "res_31_3_Sevilla",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Mon 07-Dec-2026",
@@ -1141,34 +1195,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 4.11,
+        "homeExpectedGoals": 4.17,
         "awayExpectedGoals": 0.25,
-        "totalExpectedGoals": 4.36,
-        "bttsProbability": 0.2065,
-        "bttsNoProbability": 0.7935,
-        "over25Probability": 0.7523,
-        "under25Probability": 0.2477,
-        "homeWinProbability": 0.8894,
-        "drawProbability": 0.0313,
-        "awayWinProbability": 0.0526,
+        "totalExpectedGoals": 4.43,
+        "bttsProbability": 0.2056,
+        "bttsNoProbability": 0.7944,
+        "over25Probability": 0.7557,
+        "under25Probability": 0.2443,
+        "homeWinProbability": 0.8891,
+        "drawProbability": 0.0297,
+        "awayWinProbability": 0.0512,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1517
+          "probability": 0.1514
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 47,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
+        "overUnderConfidence": 41,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1714,
+          "homeElo": 1719,
           "awayElo": 1465,
-          "eloWinProb": 0.859
+          "eloWinProb": 0.863
         },
         "matchFingerprint": "31_sevilla_malaga_Mon 07-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.920Z",
-        "auditHash": "SHA256-IMMUTABLE-2B5BA812-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.748Z",
+        "auditHash": "SHA256-IMMUTABLE-41F0326A-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_31_3_AtleticoMadrid",
+      "id": "res_31_4_AtleticoMadrid",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 06-Dec-2026",
@@ -1195,23 +1249,23 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.62,
-        "awayExpectedGoals": 2.12,
-        "totalExpectedGoals": 5.74,
-        "bttsProbability": 0.828,
-        "bttsNoProbability": 0.172,
-        "over25Probability": 0.892,
-        "under25Probability": 0.108,
+        "homeExpectedGoals": 3.65,
+        "awayExpectedGoals": 2.13,
+        "totalExpectedGoals": 5.78,
+        "bttsProbability": 0.8291,
+        "bttsNoProbability": 0.1709,
+        "over25Probability": 0.8929,
+        "under25Probability": 0.1071,
         "homeWinProbability": 0.6419,
-        "drawProbability": 0.145,
-        "awayWinProbability": 0.2422,
+        "drawProbability": 0.1443,
+        "awayWinProbability": 0.2419,
         "predictedScore": {
           "home": 3,
           "away": 2,
-          "probability": 0.0571
+          "probability": 0.0568
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 52,
+        "bttsConfidence": 53,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 63,
         "iicdScore": 0.8,
@@ -1221,8 +1275,8 @@
           "eloWinProb": 0.667
         },
         "matchFingerprint": "31_atletico madrid_real betis_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.920Z",
-        "auditHash": "SHA256-IMMUTABLE-4699C81E-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.748Z",
+        "auditHash": "SHA256-IMMUTABLE-356F3D3C-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_31_4_Getafe",
+      "id": "res_31_5_Getafe",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 06-Dec-2026",
@@ -1249,25 +1303,25 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.53,
-        "awayExpectedGoals": 1.15,
-        "totalExpectedGoals": 1.69,
-        "bttsProbability": 0.2893,
-        "bttsNoProbability": 0.7107,
-        "over25Probability": 0.239,
-        "under25Probability": 0.761,
-        "homeWinProbability": 0.2894,
-        "drawProbability": 0.3314,
-        "awayWinProbability": 0.4952,
+        "homeExpectedGoals": 0.54,
+        "awayExpectedGoals": 1.16,
+        "totalExpectedGoals": 1.7,
+        "bttsProbability": 0.2917,
+        "bttsNoProbability": 0.7083,
+        "over25Probability": 0.2419,
+        "under25Probability": 0.7581,
+        "homeWinProbability": 0.2895,
+        "drawProbability": 0.33,
+        "awayWinProbability": 0.4961,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.2069
+          "probability": 0.206
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 42,
+        "overUnderConfidence": 41,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1536,
@@ -1275,8 +1329,8 @@
           "eloWinProb": 0.523
         },
         "matchFingerprint": "31_getafe_valencia_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-7E62826A-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.748Z",
+        "auditHash": "SHA256-IMMUTABLE-4FC190C7-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_31_5_AthleticBilbao",
+      "id": "res_31_6_AthleticBilbao",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 06-Dec-2026",
@@ -1304,19 +1358,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.87,
-        "awayExpectedGoals": 1.84,
-        "totalExpectedGoals": 2.71,
-        "bttsProbability": 0.4932,
-        "bttsNoProbability": 0.5068,
-        "over25Probability": 0.5073,
-        "under25Probability": 0.4927,
-        "homeWinProbability": 0.2446,
-        "drawProbability": 0.2366,
-        "awayWinProbability": 0.6012,
+        "awayExpectedGoals": 1.85,
+        "totalExpectedGoals": 2.72,
+        "bttsProbability": 0.4963,
+        "bttsNoProbability": 0.5037,
+        "over25Probability": 0.5116,
+        "under25Probability": 0.4884,
+        "homeWinProbability": 0.2445,
+        "drawProbability": 0.2354,
+        "awayWinProbability": 0.6021,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1165
+          "probability": 0.1152
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1329,8 +1383,8 @@
           "eloWinProb": 0.391
         },
         "matchFingerprint": "31_athletic bilbao_real madrid_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-639C5DE0-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-656C45BB-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_31_6_Osasuna",
+      "id": "res_31_7_Osasuna",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sun 06-Dec-2026",
@@ -1358,19 +1412,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.89,
-        "awayExpectedGoals": 0.42,
+        "awayExpectedGoals": 0.43,
         "totalExpectedGoals": 1.32,
-        "bttsProbability": 0.2104,
-        "bttsNoProbability": 0.7896,
-        "over25Probability": 0.1469,
-        "under25Probability": 0.8531,
-        "homeWinProbability": 0.5341,
-        "drawProbability": 0.3916,
-        "awayWinProbability": 0.2114,
+        "bttsProbability": 0.2127,
+        "bttsNoProbability": 0.7873,
+        "over25Probability": 0.1479,
+        "under25Probability": 0.8521,
+        "homeWinProbability": 0.5296,
+        "drawProbability": 0.3917,
+        "awayWinProbability": 0.2158,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.274
+          "probability": 0.2728
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 46,
@@ -1379,12 +1433,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1618,
-          "awayElo": 1538,
-          "eloWinProb": 0.697
+          "awayElo": 1544,
+          "eloWinProb": 0.69
         },
         "matchFingerprint": "31_osasuna_elche_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-7D46CF91-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-60466466-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1449,7 @@
       }
     },
     {
-      "id": "res_31_7_Barcelona",
+      "id": "res_31_8_Barcelona",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1437,8 +1491,8 @@
           "eloWinProb": 0.93
         },
         "matchFingerprint": "31_barcelona_celta de vigo_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-1949D5D-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-C399E56-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_31_8_Villarreal",
+      "id": "res_31_9_Villarreal",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1465,20 +1519,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.22,
-        "awayExpectedGoals": 1.68,
-        "totalExpectedGoals": 4.9,
-        "bttsProbability": 0.7692,
-        "bttsNoProbability": 0.2308,
-        "over25Probability": 0.849,
-        "under25Probability": 0.151,
-        "homeWinProbability": 0.6486,
-        "drawProbability": 0.1537,
-        "awayWinProbability": 0.24,
+        "homeExpectedGoals": 3.24,
+        "awayExpectedGoals": 1.69,
+        "totalExpectedGoals": 4.93,
+        "bttsProbability": 0.7713,
+        "bttsNoProbability": 0.2287,
+        "over25Probability": 0.8512,
+        "under25Probability": 0.1488,
+        "homeWinProbability": 0.649,
+        "drawProbability": 0.1528,
+        "awayWinProbability": 0.2397,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0696
+          "probability": 0.0692
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 43,
@@ -1491,8 +1545,8 @@
           "eloWinProb": 0.629
         },
         "matchFingerprint": "31_villarreal_real sociedad_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-15243EAD-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-6B3BC199-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1557,7 @@
       }
     },
     {
-      "id": "res_31_9_RayoVallecano",
+      "id": "res_31_10_RayoVallecano",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1519,20 +1573,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.45,
+        "homeExpectedGoals": 1.46,
         "awayExpectedGoals": 0.53,
-        "totalExpectedGoals": 1.98,
-        "bttsProbability": 0.3216,
-        "bttsNoProbability": 0.6784,
-        "over25Probability": 0.3187,
-        "under25Probability": 0.6813,
-        "homeWinProbability": 0.6152,
-        "drawProbability": 0.2785,
-        "awayWinProbability": 0.2037,
+        "totalExpectedGoals": 2,
+        "bttsProbability": 0.3241,
+        "bttsNoProbability": 0.6759,
+        "over25Probability": 0.3223,
+        "under25Probability": 0.6777,
+        "homeWinProbability": 0.6162,
+        "drawProbability": 0.2771,
+        "awayWinProbability": 0.2036,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1936
+          "probability": 0.1923
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1545,8 +1599,8 @@
           "eloWinProb": 0.656
         },
         "matchFingerprint": "31_rayo vallecano_levante_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-6D06EDBA-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-5C020802-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_31_10_RacingSantander",
+      "id": "res_31_11_RacingSantander",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1573,20 +1627,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.99,
-        "awayExpectedGoals": 1.62,
-        "totalExpectedGoals": 3.61,
-        "bttsProbability": 0.6964,
-        "bttsNoProbability": 0.3036,
-        "over25Probability": 0.6976,
-        "under25Probability": 0.3024,
-        "homeWinProbability": 0.5064,
-        "drawProbability": 0.2259,
-        "awayWinProbability": 0.3459,
+        "homeExpectedGoals": 2.01,
+        "awayExpectedGoals": 1.63,
+        "totalExpectedGoals": 3.63,
+        "bttsProbability": 0.6995,
+        "bttsNoProbability": 0.3005,
+        "over25Probability": 0.7017,
+        "under25Probability": 0.2983,
+        "homeWinProbability": 0.5068,
+        "drawProbability": 0.225,
+        "awayWinProbability": 0.3461,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0924
+          "probability": 0.0915
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1599,8 +1653,8 @@
           "eloWinProb": 0.59
         },
         "matchFingerprint": "31_racing santander_deportivo de la coruna_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-74F5990F-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-1185FF19-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_31_11_Alaves",
+      "id": "res_31_12_Alaves",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Fri 04-Dec-2026",
@@ -1627,20 +1681,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 1.71,
+        "homeExpectedGoals": 1.72,
         "awayExpectedGoals": 0.89,
-        "totalExpectedGoals": 2.59,
-        "bttsProbability": 0.4877,
-        "bttsNoProbability": 0.5123,
-        "over25Probability": 0.4793,
-        "under25Probability": 0.5207,
-        "homeWinProbability": 0.5906,
-        "drawProbability": 0.2522,
-        "awayWinProbability": 0.2452,
+        "totalExpectedGoals": 2.61,
+        "bttsProbability": 0.4908,
+        "bttsNoProbability": 0.5092,
+        "over25Probability": 0.4836,
+        "under25Probability": 0.5164,
+        "homeWinProbability": 0.5914,
+        "drawProbability": 0.2511,
+        "awayWinProbability": 0.2451,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1209
+          "probability": 0.1196
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1653,8 +1707,8 @@
           "eloWinProb": 0.647
         },
         "matchFingerprint": "31_alaves_espanyol_Fri 04-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-A79F01A-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-28E255C0-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_31_12_Barcelona",
+      "id": "res_31_13_Barcelona",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1681,20 +1735,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.59,
-        "awayExpectedGoals": 1.38,
-        "totalExpectedGoals": 4.98,
-        "bttsProbability": 0.708,
-        "bttsNoProbability": 0.292,
-        "over25Probability": 0.8427,
-        "under25Probability": 0.1573,
-        "homeWinProbability": 0.7593,
-        "drawProbability": 0.1206,
-        "awayWinProbability": 0.1425,
+        "homeExpectedGoals": 3.61,
+        "awayExpectedGoals": 1.39,
+        "totalExpectedGoals": 5.01,
+        "bttsProbability": 0.7098,
+        "bttsNoProbability": 0.2902,
+        "over25Probability": 0.8445,
+        "under25Probability": 0.1555,
+        "homeWinProbability": 0.7595,
+        "drawProbability": 0.1197,
+        "awayWinProbability": 0.1423,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0738
+          "probability": 0.0733
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1707,8 +1761,8 @@
           "eloWinProb": 0.781
         },
         "matchFingerprint": "31_barcelona_atletico madrid_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.921Z",
-        "auditHash": "SHA256-IMMUTABLE-15B7DC82-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-70CC2054-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1719,7 +1773,7 @@
       }
     },
     {
-      "id": "res_31_13_RealSociedad",
+      "id": "res_31_14_RealSociedad",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Wed 02-Dec-2026",
@@ -1735,20 +1789,20 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.65,
+        "homeExpectedGoals": 0.66,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.65,
-        "bttsProbability": 0.4473,
-        "bttsNoProbability": 0.5527,
-        "over25Probability": 0.7917,
-        "under25Probability": 0.2083,
-        "homeWinProbability": 0.1237,
-        "drawProbability": 0.0592,
-        "awayWinProbability": 0.8046,
+        "totalExpectedGoals": 4.66,
+        "bttsProbability": 0.4494,
+        "bttsNoProbability": 0.5506,
+        "over25Probability": 0.7921,
+        "under25Probability": 0.2079,
+        "homeWinProbability": 0.1238,
+        "drawProbability": 0.0595,
+        "awayWinProbability": 0.8043,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1018
+          "probability": 0.1013
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1761,8 +1815,8 @@
           "eloWinProb": 0.311
         },
         "matchFingerprint": "31_real sociedad_real madrid_Wed 02-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.922Z",
-        "auditHash": "SHA256-IMMUTABLE-5A4F8D0F-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-75FAEE3D-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -1773,7 +1827,7 @@
       }
     },
     {
-      "id": "res_31_14_Espanyol",
+      "id": "res_31_15_Espanyol",
       "leagueId": "31",
       "leagueName": "La Liga",
       "dateRaw": "Mon 30-Nov-2026",
@@ -1789,20 +1843,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.36,
+        "homeExpectedGoals": 1.37,
         "awayExpectedGoals": 0.2,
-        "totalExpectedGoals": 1.56,
-        "bttsProbability": 0.1383,
-        "bttsNoProbability": 0.8617,
-        "over25Probability": 0.2069,
-        "under25Probability": 0.7931,
-        "homeWinProbability": 0.6823,
-        "drawProbability": 0.2776,
-        "awayWinProbability": 0.1372,
+        "totalExpectedGoals": 1.57,
+        "bttsProbability": 0.1387,
+        "bttsNoProbability": 0.8613,
+        "over25Probability": 0.2092,
+        "under25Probability": 0.7908,
+        "homeWinProbability": 0.6839,
+        "drawProbability": 0.2756,
+        "awayWinProbability": 0.1369,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2822
+          "probability": 0.2815
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 58,
@@ -1815,62 +1869,8 @@
           "eloWinProb": 0.7
         },
         "matchFingerprint": "31_espanyol_getafe_Mon 30-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.922Z",
-        "auditHash": "SHA256-IMMUTABLE-7A25E545-2026-12-10",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_31_15_RealSociedad",
-      "leagueId": "31",
-      "leagueName": "La Liga",
-      "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "20:00",
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "Sevilla",
-      "score": "2-4",
-      "homeGoals": 2,
-      "awayGoals": 4,
-      "totalGoals": 6,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 1.82,
-        "awayExpectedGoals": 3.16,
-        "totalExpectedGoals": 4.97,
-        "bttsProbability": 0.7905,
-        "bttsNoProbability": 0.2095,
-        "over25Probability": 0.8568,
-        "under25Probability": 0.1432,
-        "homeWinProbability": 0.3032,
-        "drawProbability": 0.161,
-        "awayWinProbability": 0.5816,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0659
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 46,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 57,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1650,
-          "awayElo": 1714,
-          "eloWinProb": 0.501
-        },
-        "matchFingerprint": "31_real sociedad_sevilla_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-10T22:14:28.922Z",
-        "auditHash": "SHA256-IMMUTABLE-51923BE2-2026-12-10",
+        "lockedAt": "2026-12-11T23:06:42.749Z",
+        "auditHash": "SHA256-IMMUTABLE-1195F611-2026-12-11",
         "isImmutable": true
       },
       "evaluation": {
@@ -2009,33 +2009,33 @@
     "Sevilla": {
       "pos": 5,
       "team": "Sevilla",
-      "p": 15,
+      "p": 16,
       "hw": 4,
       "hd": 2,
       "hl": 2,
       "hf": 14,
       "ha": 9,
       "aw": 3,
-      "ad": 2,
+      "ad": 3,
       "al": 2,
       "af": 14,
       "aa": 14,
       "gd": 5,
-      "pts": 25,
-      "ppg": 1.66,
+      "pts": 26,
+      "ppg": 1.62,
       "form": "",
-      "ycF": 3.7,
-      "ycA": 1.7,
+      "ycF": 3.4,
+      "ycA": 1.8,
       "rcF": 0.3,
       "rcA": 0.3,
       "psF": 41,
       "psA": 59,
-      "cF": 2.9,
-      "cA": 3.4,
-      "stF": 4.9,
-      "stA": 6.3,
-      "sntF": 4,
-      "sntA": 5.3
+      "cF": 2.6,
+      "cA": 3.8,
+      "stF": 4.6,
+      "stA": 5.8,
+      "sntF": 4.1,
+      "sntA": 5.5
     },
     "Athletic Bilbao": {
       "pos": 6,
@@ -2443,9 +2443,9 @@
     "Elche": {
       "pos": 19,
       "team": "Elche",
-      "p": 15,
+      "p": 16,
       "hw": 0,
-      "hd": 1,
+      "hd": 2,
       "hl": 6,
       "hf": 6,
       "ha": 17,
@@ -2455,8 +2455,8 @@
       "af": 11,
       "aa": 9,
       "gd": -9,
-      "pts": 11,
-      "ppg": 0.73,
+      "pts": 12,
+      "ppg": 0.75,
       "form": "",
       "ycF": 2.1,
       "ycA": 2.4,
@@ -2506,31 +2506,31 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 9,
-    "bttsAccuracy": 60,
+    "bttsHits": 8,
+    "bttsAccuracy": 53.3,
     "overUnderEvaluated": 15,
-    "overUnderHits": 11,
-    "overUnderAccuracy": 73.3,
-    "overallAccuracy": 66.7,
+    "overUnderHits": 10,
+    "overUnderAccuracy": 66.7,
+    "overallAccuracy": 60,
     "exactScoreHits": 1,
     "exactScoreAccuracy": 6.7,
     "confusionMatrix": {
       "btts": {
-        "predictedYesActualYes": 5,
-        "predictedYesActualNo": 1,
+        "predictedYesActualYes": 4,
+        "predictedYesActualNo": 2,
         "predictedNoActualYes": 5,
         "predictedNoActualNo": 4
       },
       "overUnder": {
-        "predictedOverActualOver": 9,
-        "predictedOverActualUnder": 1,
+        "predictedOverActualOver": 8,
+        "predictedOverActualUnder": 2,
         "predictedUnderActualOver": 3,
         "predictedUnderActualUnder": 2
       }
     },
-    "logLoss": 0.5366,
-    "brierScore": 0.1794,
-    "simulatedRoi": 27.3
+    "logLoss": 0.6002,
+    "brierScore": 0.2071,
+    "simulatedRoi": 14.6
   },
   "parameters": {
     "homeAdvantage": 1.18,
