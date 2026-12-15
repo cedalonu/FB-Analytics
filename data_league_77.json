@@ -1,78 +1,1072 @@
 {
   "leagueId": "77",
   "leagueName": "Liga MX",
-  "timestamp": "2026-12-13T21:09:05.385Z",
+  "timestamp": "2026-12-15T01:06:18.812Z",
   "fixtures": [
     {
-      "id": "fix_77_1_Guadalajara",
+      "id": "fix_77_1_AtlanteFC",
       "leagueId": "77",
       "leagueName": "Liga MX",
-      "dateRaw": "Mon 14/12",
-      "dateIso": "2026-12-14T12:00:00.000Z",
-      "daysFromNow": 1,
-      "time": "02:07",
-      "homeTeam": "Guadalajara",
-      "awayTeam": "Cruz Azul",
+      "dateRaw": "Sat 09/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "01:00",
+      "homeTeam": "Atlante FC",
+      "awayTeam": "Club Queretaro",
       "odds": {
-        "home": 2.28,
-        "draw": 3.3,
-        "away": 3.46
+        "home": null,
+        "draw": null,
+        "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.44,
-        "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 3.98,
-        "bttsProbability": 0.7191,
-        "bttsNoProbability": 0.2809,
-        "over25Probability": 0.7555,
-        "under25Probability": 0.2445,
-        "homeWinProbability": 0.5835,
-        "drawProbability": 0.1986,
-        "awayWinProbability": 0.2849,
+        "homeExpectedGoals": 0.86,
+        "awayExpectedGoals": 1.5,
+        "totalExpectedGoals": 2.36,
+        "bttsProbability": 0.4562,
+        "bttsNoProbability": 0.5438,
+        "over25Probability": 0.4208,
+        "under25Probability": 0.5792,
+        "homeWinProbability": 0.2988,
+        "drawProbability": 0.2758,
+        "awayWinProbability": 0.5218,
         "predictedScore": {
-          "home": 2,
+          "home": 0,
           "away": 1,
-          "probability": 0.0855
+          "probability": 0.134
         },
-        "bttsPick": "BTTS_SI",
+        "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1862,
-          "awayElo": 1844,
-          "eloWinProb": 0.617
+          "homeElo": 1585,
+          "awayElo": 1673,
+          "eloWinProb": 0.467
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.44,
-        "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 3.98,
-        "bttsProbability": 0.7191,
-        "bttsNoProbability": 0.2809,
-        "over25Probability": 0.7555,
-        "under25Probability": 0.2445,
-        "homeWinProbability": 0.5835,
-        "drawProbability": 0.1986,
-        "awayWinProbability": 0.2849,
+        "homeExpectedGoals": 0.86,
+        "awayExpectedGoals": 1.5,
+        "totalExpectedGoals": 2.36,
+        "bttsProbability": 0.4562,
+        "bttsNoProbability": 0.5438,
+        "over25Probability": 0.4208,
+        "under25Probability": 0.5792,
+        "homeWinProbability": 0.2988,
+        "drawProbability": 0.2758,
+        "awayWinProbability": 0.5218,
         "predictedScore": {
-          "home": 2,
+          "home": 0,
           "away": 1,
-          "probability": 0.0855
+          "probability": 0.134
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1585,
+          "awayElo": 1673,
+          "eloWinProb": 0.467
+        }
+      },
+      "confidenceScore": 58
+    },
+    {
+      "id": "fix_77_2_ClubAtlas",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 09/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "03:00",
+      "homeTeam": "Club Atlas",
+      "awayTeam": "Club Leon",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.53,
+        "awayExpectedGoals": 2.2,
+        "totalExpectedGoals": 3.73,
+        "bttsProbability": 0.6999,
+        "bttsNoProbability": 0.3001,
+        "over25Probability": 0.7173,
+        "under25Probability": 0.2827,
+        "homeWinProbability": 0.3822,
+        "drawProbability": 0.2142,
+        "awayWinProbability": 0.4772,
+        "predictedScore": {
+          "home": 1,
+          "away": 2,
+          "probability": 0.0888
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1767,
+          "awayElo": 1758,
+          "eloWinProb": 0.605
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.53,
+        "awayExpectedGoals": 2.2,
+        "totalExpectedGoals": 3.73,
+        "bttsProbability": 0.6999,
+        "bttsNoProbability": 0.3001,
+        "over25Probability": 0.7173,
+        "under25Probability": 0.2827,
+        "homeWinProbability": 0.3822,
+        "drawProbability": 0.2142,
+        "awayWinProbability": 0.4772,
+        "predictedScore": {
+          "home": 1,
+          "away": 2,
+          "probability": 0.0888
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1767,
+          "awayElo": 1758,
+          "eloWinProb": 0.605
+        }
+      },
+      "confidenceScore": 72
+    },
+    {
+      "id": "fix_77_3_FCJuarez",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 09/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "03:00",
+      "homeTeam": "FC Juarez",
+      "awayTeam": "Cruz Azul",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 0.84,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 4.84,
+        "bttsProbability": 0.5306,
+        "bttsNoProbability": 0.4694,
+        "over25Probability": 0.8101,
+        "under25Probability": 0.1899,
+        "homeWinProbability": 0.0915,
+        "drawProbability": 0.0703,
+        "awayWinProbability": 0.8295,
+        "predictedScore": {
+          "home": 0,
+          "away": 3,
+          "probability": 0.0843
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 50,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1536,
+          "awayElo": 1844,
+          "eloWinProb": 0.198
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 0.84,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 4.84,
+        "bttsProbability": 0.5306,
+        "bttsNoProbability": 0.4694,
+        "over25Probability": 0.8101,
+        "under25Probability": 0.1899,
+        "homeWinProbability": 0.0915,
+        "drawProbability": 0.0703,
+        "awayWinProbability": 0.8295,
+        "predictedScore": {
+          "home": 0,
+          "away": 3,
+          "probability": 0.0843
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 50,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1536,
+          "awayElo": 1844,
+          "eloWinProb": 0.198
+        }
+      },
+      "confidenceScore": 81
+    },
+    {
+      "id": "fix_77_4_AtleticoSanLuis",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 09/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "23:00",
+      "homeTeam": "Atletico San Luis",
+      "awayTeam": "Pumas UNAM",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.08,
+        "awayExpectedGoals": 1.55,
+        "totalExpectedGoals": 2.63,
+        "bttsProbability": 0.5285,
+        "bttsNoProbability": 0.4715,
+        "over25Probability": 0.4899,
+        "under25Probability": 0.5101,
+        "homeWinProbability": 0.3647,
+        "drawProbability": 0.2681,
+        "awayWinProbability": 0.4608,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1279
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1661,
+          "awayElo": 1683,
+          "eloWinProb": 0.562
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.08,
+        "awayExpectedGoals": 1.55,
+        "totalExpectedGoals": 2.63,
+        "bttsProbability": 0.5285,
+        "bttsNoProbability": 0.4715,
+        "over25Probability": 0.4899,
+        "under25Probability": 0.5101,
+        "homeWinProbability": 0.3647,
+        "drawProbability": 0.2681,
+        "awayWinProbability": 0.4608,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1279
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1661,
+          "awayElo": 1683,
+          "eloWinProb": 0.562
+        }
+      },
+      "confidenceScore": 53
+    },
+    {
+      "id": "fix_77_5_ClubAmerica",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sun 10/01",
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "01:00",
+      "homeTeam": "Club America",
+      "awayTeam": "Necaxa",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.6,
+        "totalExpectedGoals": 5.1,
+        "bttsProbability": 0.4082,
+        "bttsNoProbability": 0.5918,
+        "over25Probability": 0.7969,
+        "under25Probability": 0.2031,
+        "homeWinProbability": 0.8597,
+        "drawProbability": 0.0396,
+        "awayWinProbability": 0.0583,
+        "predictedScore": {
+          "home": 4,
+          "away": 0,
+          "probability": 0.1042
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 48,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1837,
+          "awayElo": 1589,
+          "eloWinProb": 0.858
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.6,
+        "totalExpectedGoals": 5.1,
+        "bttsProbability": 0.4082,
+        "bttsNoProbability": 0.5918,
+        "over25Probability": 0.7969,
+        "under25Probability": 0.2031,
+        "homeWinProbability": 0.8597,
+        "drawProbability": 0.0396,
+        "awayWinProbability": 0.0583,
+        "predictedScore": {
+          "home": 4,
+          "away": 0,
+          "probability": 0.1042
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 48,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1837,
+          "awayElo": 1589,
+          "eloWinProb": 0.858
+        }
+      },
+      "confidenceScore": 80
+    },
+    {
+      "id": "fix_77_6_TigresUANL",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sun 10/01",
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "01:00",
+      "homeTeam": "Tigres UANL",
+      "awayTeam": "Santos Laguna",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.06,
+        "awayExpectedGoals": 1.48,
+        "totalExpectedGoals": 3.54,
+        "bttsProbability": 0.6782,
+        "bttsNoProbability": 0.3218,
+        "over25Probability": 0.6849,
+        "under25Probability": 0.3151,
+        "homeWinProbability": 0.4844,
+        "drawProbability": 0.2234,
+        "awayWinProbability": 0.3694,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0938
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1635,
+          "awayElo": 1735,
+          "eloWinProb": 0.45
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.06,
+        "awayExpectedGoals": 1.48,
+        "totalExpectedGoals": 3.54,
+        "bttsProbability": 0.6782,
+        "bttsNoProbability": 0.3218,
+        "over25Probability": 0.6849,
+        "under25Probability": 0.3151,
+        "homeWinProbability": 0.4844,
+        "drawProbability": 0.2234,
+        "awayWinProbability": 0.3694,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0938
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1635,
+          "awayElo": 1735,
+          "eloWinProb": 0.45
+        }
+      },
+      "confidenceScore": 68
+    },
+    {
+      "id": "fix_77_7_ClubTijuana",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sun 10/01",
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "03:00",
+      "homeTeam": "Club Tijuana",
+      "awayTeam": "Guadalajara",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 0.75,
+        "awayExpectedGoals": 0.9,
+        "totalExpectedGoals": 1.65,
+        "bttsProbability": 0.3218,
+        "bttsNoProbability": 0.6782,
+        "over25Probability": 0.2307,
+        "under25Probability": 0.7693,
+        "homeWinProbability": 0.3291,
+        "drawProbability": 0.3603,
+        "awayWinProbability": 0.4367,
+        "predictedScore": {
+          "home": 0,
+          "away": 0,
+          "probability": 0.1991
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1745,
+          "awayElo": 1862,
+          "eloWinProb": 0.426
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 0.75,
+        "awayExpectedGoals": 0.9,
+        "totalExpectedGoals": 1.65,
+        "bttsProbability": 0.3218,
+        "bttsNoProbability": 0.6782,
+        "over25Probability": 0.2307,
+        "under25Probability": 0.7693,
+        "homeWinProbability": 0.3291,
+        "drawProbability": 0.3603,
+        "awayWinProbability": 0.4367,
+        "predictedScore": {
+          "home": 0,
+          "away": 0,
+          "probability": 0.1991
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1745,
+          "awayElo": 1862,
+          "eloWinProb": 0.426
+        }
+      },
+      "confidenceScore": 77
+    },
+    {
+      "id": "fix_77_8_Toluca",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Mon 11/01",
+      "dateIso": "2026-12-21T12:00:00.000Z",
+      "daysFromNow": 6,
+      "time": "00:00",
+      "homeTeam": "Toluca",
+      "awayTeam": "Puebla",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 3.51,
+        "awayExpectedGoals": 1.06,
+        "totalExpectedGoals": 4.57,
+        "bttsProbability": 0.6187,
+        "bttsNoProbability": 0.3813,
+        "over25Probability": 0.8068,
+        "under25Probability": 0.1932,
+        "homeWinProbability": 0.7815,
+        "drawProbability": 0.1084,
+        "awayWinProbability": 0.1305,
+        "predictedScore": {
+          "home": 3,
+          "away": 1,
+          "probability": 0.0792
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 49,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1801,
+          "awayElo": 1668,
+          "eloWinProb": 0.758
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 3.51,
+        "awayExpectedGoals": 1.06,
+        "totalExpectedGoals": 4.57,
+        "bttsProbability": 0.6187,
+        "bttsNoProbability": 0.3813,
+        "over25Probability": 0.8068,
+        "under25Probability": 0.1932,
+        "homeWinProbability": 0.7815,
+        "drawProbability": 0.1084,
+        "awayWinProbability": 0.1305,
+        "predictedScore": {
+          "home": 3,
+          "away": 1,
+          "probability": 0.0792
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 49,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1801,
+          "awayElo": 1668,
+          "eloWinProb": 0.758
+        }
+      },
+      "confidenceScore": 81
+    },
+    {
+      "id": "fix_77_9_CFPachuca",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Mon 11/01",
+      "dateIso": "2026-12-21T12:00:00.000Z",
+      "daysFromNow": 6,
+      "time": "02:00",
+      "homeTeam": "CF Pachuca",
+      "awayTeam": "Monterrey",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.16,
+        "awayExpectedGoals": 1.64,
+        "totalExpectedGoals": 3.8,
+        "bttsProbability": 0.7157,
+        "bttsNoProbability": 0.2843,
+        "over25Probability": 0.7288,
+        "under25Probability": 0.2712,
+        "homeWinProbability": 0.5265,
+        "drawProbability": 0.2159,
+        "awayWinProbability": 0.3318,
+        "predictedScore": {
+          "home": 2,
+          "away": 1,
+          "probability": 0.0857
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1770,
+          "awayElo": 1773,
+          "eloWinProb": 0.588
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.16,
+        "awayExpectedGoals": 1.64,
+        "totalExpectedGoals": 3.8,
+        "bttsProbability": 0.7157,
+        "bttsNoProbability": 0.2843,
+        "over25Probability": 0.7288,
+        "under25Probability": 0.2712,
+        "homeWinProbability": 0.5265,
+        "drawProbability": 0.2159,
+        "awayWinProbability": 0.3318,
+        "predictedScore": {
+          "home": 2,
+          "away": 1,
+          "probability": 0.0857
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1770,
+          "awayElo": 1773,
+          "eloWinProb": 0.588
+        }
+      },
+      "confidenceScore": 73
+    },
+    {
+      "id": "fix_77_10_Necaxa",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 16/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "01:00",
+      "homeTeam": "Necaxa",
+      "awayTeam": "Tigres UANL",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.31,
+        "awayExpectedGoals": 0.83,
+        "totalExpectedGoals": 2.13,
+        "bttsProbability": 0.4177,
+        "bttsNoProbability": 0.5823,
+        "over25Probability": 0.3589,
+        "under25Probability": 0.6411,
+        "homeWinProbability": 0.4902,
+        "drawProbability": 0.3009,
+        "awayWinProbability": 0.3142,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.1471
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1589,
+          "awayElo": 1635,
+          "eloWinProb": 0.527
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.31,
+        "awayExpectedGoals": 0.83,
+        "totalExpectedGoals": 2.13,
+        "bttsProbability": 0.4177,
+        "bttsNoProbability": 0.5823,
+        "over25Probability": 0.3589,
+        "under25Probability": 0.6411,
+        "homeWinProbability": 0.4902,
+        "drawProbability": 0.3009,
+        "awayWinProbability": 0.3142,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.1471
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1589,
+          "awayElo": 1635,
+          "eloWinProb": 0.527
+        }
+      },
+      "confidenceScore": 64
+    },
+    {
+      "id": "fix_77_11_ClubTijuana",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 16/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "03:00",
+      "homeTeam": "Club Tijuana",
+      "awayTeam": "Club America",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.07,
+        "awayExpectedGoals": 1.86,
+        "totalExpectedGoals": 3.93,
+        "bttsProbability": 0.7401,
+        "bttsNoProbability": 0.2599,
+        "over25Probability": 0.749,
+        "under25Probability": 0.251,
+        "homeWinProbability": 0.4424,
+        "drawProbability": 0.2171,
+        "awayWinProbability": 0.4152,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0803
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1745,
+          "awayElo": 1837,
+          "eloWinProb": 0.461
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.07,
+        "awayExpectedGoals": 1.86,
+        "totalExpectedGoals": 3.93,
+        "bttsProbability": 0.7401,
+        "bttsNoProbability": 0.2599,
+        "over25Probability": 0.749,
+        "under25Probability": 0.251,
+        "homeWinProbability": 0.4424,
+        "drawProbability": 0.2171,
+        "awayWinProbability": 0.4152,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0803
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1745,
+          "awayElo": 1837,
+          "eloWinProb": 0.461
+        }
+      },
+      "confidenceScore": 75
+    },
+    {
+      "id": "fix_77_12_Puebla",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 16/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "03:00",
+      "homeTeam": "Puebla",
+      "awayTeam": "Club Queretaro",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.26,
+        "awayExpectedGoals": 1.43,
+        "totalExpectedGoals": 2.69,
+        "bttsProbability": 0.5519,
+        "bttsNoProbability": 0.4481,
+        "over25Probability": 0.5036,
+        "under25Probability": 0.4964,
+        "homeWinProbability": 0.4148,
+        "drawProbability": 0.2722,
+        "awayWinProbability": 0.4081,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1296
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1668,
+          "awayElo": 1673,
+          "eloWinProb": 0.585
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.26,
+        "awayExpectedGoals": 1.43,
+        "totalExpectedGoals": 2.69,
+        "bttsProbability": 0.5519,
+        "bttsNoProbability": 0.4481,
+        "over25Probability": 0.5036,
+        "under25Probability": 0.4964,
+        "homeWinProbability": 0.4148,
+        "drawProbability": 0.2722,
+        "awayWinProbability": 0.4081,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.1296
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1668,
+          "awayElo": 1673,
+          "eloWinProb": 0.585
+        }
+      },
+      "confidenceScore": 55
+    },
+    {
+      "id": "fix_77_13_Guadalajara",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sat 16/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 4,
+      "time": "23:00",
+      "homeTeam": "Guadalajara",
+      "awayTeam": "Atletico San Luis",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.78,
+        "awayExpectedGoals": 0.7,
+        "totalExpectedGoals": 3.48,
+        "bttsProbability": 0.4701,
+        "bttsNoProbability": 0.5299,
+        "over25Probability": 0.6669,
+        "under25Probability": 0.3331,
+        "homeWinProbability": 0.8043,
+        "drawProbability": 0.134,
+        "awayWinProbability": 0.1036,
+        "predictedScore": {
+          "home": 2,
+          "away": 0,
+          "probability": 0.1195
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1862,
-          "awayElo": 1844,
-          "eloWinProb": 0.617
+          "awayElo": 1661,
+          "eloWinProb": 0.822
         }
       },
-      "confidenceScore": 76
+      "pred": {
+        "homeExpectedGoals": 2.78,
+        "awayExpectedGoals": 0.7,
+        "totalExpectedGoals": 3.48,
+        "bttsProbability": 0.4701,
+        "bttsNoProbability": 0.5299,
+        "over25Probability": 0.6669,
+        "under25Probability": 0.3331,
+        "homeWinProbability": 0.8043,
+        "drawProbability": 0.134,
+        "awayWinProbability": 0.1036,
+        "predictedScore": {
+          "home": 2,
+          "away": 0,
+          "probability": 0.1195
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1862,
+          "awayElo": 1661,
+          "eloWinProb": 0.822
+        }
+      },
+      "confidenceScore": 67
+    },
+    {
+      "id": "fix_77_14_Monterrey",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sun 17/01",
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "01:00",
+      "homeTeam": "Monterrey",
+      "awayTeam": "Club Atlas",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.55,
+        "awayExpectedGoals": 2.28,
+        "totalExpectedGoals": 4.84,
+        "bttsProbability": 0.8244,
+        "bttsNoProbability": 0.1756,
+        "over25Probability": 0.8537,
+        "under25Probability": 0.1463,
+        "homeWinProbability": 0.5011,
+        "drawProbability": 0.1911,
+        "awayWinProbability": 0.37,
+        "predictedScore": {
+          "home": 2,
+          "away": 2,
+          "probability": 0.0674
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 52,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 57,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1773,
+          "awayElo": 1767,
+          "eloWinProb": 0.601
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.55,
+        "awayExpectedGoals": 2.28,
+        "totalExpectedGoals": 4.84,
+        "bttsProbability": 0.8244,
+        "bttsNoProbability": 0.1756,
+        "over25Probability": 0.8537,
+        "under25Probability": 0.1463,
+        "homeWinProbability": 0.5011,
+        "drawProbability": 0.1911,
+        "awayWinProbability": 0.37,
+        "predictedScore": {
+          "home": 2,
+          "away": 2,
+          "probability": 0.0674
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 52,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 57,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1773,
+          "awayElo": 1767,
+          "eloWinProb": 0.601
+        }
+      },
+      "confidenceScore": 85
+    },
+    {
+      "id": "fix_77_15_CruzAzul",
+      "leagueId": "77",
+      "leagueName": "Liga MX",
+      "dateRaw": "Sun 17/01",
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "03:00",
+      "homeTeam": "Cruz Azul",
+      "awayTeam": "CF Pachuca",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.78,
+        "awayExpectedGoals": 1.98,
+        "totalExpectedGoals": 3.77,
+        "bttsProbability": 0.7209,
+        "bttsNoProbability": 0.2791,
+        "over25Probability": 0.724,
+        "under25Probability": 0.276,
+        "homeWinProbability": 0.4682,
+        "drawProbability": 0.2228,
+        "awayWinProbability": 0.3859,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0868
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1844,
+          "awayElo": 1770,
+          "eloWinProb": 0.69
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.78,
+        "awayExpectedGoals": 1.98,
+        "totalExpectedGoals": 3.77,
+        "bttsProbability": 0.7209,
+        "bttsNoProbability": 0.2791,
+        "over25Probability": 0.724,
+        "under25Probability": 0.276,
+        "homeWinProbability": 0.4682,
+        "drawProbability": 0.2228,
+        "awayWinProbability": 0.3859,
+        "predictedScore": {
+          "home": 1,
+          "away": 1,
+          "probability": 0.0868
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1844,
+          "awayElo": 1770,
+          "eloWinProb": 0.69
+        }
+      },
+      "confidenceScore": 72
     }
   ],
   "results": [
@@ -119,8 +1113,8 @@
           "eloWinProb": 0.567
         },
         "matchFingerprint": "77_cruz azul_guadalajara_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.384Z",
-        "auditHash": "SHA256-IMMUTABLE-114332A5-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-42A73507-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -135,7 +1129,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Mon 07-Dec-2026",
-      "dateIso": "2026-12-14T12:00:00.000Z",
+      "dateIso": "2026-12-21T12:00:00.000Z",
       "daysAgo": 0,
       "time": "02:07",
       "homeTeam": "Guadalajara",
@@ -173,8 +1167,8 @@
           "eloWinProb": 0.708
         },
         "matchFingerprint": "77_guadalajara_monterrey_Mon 07-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.384Z",
-        "auditHash": "SHA256-IMMUTABLE-687FCE80-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-4395C9D4-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -189,7 +1183,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Sun 06-Dec-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "03:00",
       "homeTeam": "Cruz Azul",
@@ -227,8 +1221,8 @@
           "eloWinProb": 0.651
         },
         "matchFingerprint": "77_cruz azul_toluca_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.384Z",
-        "auditHash": "SHA256-IMMUTABLE-7FB3CD34-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-2BC96588-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -281,8 +1275,8 @@
           "eloWinProb": 0.466
         },
         "matchFingerprint": "77_monterrey_guadalajara_Fri 04-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.384Z",
-        "auditHash": "SHA256-IMMUTABLE-71BC7413-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-1DD20C67-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -335,8 +1329,8 @@
           "eloWinProb": 0.532
         },
         "matchFingerprint": "77_toluca_cruz azul_Thu 03-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.384Z",
-        "auditHash": "SHA256-IMMUTABLE-631C269E-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-48F971B6-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -351,7 +1345,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Mon 30-Nov-2026",
-      "dateIso": "2026-12-14T12:00:00.000Z",
+      "dateIso": "2026-12-21T12:00:00.000Z",
       "daysAgo": 0,
       "time": "03:00",
       "homeTeam": "Cruz Azul",
@@ -389,8 +1383,8 @@
           "eloWinProb": 0.705
         },
         "matchFingerprint": "77_cruz azul_club leon_Mon 30-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.384Z",
-        "auditHash": "SHA256-IMMUTABLE-70FCA1F4-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-3B18F660-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -405,7 +1399,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Mon 30-Nov-2026",
-      "dateIso": "2026-12-14T12:00:00.000Z",
+      "dateIso": "2026-12-21T12:00:00.000Z",
       "daysAgo": 0,
       "time": "01:07",
       "homeTeam": "Guadalajara",
@@ -443,8 +1437,8 @@
           "eloWinProb": 0.712
         },
         "matchFingerprint": "77_guadalajara_cf pachuca_Mon 30-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-27F2AB4A-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-7BDD12D7-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -459,7 +1453,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "03:10",
       "homeTeam": "Club America",
@@ -497,8 +1491,8 @@
           "eloWinProb": 0.678
         },
         "matchFingerprint": "77_club america_monterrey_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-44CCE589-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-F1D8204-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -513,7 +1507,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Sun 29-Nov-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "01:00",
       "homeTeam": "Club Atlas",
@@ -551,8 +1545,8 @@
           "eloWinProb": 0.544
         },
         "matchFingerprint": "77_club atlas_toluca_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-616524E9-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-4AB0738A-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -605,8 +1599,8 @@
           "eloWinProb": 0.47
         },
         "matchFingerprint": "77_club leon_cruz azul_Fri 27-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-9F1524F-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-49F9153E-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -659,8 +1653,8 @@
           "eloWinProb": 0.461
         },
         "matchFingerprint": "77_cf pachuca_guadalajara_Fri 27-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-4A63B16E-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-61B1E705-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -713,8 +1707,8 @@
           "eloWinProb": 0.501
         },
         "matchFingerprint": "77_monterrey_club america_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-4CC85B7D-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.806Z",
+        "auditHash": "SHA256-IMMUTABLE-5F4D3CF6-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -767,8 +1761,8 @@
           "eloWinProb": 0.639
         },
         "matchFingerprint": "77_toluca_club atlas_Thu 26-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-2ECECF2C-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.807Z",
+        "auditHash": "SHA256-IMMUTABLE-251B9880-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -783,7 +1777,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Mon 23-Nov-2026",
-      "dateIso": "2026-12-14T12:00:00.000Z",
+      "dateIso": "2026-12-21T12:00:00.000Z",
       "daysAgo": 0,
       "time": "01:10",
       "homeTeam": "Club Queretaro",
@@ -821,8 +1815,8 @@
           "eloWinProb": 0.702
         },
         "matchFingerprint": "77_club queretaro_necaxa_Mon 23-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-41F1EA6-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.807Z",
+        "auditHash": "SHA256-IMMUTABLE-4FCB4906-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -837,7 +1831,7 @@
       "leagueId": "77",
       "leagueName": "Liga MX",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "23:07",
       "homeTeam": "Guadalajara",
@@ -875,8 +1869,8 @@
           "eloWinProb": 0.617
         },
         "matchFingerprint": "77_guadalajara_cruz azul_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:05.385Z",
-        "auditHash": "SHA256-IMMUTABLE-3F4C966C-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:18.807Z",
+        "auditHash": "SHA256-IMMUTABLE-6CC901E8-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {

@@ -1,86 +1,15 @@
 {
   "leagueId": "74",
   "leagueName": "Australia A-League",
-  "timestamp": "2026-12-13T21:09:08.803Z",
+  "timestamp": "2026-12-15T01:06:23.011Z",
   "fixtures": [
     {
-      "id": "fix_74_1_AdelaideUnited",
-      "leagueId": "74",
-      "leagueName": "Australia A-League",
-      "dateRaw": "Tue 15/12",
-      "dateIso": "2026-12-15T12:00:00.000Z",
-      "daysFromNow": 2,
-      "time": "08:30",
-      "homeTeam": "Adelaide United",
-      "awayTeam": "Brisbane",
-      "odds": {
-        "home": 2.09,
-        "draw": 3.86,
-        "away": 3.34
-      },
-      "prediction": {
-        "homeExpectedGoals": 0.26,
-        "awayExpectedGoals": 2.62,
-        "totalExpectedGoals": 2.88,
-        "bttsProbability": 0.2152,
-        "bttsNoProbability": 0.7848,
-        "over25Probability": 0.5434,
-        "under25Probability": 0.4566,
-        "homeWinProbability": 0.1136,
-        "drawProbability": 0.1067,
-        "awayWinProbability": 0.8135,
-        "predictedScore": {
-          "home": 0,
-          "away": 2,
-          "probability": 0.1924
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.6,
-        "eloBlend": {
-          "homeElo": 1521,
-          "awayElo": 1745,
-          "eloWinProb": 0.286
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 0.26,
-        "awayExpectedGoals": 2.62,
-        "totalExpectedGoals": 2.88,
-        "bttsProbability": 0.2152,
-        "bttsNoProbability": 0.7848,
-        "over25Probability": 0.5434,
-        "under25Probability": 0.4566,
-        "homeWinProbability": 0.1136,
-        "drawProbability": 0.1067,
-        "awayWinProbability": 0.8135,
-        "predictedScore": {
-          "home": 0,
-          "away": 2,
-          "probability": 0.1924
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.6,
-        "eloBlend": {
-          "homeElo": 1521,
-          "awayElo": 1745,
-          "eloWinProb": 0.286
-        }
-      },
-      "confidenceScore": 78
-    },
-    {
-      "id": "fix_74_2_Sydney",
+      "id": "fix_74_1_Sydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 18/12",
       "dateIso": "2026-12-18T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 3,
       "time": "08:40",
       "homeTeam": "Sydney",
       "awayTeam": "Perth",
@@ -146,19 +75,19 @@
       "confidenceScore": 73
     },
     {
-      "id": "fix_74_3_Wellington",
+      "id": "fix_74_2_Wellington",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 4,
       "time": "04:00",
       "homeTeam": "Wellington",
       "awayTeam": "Auckland FC",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.18,
+        "draw": 3.5,
+        "away": 3.42
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
@@ -217,19 +146,19 @@
       "confidenceScore": 84
     },
     {
-      "id": "fix_74_4_Brisbane",
+      "id": "fix_74_3_Brisbane",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 4,
       "time": "06:00",
       "homeTeam": "Brisbane",
       "awayTeam": "Western Sydney",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.93,
+        "draw": 3.89,
+        "away": 2.28
       },
       "prediction": {
         "homeExpectedGoals": 0.52,
@@ -288,19 +217,19 @@
       "confidenceScore": 95
     },
     {
-      "id": "fix_74_5_MelbourneCity",
+      "id": "fix_74_4_MelbourneCity",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 4,
       "time": "08:40",
       "homeTeam": "Melbourne City",
       "awayTeam": "Melbourne Victory",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.47,
+        "draw": 3.5,
+        "away": 2.89
       },
       "prediction": {
         "homeExpectedGoals": 2.79,
@@ -359,12 +288,12 @@
       "confidenceScore": 74
     },
     {
-      "id": "fix_74_6_AdelaideUnited",
+      "id": "fix_74_5_AdelaideUnited",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 20/12",
-      "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
       "time": "06:00",
       "homeTeam": "Adelaide United",
       "awayTeam": "Newcastle Jets",
@@ -430,12 +359,12 @@
       "confidenceScore": 64
     },
     {
-      "id": "fix_74_7_MacarthurFC",
+      "id": "fix_74_6_MacarthurFC",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Mon 21/12",
-      "dateIso": "2026-12-14T12:00:00.000Z",
-      "daysFromNow": 1,
+      "dateIso": "2026-12-21T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "08:00",
       "homeTeam": "Macarthur FC",
       "awayTeam": "Central Coast Mariners",
@@ -501,12 +430,12 @@
       "confidenceScore": 76
     },
     {
-      "id": "fix_74_8_WesternSydney",
+      "id": "fix_74_7_WesternSydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 26/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 4,
       "time": "08:40",
       "homeTeam": "Western Sydney",
       "awayTeam": "Newcastle Jets",
@@ -572,12 +501,12 @@
       "confidenceScore": 88
     },
     {
-      "id": "fix_74_9_MelbourneCity",
+      "id": "fix_74_8_MelbourneCity",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 27/12",
-      "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
       "time": "07:00",
       "homeTeam": "Melbourne City",
       "awayTeam": "Auckland FC",
@@ -643,12 +572,12 @@
       "confidenceScore": 87
     },
     {
-      "id": "fix_74_10_AdelaideUnited",
+      "id": "fix_74_9_AdelaideUnited",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 27/12",
-      "dateIso": "2026-12-13T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-20T12:00:00.000Z",
+      "daysFromNow": 5,
       "time": "09:00",
       "homeTeam": "Adelaide United",
       "awayTeam": "Central Coast Mariners",
@@ -714,12 +643,12 @@
       "confidenceScore": 54
     },
     {
-      "id": "fix_74_11_Sydney",
+      "id": "fix_74_10_Sydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Mon 28/12",
-      "dateIso": "2026-12-14T12:00:00.000Z",
-      "daysFromNow": 1,
+      "dateIso": "2026-12-21T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "08:00",
       "homeTeam": "Sydney",
       "awayTeam": "Macarthur FC",
@@ -785,12 +714,12 @@
       "confidenceScore": 61
     },
     {
-      "id": "fix_74_12_MelbourneVictory",
+      "id": "fix_74_11_MelbourneVictory",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Tue 29/12",
       "dateIso": "2026-12-15T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 0,
       "time": "08:00",
       "homeTeam": "Melbourne Victory",
       "awayTeam": "Wellington",
@@ -856,12 +785,12 @@
       "confidenceScore": 79
     },
     {
-      "id": "fix_74_13_Brisbane",
+      "id": "fix_74_12_Brisbane",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Wed 30/12",
       "dateIso": "2026-12-16T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 1,
       "time": "08:40",
       "homeTeam": "Brisbane",
       "awayTeam": "Perth",
@@ -927,12 +856,12 @@
       "confidenceScore": 85
     },
     {
-      "id": "fix_74_14_CentralCoastMariners",
+      "id": "fix_74_13_CentralCoastMariners",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Thu 31/12",
       "dateIso": "2026-12-17T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 2,
       "time": "08:00",
       "homeTeam": "Central Coast Mariners",
       "awayTeam": "Melbourne City",
@@ -998,12 +927,12 @@
       "confidenceScore": 65
     },
     {
-      "id": "fix_74_15_AucklandFC",
+      "id": "fix_74_14_AucklandFC",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 01/01",
       "dateIso": "2026-12-18T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 3,
       "time": "04:00",
       "homeTeam": "Auckland FC",
       "awayTeam": "Adelaide United",
@@ -1067,6 +996,77 @@
         }
       },
       "confidenceScore": 66
+    },
+    {
+      "id": "fix_74_15_WesternSydney",
+      "leagueId": "74",
+      "leagueName": "Australia A-League",
+      "dateRaw": "Fri 01/01",
+      "dateIso": "2026-12-18T12:00:00.000Z",
+      "daysFromNow": 3,
+      "time": "08:00",
+      "homeTeam": "Western Sydney",
+      "awayTeam": "Macarthur FC",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.28,
+        "awayExpectedGoals": 3.14,
+        "totalExpectedGoals": 4.42,
+        "bttsProbability": 0.6831,
+        "bttsNoProbability": 0.3169,
+        "over25Probability": 0.8019,
+        "under25Probability": 0.1981,
+        "homeWinProbability": 0.2495,
+        "drawProbability": 0.1433,
+        "awayWinProbability": 0.6475,
+        "predictedScore": {
+          "home": 1,
+          "away": 3,
+          "probability": 0.0795
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.65,
+        "eloBlend": {
+          "homeElo": 1732,
+          "awayElo": 1803,
+          "eloWinProb": 0.491
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.28,
+        "awayExpectedGoals": 3.14,
+        "totalExpectedGoals": 4.42,
+        "bttsProbability": 0.6831,
+        "bttsNoProbability": 0.3169,
+        "over25Probability": 0.8019,
+        "under25Probability": 0.1981,
+        "homeWinProbability": 0.2495,
+        "drawProbability": 0.1433,
+        "awayWinProbability": 0.6475,
+        "predictedScore": {
+          "home": 1,
+          "away": 3,
+          "probability": 0.0795
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.65,
+        "eloBlend": {
+          "homeElo": 1732,
+          "awayElo": 1803,
+          "eloWinProb": 0.491
+        }
+      },
+      "confidenceScore": 80
     }
   ],
   "results": [
@@ -1075,7 +1075,7 @@
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 13-Dec-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "08:00",
       "homeTeam": "Western Sydney",
@@ -1113,8 +1113,8 @@
           "eloWinProb": 0.412
         },
         "matchFingerprint": "74_western sydney_wellington_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-44CBA0CF-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-36587315-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1167,8 +1167,8 @@
           "eloWinProb": 0.745
         },
         "matchFingerprint": "74_melbourne victory_newcastle jets_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-26A8500F-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-547BC3D5-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1221,8 +1221,8 @@
           "eloWinProb": 0.342
         },
         "matchFingerprint": "74_central coast mariners_brisbane_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-1258781-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-79FE8C63-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1275,8 +1275,8 @@
           "eloWinProb": 0.481
         },
         "matchFingerprint": "74_auckland fc_sydney_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-4C56EFA8-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-3884FC74-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1329,8 +1329,8 @@
           "eloWinProb": 0.517
         },
         "matchFingerprint": "74_perth_melbourne city_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-10095B95-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-74D29087-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1383,8 +1383,8 @@
           "eloWinProb": 0.223
         },
         "matchFingerprint": "74_adelaide united_macarthur fc_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-5A24525-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-7F39A6F7-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1399,7 +1399,7 @@
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 06-Dec-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "06:00",
       "homeTeam": "Sydney",
@@ -1437,8 +1437,8 @@
           "eloWinProb": 0.715
         },
         "matchFingerprint": "74_sydney_melbourne victory_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.801Z",
-        "auditHash": "SHA256-IMMUTABLE-6FF9B566-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-B2A5E7E-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1453,7 +1453,7 @@
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 06-Dec-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "02:00",
       "homeTeam": "Wellington",
@@ -1491,8 +1491,8 @@
           "eloWinProb": 0.911
         },
         "matchFingerprint": "74_wellington_adelaide united_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-25D49F1E-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-554F74A7-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1545,8 +1545,8 @@
           "eloWinProb": 0.692
         },
         "matchFingerprint": "74_western sydney_perth_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-14740C-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-7B0F9FB9-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1599,8 +1599,8 @@
           "eloWinProb": 0.416
         },
         "matchFingerprint": "74_central coast mariners_auckland fc_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-23DC2D52-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-5747E673-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1653,8 +1653,8 @@
           "eloWinProb": 0.714
         },
         "matchFingerprint": "74_macarthur fc_melbourne city_Fri 27-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-4B0883C2-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-301B9003-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1669,7 +1669,7 @@
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 22-Nov-2026",
-      "dateIso": "2026-12-13T12:00:00.000Z",
+      "dateIso": "2026-12-20T12:00:00.000Z",
       "daysAgo": 0,
       "time": "02:00",
       "homeTeam": "Wellington",
@@ -1707,8 +1707,8 @@
           "eloWinProb": 0.667
         },
         "matchFingerprint": "74_wellington_macarthur fc_Sun 22-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-7A68BB36-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-A733105-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1761,8 +1761,8 @@
           "eloWinProb": 0.56
         },
         "matchFingerprint": "74_brisbane_sydney_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-47FC319B-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-3327E22A-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1815,8 +1815,8 @@
           "eloWinProb": 0.464
         },
         "matchFingerprint": "74_central coast mariners_perth_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-7F773193-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.009Z",
+        "auditHash": "SHA256-IMMUTABLE-4531DCE-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
@@ -1869,8 +1869,8 @@
           "eloWinProb": 0.616
         },
         "matchFingerprint": "74_auckland fc_melbourne victory_Sat 21-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-13T21:09:08.802Z",
-        "auditHash": "SHA256-IMMUTABLE-64BB8AE-2026-12-13",
+        "lockedAt": "2026-12-15T01:06:23.010Z",
+        "auditHash": "SHA256-IMMUTABLE-74D85DC1-2026-12-15",
         "isImmutable": true
       },
       "evaluation": {
