@@ -1,83 +1,65 @@
 {
   "leagueId": "30",
   "leagueName": "MLS",
-  "timestamp": "2026-12-18T12:19:00.793Z",
-  "fixtures": [
-    {
-      "id": "fix_30_1_Vancouver",
-      "leagueId": "30",
-      "leagueName": "MLS",
-      "dateRaw": "Sat 19/12",
-      "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
-      "time": "02:00",
-      "homeTeam": "Vancouver",
-      "awayTeam": "New England",
-      "odds": {
-        "home": 1.54,
-        "draw": 4.5,
-        "away": 5.89
-      },
-      "prediction": {
-        "homeExpectedGoals": 3.66,
-        "awayExpectedGoals": 0.87,
-        "totalExpectedGoals": 4.52,
-        "bttsProbability": 0.547,
-        "bttsNoProbability": 0.453,
-        "over25Probability": 0.7956,
-        "under25Probability": 0.2044,
-        "homeWinProbability": 0.8029,
-        "drawProbability": 0.0884,
-        "awayWinProbability": 0.1181,
-        "predictedScore": {
-          "home": 3,
-          "away": 0,
-          "probability": 0.0886
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1904,
-          "awayElo": 1780,
-          "eloWinProb": 0.748
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 3.66,
-        "awayExpectedGoals": 0.87,
-        "totalExpectedGoals": 4.52,
-        "bttsProbability": 0.547,
-        "bttsNoProbability": 0.453,
-        "over25Probability": 0.7956,
-        "under25Probability": 0.2044,
-        "homeWinProbability": 0.8029,
-        "drawProbability": 0.0884,
-        "awayWinProbability": 0.1181,
-        "predictedScore": {
-          "home": 3,
-          "away": 0,
-          "probability": 0.0886
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1904,
-          "awayElo": 1780,
-          "eloWinProb": 0.748
-        }
-      },
-      "confidenceScore": 80
-    }
-  ],
+  "timestamp": "2026-12-19T11:44:10.072Z",
+  "fixtures": [],
   "results": [
     {
       "id": "res_30_1_Vancouver",
+      "leagueId": "30",
+      "leagueName": "MLS",
+      "dateRaw": "Sat 19-Dec-2026",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "02:00",
+      "homeTeam": "Vancouver",
+      "awayTeam": "New England",
+      "score": "1-0",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "totalGoals": 1,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 3.66,
+        "awayExpectedGoals": 0.86,
+        "totalExpectedGoals": 4.52,
+        "bttsProbability": 0.5455,
+        "bttsNoProbability": 0.4545,
+        "over25Probability": 0.7951,
+        "under25Probability": 0.2049,
+        "homeWinProbability": 0.8032,
+        "drawProbability": 0.0881,
+        "awayWinProbability": 0.1179,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0889
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 47,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1904,
+          "awayElo": 1780,
+          "eloWinProb": 0.748
+        },
+        "matchFingerprint": "30_vancouver_new england_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-65891A62-2026-12-19",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_30_2_Vancouver",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 13-Dec-2026",
@@ -119,8 +101,8 @@
           "eloWinProb": 0.752
         },
         "matchFingerprint": "30_vancouver_st. louis city_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.792Z",
-        "auditHash": "SHA256-IMMUTABLE-1908BE1-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-7FDC81DE-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -131,7 +113,7 @@
       }
     },
     {
-      "id": "res_30_2_NewEngland",
+      "id": "res_30_3_NewEngland",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sat 12-Dec-2026",
@@ -147,25 +129,25 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.66,
-        "awayExpectedGoals": 1.54,
-        "totalExpectedGoals": 4.2,
-        "bttsProbability": 0.729,
-        "bttsNoProbability": 0.271,
-        "over25Probability": 0.7834,
-        "under25Probability": 0.2166,
-        "homeWinProbability": 0.6013,
-        "drawProbability": 0.1838,
-        "awayWinProbability": 0.2751,
+        "homeExpectedGoals": 2.37,
+        "awayExpectedGoals": 1.37,
+        "totalExpectedGoals": 3.74,
+        "bttsProbability": 0.6788,
+        "bttsNoProbability": 0.3212,
+        "over25Probability": 0.718,
+        "under25Probability": 0.282,
+        "homeWinProbability": 0.5895,
+        "drawProbability": 0.2009,
+        "awayWinProbability": 0.2779,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0817
+          "probability": 0.0914
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 45,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1780,
@@ -173,8 +155,8 @@
           "eloWinProb": 0.592
         },
         "matchFingerprint": "30_new england_charlotte fc_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.792Z",
-        "auditHash": "SHA256-IMMUTABLE-2F66F325-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-1B062CC5-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -185,7 +167,7 @@
       }
     },
     {
-      "id": "res_30_3_Vancouver",
+      "id": "res_30_4_Vancouver",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 06-Dec-2026",
@@ -227,8 +209,8 @@
           "eloWinProb": 0.778
         },
         "matchFingerprint": "30_vancouver_san jose_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.792Z",
-        "auditHash": "SHA256-IMMUTABLE-560C643-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-79322BFE-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -239,7 +221,7 @@
       }
     },
     {
-      "id": "res_30_4_FCDallas",
+      "id": "res_30_5_FCDallas",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 06-Dec-2026",
@@ -281,8 +263,8 @@
           "eloWinProb": 0.616
         },
         "matchFingerprint": "30_fc dallas_st. louis city_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.792Z",
-        "auditHash": "SHA256-IMMUTABLE-58F34952-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-259FA8EF-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -293,7 +275,7 @@
       }
     },
     {
-      "id": "res_30_5_CharlotteFC",
+      "id": "res_30_6_CharlotteFC",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 06-Dec-2026",
@@ -335,8 +317,8 @@
           "eloWinProb": 0.734
         },
         "matchFingerprint": "30_charlotte fc_cincinnati_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-36307EBE-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-48627364-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -347,7 +329,7 @@
       }
     },
     {
-      "id": "res_30_6_NewEngland",
+      "id": "res_30_7_NewEngland",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 06-Dec-2026",
@@ -363,20 +345,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.73,
+        "homeExpectedGoals": 2.72,
         "awayExpectedGoals": 1.51,
-        "totalExpectedGoals": 4.24,
-        "bttsProbability": 0.7267,
-        "bttsNoProbability": 0.2733,
-        "over25Probability": 0.7878,
-        "under25Probability": 0.2122,
-        "homeWinProbability": 0.6367,
-        "drawProbability": 0.179,
-        "awayWinProbability": 0.2423,
+        "totalExpectedGoals": 4.23,
+        "bttsProbability": 0.7262,
+        "bttsNoProbability": 0.2738,
+        "over25Probability": 0.7864,
+        "under25Probability": 0.2136,
+        "homeWinProbability": 0.6354,
+        "drawProbability": 0.1798,
+        "awayWinProbability": 0.2432,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.081
+          "probability": 0.0813
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -389,8 +371,8 @@
           "eloWinProb": 0.665
         },
         "matchFingerprint": "30_new england_columbus_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-145385E4-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-4BAD9D04-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -401,7 +383,7 @@
       }
     },
     {
-      "id": "res_30_7_SanJose",
+      "id": "res_30_8_SanJose",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Thu 03-Dec-2026",
@@ -443,8 +425,8 @@
           "eloWinProb": 0.627
         },
         "matchFingerprint": "30_san jose_houston_Thu 03-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-11B70194-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-6FB60C4A-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -455,7 +437,7 @@
       }
     },
     {
-      "id": "res_30_8_St.LouisCity",
+      "id": "res_30_9_St.LouisCity",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Thu 03-Dec-2026",
@@ -497,8 +479,8 @@
           "eloWinProb": 0.635
         },
         "matchFingerprint": "30_st. louis city_los angeles fc_Thu 03-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-4044F46B-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-3E4DFDB7-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -509,7 +491,7 @@
       }
     },
     {
-      "id": "res_30_9_NewEngland",
+      "id": "res_30_10_NewEngland",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Thu 03-Dec-2026",
@@ -525,25 +507,25 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.59,
+        "homeExpectedGoals": 2.58,
         "awayExpectedGoals": 1.82,
-        "totalExpectedGoals": 4.41,
-        "bttsProbability": 0.7739,
-        "bttsNoProbability": 0.2261,
-        "over25Probability": 0.8104,
-        "under25Probability": 0.1896,
-        "homeWinProbability": 0.5664,
-        "drawProbability": 0.192,
-        "awayWinProbability": 0.305,
+        "totalExpectedGoals": 4.4,
+        "bttsProbability": 0.7733,
+        "bttsNoProbability": 0.2267,
+        "over25Probability": 0.8091,
+        "under25Probability": 0.1909,
+        "homeWinProbability": 0.5651,
+        "drawProbability": 0.1926,
+        "awayWinProbability": 0.306,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0741
+          "probability": 0.0743
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 44,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 50,
+        "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1780,
@@ -551,8 +533,8 @@
           "eloWinProb": 0.62
         },
         "matchFingerprint": "30_new england_philadelphia_Thu 03-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-45BEBF30-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-534260F9-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -563,7 +545,7 @@
       }
     },
     {
-      "id": "res_30_10_Portland",
+      "id": "res_30_11_Portland",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 29-Nov-2026",
@@ -605,8 +587,8 @@
           "eloWinProb": 0.466
         },
         "matchFingerprint": "30_portland_fc dallas_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-5DD1A39F-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.071Z",
+        "auditHash": "SHA256-IMMUTABLE-239B6A3F-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -617,7 +599,7 @@
       }
     },
     {
-      "id": "res_30_11_LosAngelesFC",
+      "id": "res_30_12_LosAngelesFC",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sun 29-Nov-2026",
@@ -659,8 +641,8 @@
           "eloWinProb": 0.549
         },
         "matchFingerprint": "30_los angeles fc_st. louis city_Sun 29-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-1A91EA3F-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.072Z",
+        "auditHash": "SHA256-IMMUTABLE-64010802-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -671,7 +653,7 @@
       }
     },
     {
-      "id": "res_30_12_Cincinnati",
+      "id": "res_30_13_Cincinnati",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sat 28-Nov-2026",
@@ -713,8 +695,8 @@
           "eloWinProb": 0.21
         },
         "matchFingerprint": "30_cincinnati_nashville sc_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-2428BDD-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.072Z",
+        "auditHash": "SHA256-IMMUTABLE-7C506664-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -725,7 +707,7 @@
       }
     },
     {
-      "id": "res_30_13_Philadelphia",
+      "id": "res_30_14_Philadelphia",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sat 28-Nov-2026",
@@ -743,18 +725,18 @@
       "prediction": {
         "homeExpectedGoals": 2.08,
         "awayExpectedGoals": 1.28,
-        "totalExpectedGoals": 3.37,
-        "bttsProbability": 0.6371,
-        "bttsNoProbability": 0.3629,
-        "over25Probability": 0.6522,
-        "under25Probability": 0.3478,
-        "homeWinProbability": 0.5561,
-        "drawProbability": 0.2212,
-        "awayWinProbability": 0.2992,
+        "totalExpectedGoals": 3.36,
+        "bttsProbability": 0.6357,
+        "bttsNoProbability": 0.3643,
+        "over25Probability": 0.6511,
+        "under25Probability": 0.3489,
+        "homeWinProbability": 0.5569,
+        "drawProbability": 0.2211,
+        "awayWinProbability": 0.2984,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0978
+          "probability": 0.0979
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -767,8 +749,8 @@
           "eloWinProb": 0.564
         },
         "matchFingerprint": "30_philadelphia_new england_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-46001982-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.072Z",
+        "auditHash": "SHA256-IMMUTABLE-23787AB-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -779,7 +761,7 @@
       }
     },
     {
-      "id": "res_30_14_Houston",
+      "id": "res_30_15_Houston",
       "leagueId": "30",
       "leagueName": "MLS",
       "dateRaw": "Sat 28-Nov-2026",
@@ -821,8 +803,8 @@
           "eloWinProb": 0.557
         },
         "matchFingerprint": "30_houston_san jose_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-2424990-2026-12-18",
+        "lockedAt": "2026-12-19T11:44:10.072Z",
+        "auditHash": "SHA256-IMMUTABLE-7F2AC42F-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -830,60 +812,6 @@
         "overUnderHit": false,
         "bothHit": false,
         "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_30_15_CharlotteFC",
-      "leagueId": "30",
-      "leagueName": "MLS",
-      "dateRaw": "Sat 28-Nov-2026",
-      "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "17:30",
-      "homeTeam": "Charlotte FC",
-      "awayTeam": "Chicago",
-      "score": "2-1",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "totalGoals": 3,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 2.31,
-        "awayExpectedGoals": 1.21,
-        "totalExpectedGoals": 3.52,
-        "bttsProbability": 0.6359,
-        "bttsNoProbability": 0.3641,
-        "over25Probability": 0.6806,
-        "under25Probability": 0.3194,
-        "homeWinProbability": 0.6085,
-        "drawProbability": 0.2016,
-        "awayWinProbability": 0.2588,
-        "predictedScore": {
-          "home": 2,
-          "away": 1,
-          "probability": 0.0955
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1780,
-          "awayElo": 1773,
-          "eloWinProb": 0.602
-        },
-        "matchFingerprint": "30_charlotte fc_chicago_Sat 28-Nov_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:19:00.793Z",
-        "auditHash": "SHA256-IMMUTABLE-134C17C0-2026-12-18",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
-        "exactScoreHit": true
       }
     }
   ],
@@ -968,18 +896,18 @@
       "pts": 58,
       "ppg": 1.7,
       "form": "",
-      "ycF": 1.5,
+      "ycF": 1.4,
       "ycA": 1.5,
       "rcF": 0.1,
       "rcA": 0.1,
       "psF": 50,
       "psA": 50,
-      "cF": 4.4,
-      "cA": 5.9,
-      "stF": 5.1,
-      "stA": 6.1,
-      "sntF": 4.9,
-      "sntA": 4.6
+      "cF": 4.3,
+      "cA": 6.2,
+      "stF": 4.9,
+      "stA": 6.3,
+      "sntF": 4.7,
+      "sntA": 4.7
     },
     "Chicago": {
       "pos": 4,
@@ -1822,31 +1750,31 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 10,
-    "bttsAccuracy": 66.7,
+    "bttsHits": 9,
+    "bttsAccuracy": 60,
     "overUnderEvaluated": 15,
-    "overUnderHits": 8,
-    "overUnderAccuracy": 53.3,
-    "overallAccuracy": 60,
-    "exactScoreHits": 4,
-    "exactScoreAccuracy": 26.7,
+    "overUnderHits": 7,
+    "overUnderAccuracy": 46.7,
+    "overallAccuracy": 53.3,
+    "exactScoreHits": 3,
+    "exactScoreAccuracy": 20,
     "confusionMatrix": {
       "btts": {
-        "predictedYesActualYes": 8,
-        "predictedYesActualNo": 4,
+        "predictedYesActualYes": 7,
+        "predictedYesActualNo": 5,
         "predictedNoActualYes": 1,
         "predictedNoActualNo": 2
       },
       "overUnder": {
-        "predictedOverActualOver": 8,
-        "predictedOverActualUnder": 6,
+        "predictedOverActualOver": 7,
+        "predictedOverActualUnder": 7,
         "predictedUnderActualOver": 1,
         "predictedUnderActualUnder": 0
       }
     },
-    "logLoss": 0.6655,
-    "brierScore": 0.2388,
-    "simulatedRoi": 14.6
+    "logLoss": 0.7022,
+    "brierScore": 0.2563,
+    "simulatedRoi": 1.9
   },
   "parameters": {
     "homeAdvantage": 1.18,

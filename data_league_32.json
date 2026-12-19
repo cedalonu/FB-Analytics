@@ -1,109 +1,38 @@
 {
   "leagueId": "32",
   "leagueName": "Bundesliga",
-  "timestamp": "2026-12-18T12:18:33.075Z",
+  "timestamp": "2026-12-19T11:43:58.364Z",
   "fixtures": [
     {
-      "id": "fix_32_1_BayernMunich",
-      "leagueId": "32",
-      "leagueName": "Bundesliga",
-      "dateRaw": "Fri 18/12",
-      "dateIso": "2026-12-18T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "19:30",
-      "homeTeam": "Bayern Munich",
-      "awayTeam": "Werder Bremen",
-      "odds": {
-        "home": 1.41,
-        "draw": 5.74,
-        "away": 7.5
-      },
-      "prediction": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.71,
-        "totalExpectedGoals": 5.21,
-        "bttsProbability": 0.461,
-        "bttsNoProbability": 0.539,
-        "over25Probability": 0.8056,
-        "under25Probability": 0.1944,
-        "homeWinProbability": 0.8138,
-        "drawProbability": 0.0452,
-        "awayWinProbability": 0.1006,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.0931
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 49,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1838,
-          "awayElo": 1716,
-          "eloWinProb": 0.746
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.71,
-        "totalExpectedGoals": 5.21,
-        "bttsProbability": 0.461,
-        "bttsNoProbability": 0.539,
-        "over25Probability": 0.8056,
-        "under25Probability": 0.1944,
-        "homeWinProbability": 0.8138,
-        "drawProbability": 0.0452,
-        "awayWinProbability": 0.1006,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.0931
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 49,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1838,
-          "awayElo": 1716,
-          "eloWinProb": 0.746
-        }
-      },
-      "confidenceScore": 81
-    },
-    {
-      "id": "fix_32_2_Augsburg",
+      "id": "fix_32_1_Augsburg",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "Augsburg",
       "awayTeam": "SC Paderborn 07",
       "odds": {
-        "home": 1.7,
-        "draw": 4.68,
-        "away": 4.72
+        "home": 1.64,
+        "draw": 4.77,
+        "away": 5.08
       },
       "prediction": {
         "homeExpectedGoals": 2.43,
         "awayExpectedGoals": 0.24,
-        "totalExpectedGoals": 2.67,
-        "bttsProbability": 0.198,
-        "bttsNoProbability": 0.802,
-        "over25Probability": 0.4966,
-        "under25Probability": 0.5034,
-        "homeWinProbability": 0.8053,
-        "drawProbability": 0.1208,
-        "awayWinProbability": 0.1138,
+        "totalExpectedGoals": 2.68,
+        "bttsProbability": 0.1995,
+        "bttsNoProbability": 0.8005,
+        "over25Probability": 0.4973,
+        "under25Probability": 0.5027,
+        "homeWinProbability": 0.8051,
+        "drawProbability": 0.121,
+        "awayWinProbability": 0.1139,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.2039
+          "probability": 0.2034
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 48,
@@ -119,18 +48,18 @@
       "pred": {
         "homeExpectedGoals": 2.43,
         "awayExpectedGoals": 0.24,
-        "totalExpectedGoals": 2.67,
-        "bttsProbability": 0.198,
-        "bttsNoProbability": 0.802,
-        "over25Probability": 0.4966,
-        "under25Probability": 0.5034,
-        "homeWinProbability": 0.8053,
-        "drawProbability": 0.1208,
-        "awayWinProbability": 0.1138,
+        "totalExpectedGoals": 2.68,
+        "bttsProbability": 0.1995,
+        "bttsNoProbability": 0.8005,
+        "over25Probability": 0.4973,
+        "under25Probability": 0.5027,
+        "homeWinProbability": 0.8051,
+        "drawProbability": 0.121,
+        "awayWinProbability": 0.1139,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.2039
+          "probability": 0.2034
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 48,
@@ -146,35 +75,35 @@
       "confidenceScore": 80
     },
     {
-      "id": "fix_32_3_Elversberg",
+      "id": "fix_32_2_Elversberg",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "Elversberg",
       "awayTeam": "Hamburger",
       "odds": {
-        "home": 1.88,
-        "draw": 4.15,
-        "away": 4.15
+        "home": 1.81,
+        "draw": 4.26,
+        "away": 4.41
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.92,
-        "totalExpectedGoals": 5.42,
-        "bttsProbability": 0.5447,
-        "bttsNoProbability": 0.4553,
-        "over25Probability": 0.8201,
-        "under25Probability": 0.1799,
-        "homeWinProbability": 0.7882,
-        "drawProbability": 0.0554,
-        "awayWinProbability": 0.1194,
+        "awayExpectedGoals": 0.93,
+        "totalExpectedGoals": 5.43,
+        "bttsProbability": 0.5475,
+        "bttsNoProbability": 0.4525,
+        "over25Probability": 0.8206,
+        "under25Probability": 0.1794,
+        "homeWinProbability": 0.7877,
+        "drawProbability": 0.0558,
+        "awayWinProbability": 0.1197,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0755
+          "probability": 0.0749
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -189,19 +118,19 @@
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.92,
-        "totalExpectedGoals": 5.42,
-        "bttsProbability": 0.5447,
-        "bttsNoProbability": 0.4553,
-        "over25Probability": 0.8201,
-        "under25Probability": 0.1799,
-        "homeWinProbability": 0.7882,
-        "drawProbability": 0.0554,
-        "awayWinProbability": 0.1194,
+        "awayExpectedGoals": 0.93,
+        "totalExpectedGoals": 5.43,
+        "bttsProbability": 0.5475,
+        "bttsNoProbability": 0.4525,
+        "over25Probability": 0.8206,
+        "under25Probability": 0.1794,
+        "homeWinProbability": 0.7877,
+        "drawProbability": 0.0558,
+        "awayWinProbability": 0.1197,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0755
+          "probability": 0.0749
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -217,35 +146,35 @@
       "confidenceScore": 82
     },
     {
-      "id": "fix_32_4_Leverkusen",
+      "id": "fix_32_3_Leverkusen",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "Leverkusen",
       "awayTeam": "Eintracht Frankfurt",
       "odds": {
-        "home": 1.5,
-        "draw": 5.59,
-        "away": 5.9
+        "home": 1.47,
+        "draw": 5.75,
+        "away": 6.21
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.1,
-        "totalExpectedGoals": 5.6,
-        "bttsProbability": 0.6036,
-        "bttsNoProbability": 0.3964,
-        "over25Probability": 0.8311,
-        "under25Probability": 0.1689,
-        "homeWinProbability": 0.7912,
-        "drawProbability": 0.0641,
-        "awayWinProbability": 0.1108,
+        "awayExpectedGoals": 1.12,
+        "totalExpectedGoals": 5.62,
+        "bttsProbability": 0.6085,
+        "bttsNoProbability": 0.3915,
+        "over25Probability": 0.8321,
+        "under25Probability": 0.1679,
+        "homeWinProbability": 0.7886,
+        "drawProbability": 0.0649,
+        "awayWinProbability": 0.1129,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0695
+          "probability": 0.0694
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -253,26 +182,26 @@
         "overUnderConfidence": 53,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1844,
+          "homeElo": 1840,
           "awayElo": 1714,
-          "eloWinProb": 0.754
+          "eloWinProb": 0.75
         }
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.1,
-        "totalExpectedGoals": 5.6,
-        "bttsProbability": 0.6036,
-        "bttsNoProbability": 0.3964,
-        "over25Probability": 0.8311,
-        "under25Probability": 0.1689,
-        "homeWinProbability": 0.7912,
-        "drawProbability": 0.0641,
-        "awayWinProbability": 0.1108,
+        "awayExpectedGoals": 1.12,
+        "totalExpectedGoals": 5.62,
+        "bttsProbability": 0.6085,
+        "bttsNoProbability": 0.3915,
+        "over25Probability": 0.8321,
+        "under25Probability": 0.1679,
+        "homeWinProbability": 0.7886,
+        "drawProbability": 0.0649,
+        "awayWinProbability": 0.1129,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0695
+          "probability": 0.0694
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -280,43 +209,43 @@
         "overUnderConfidence": 53,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1844,
+          "homeElo": 1840,
           "awayElo": 1714,
-          "eloWinProb": 0.754
+          "eloWinProb": 0.75
         }
       },
       "confidenceScore": 83
     },
     {
-      "id": "fix_32_5_Mainz",
+      "id": "fix_32_4_Mainz",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "Mainz",
       "awayTeam": "FC Koln",
       "odds": {
-        "home": 1.99,
-        "draw": 4.06,
-        "away": 3.74
+        "home": 2.05,
+        "draw": 3.94,
+        "away": 3.64
       },
       "prediction": {
-        "homeExpectedGoals": 1.62,
-        "awayExpectedGoals": 1.28,
-        "totalExpectedGoals": 2.91,
-        "bttsProbability": 0.5874,
-        "bttsNoProbability": 0.4126,
-        "over25Probability": 0.5559,
-        "under25Probability": 0.4441,
-        "homeWinProbability": 0.4883,
-        "drawProbability": 0.257,
-        "awayWinProbability": 0.3444,
+        "homeExpectedGoals": 1.63,
+        "awayExpectedGoals": 1.3,
+        "totalExpectedGoals": 2.92,
+        "bttsProbability": 0.5899,
+        "bttsNoProbability": 0.4101,
+        "over25Probability": 0.5586,
+        "under25Probability": 0.4414,
+        "homeWinProbability": 0.4869,
+        "drawProbability": 0.2567,
+        "awayWinProbability": 0.3461,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1206
+          "probability": 0.1203
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -330,20 +259,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.62,
-        "awayExpectedGoals": 1.28,
-        "totalExpectedGoals": 2.91,
-        "bttsProbability": 0.5874,
-        "bttsNoProbability": 0.4126,
-        "over25Probability": 0.5559,
-        "under25Probability": 0.4441,
-        "homeWinProbability": 0.4883,
-        "drawProbability": 0.257,
-        "awayWinProbability": 0.3444,
+        "homeExpectedGoals": 1.63,
+        "awayExpectedGoals": 1.3,
+        "totalExpectedGoals": 2.92,
+        "bttsProbability": 0.5899,
+        "bttsNoProbability": 0.4101,
+        "over25Probability": 0.5586,
+        "under25Probability": 0.4414,
+        "homeWinProbability": 0.4869,
+        "drawProbability": 0.2567,
+        "awayWinProbability": 0.3461,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1206
+          "probability": 0.1203
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -359,31 +288,31 @@
       "confidenceScore": 59
     },
     {
-      "id": "fix_32_6_RBLeipzig",
+      "id": "fix_32_5_RBLeipzig",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 19/12",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "17:30",
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
       "odds": {
         "home": 2.03,
-        "draw": 4.31,
+        "draw": 4.32,
         "away": 3.43
       },
       "prediction": {
         "homeExpectedGoals": 1.5,
-        "awayExpectedGoals": 0.99,
+        "awayExpectedGoals": 1,
         "totalExpectedGoals": 2.5,
-        "bttsProbability": 0.4967,
-        "bttsNoProbability": 0.5033,
-        "over25Probability": 0.4548,
-        "under25Probability": 0.5452,
-        "homeWinProbability": 0.4811,
-        "drawProbability": 0.2745,
-        "awayWinProbability": 0.3404,
+        "bttsProbability": 0.4992,
+        "bttsNoProbability": 0.5008,
+        "over25Probability": 0.4571,
+        "under25Probability": 0.5429,
+        "homeWinProbability": 0.4798,
+        "drawProbability": 0.2743,
+        "awayWinProbability": 0.3418,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -402,15 +331,15 @@
       },
       "pred": {
         "homeExpectedGoals": 1.5,
-        "awayExpectedGoals": 0.99,
+        "awayExpectedGoals": 1,
         "totalExpectedGoals": 2.5,
-        "bttsProbability": 0.4967,
-        "bttsNoProbability": 0.5033,
-        "over25Probability": 0.4548,
-        "under25Probability": 0.5452,
-        "homeWinProbability": 0.4811,
-        "drawProbability": 0.2745,
-        "awayWinProbability": 0.3404,
+        "bttsProbability": 0.4992,
+        "bttsNoProbability": 0.5008,
+        "over25Probability": 0.4571,
+        "under25Probability": 0.5429,
+        "homeWinProbability": 0.4798,
+        "drawProbability": 0.2743,
+        "awayWinProbability": 0.3418,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -427,15 +356,15 @@
           "eloWinProb": 0.478
         }
       },
-      "confidenceScore": 55
+      "confidenceScore": 54
     },
     {
-      "id": "fix_32_7_Freiburg",
+      "id": "fix_32_6_Freiburg",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 20/12",
       "dateIso": "2026-12-20T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "14:30",
       "homeTeam": "Freiburg",
       "awayTeam": "VFB Stuttgart",
@@ -445,20 +374,20 @@
         "away": 3.76
       },
       "prediction": {
-        "homeExpectedGoals": 4.24,
-        "awayExpectedGoals": 0.99,
-        "totalExpectedGoals": 5.23,
-        "bttsProbability": 0.5796,
-        "bttsNoProbability": 0.4204,
-        "over25Probability": 0.8269,
-        "under25Probability": 0.1731,
-        "homeWinProbability": 0.8116,
-        "drawProbability": 0.0686,
-        "awayWinProbability": 0.1003,
+        "homeExpectedGoals": 4.22,
+        "awayExpectedGoals": 1.01,
+        "totalExpectedGoals": 5.22,
+        "bttsProbability": 0.5855,
+        "bttsNoProbability": 0.4145,
+        "over25Probability": 0.8279,
+        "under25Probability": 0.1721,
+        "homeWinProbability": 0.8092,
+        "drawProbability": 0.0704,
+        "awayWinProbability": 0.1028,
         "predictedScore": {
           "home": 4,
-          "away": 0,
-          "probability": 0.0719
+          "away": 1,
+          "probability": 0.0715
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -466,26 +395,26 @@
         "overUnderConfidence": 52,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1835,
+          "homeElo": 1831,
           "awayElo": 1676,
-          "eloWinProb": 0.784
+          "eloWinProb": 0.78
         }
       },
       "pred": {
-        "homeExpectedGoals": 4.24,
-        "awayExpectedGoals": 0.99,
-        "totalExpectedGoals": 5.23,
-        "bttsProbability": 0.5796,
-        "bttsNoProbability": 0.4204,
-        "over25Probability": 0.8269,
-        "under25Probability": 0.1731,
-        "homeWinProbability": 0.8116,
-        "drawProbability": 0.0686,
-        "awayWinProbability": 0.1003,
+        "homeExpectedGoals": 4.22,
+        "awayExpectedGoals": 1.01,
+        "totalExpectedGoals": 5.22,
+        "bttsProbability": 0.5855,
+        "bttsNoProbability": 0.4145,
+        "over25Probability": 0.8279,
+        "under25Probability": 0.1721,
+        "homeWinProbability": 0.8092,
+        "drawProbability": 0.0704,
+        "awayWinProbability": 0.1028,
         "predictedScore": {
           "home": 4,
-          "away": 0,
-          "probability": 0.0719
+          "away": 1,
+          "probability": 0.0715
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -493,20 +422,20 @@
         "overUnderConfidence": 52,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1835,
+          "homeElo": 1831,
           "awayElo": 1676,
-          "eloWinProb": 0.784
+          "eloWinProb": 0.78
         }
       },
       "confidenceScore": 83
     },
     {
-      "id": "fix_32_8_UnionBerlin",
+      "id": "fix_32_7_UnionBerlin",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 20/12",
       "dateIso": "2026-12-20T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "16:30",
       "homeTeam": "Union Berlin",
       "awayTeam": "Hoffenheim",
@@ -517,19 +446,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.86,
-        "awayExpectedGoals": 1.73,
-        "totalExpectedGoals": 2.59,
-        "bttsProbability": 0.4806,
-        "bttsNoProbability": 0.5194,
-        "over25Probability": 0.4779,
-        "under25Probability": 0.5221,
-        "homeWinProbability": 0.2525,
-        "drawProbability": 0.2494,
-        "awayWinProbability": 0.5851,
+        "awayExpectedGoals": 1.74,
+        "totalExpectedGoals": 2.6,
+        "bttsProbability": 0.4822,
+        "bttsNoProbability": 0.5178,
+        "over25Probability": 0.4816,
+        "under25Probability": 0.5184,
+        "homeWinProbability": 0.2514,
+        "drawProbability": 0.2477,
+        "awayWinProbability": 0.5873,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1233
+          "probability": 0.1225
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -544,19 +473,19 @@
       },
       "pred": {
         "homeExpectedGoals": 0.86,
-        "awayExpectedGoals": 1.73,
-        "totalExpectedGoals": 2.59,
-        "bttsProbability": 0.4806,
-        "bttsNoProbability": 0.5194,
-        "over25Probability": 0.4779,
-        "under25Probability": 0.5221,
-        "homeWinProbability": 0.2525,
-        "drawProbability": 0.2494,
-        "awayWinProbability": 0.5851,
+        "awayExpectedGoals": 1.74,
+        "totalExpectedGoals": 2.6,
+        "bttsProbability": 0.4822,
+        "bttsNoProbability": 0.5178,
+        "over25Probability": 0.4816,
+        "under25Probability": 0.5184,
+        "homeWinProbability": 0.2514,
+        "drawProbability": 0.2477,
+        "awayWinProbability": 0.5873,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1233
+          "probability": 0.1225
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -572,12 +501,12 @@
       "confidenceScore": 52
     },
     {
-      "id": "fix_32_9_Schalke",
+      "id": "fix_32_8_Schalke",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 20/12",
       "dateIso": "2026-12-20T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "18:30",
       "homeTeam": "Schalke",
       "awayTeam": "Borussia Monchengladbach",
@@ -588,19 +517,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 0.53,
-        "totalExpectedGoals": 0.78,
-        "bttsProbability": 0.0952,
-        "bttsNoProbability": 0.9048,
+        "awayExpectedGoals": 0.54,
+        "totalExpectedGoals": 0.79,
+        "bttsProbability": 0.0958,
+        "bttsNoProbability": 0.9042,
         "over25Probability": 0.05,
         "under25Probability": 0.95,
-        "homeWinProbability": 0.3197,
-        "drawProbability": 0.5268,
-        "awayWinProbability": 0.3379,
+        "homeWinProbability": 0.3193,
+        "drawProbability": 0.525,
+        "awayWinProbability": 0.3394,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.4601
+          "probability": 0.4581
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 65,
@@ -615,19 +544,19 @@
       },
       "pred": {
         "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 0.53,
-        "totalExpectedGoals": 0.78,
-        "bttsProbability": 0.0952,
-        "bttsNoProbability": 0.9048,
+        "awayExpectedGoals": 0.54,
+        "totalExpectedGoals": 0.79,
+        "bttsProbability": 0.0958,
+        "bttsNoProbability": 0.9042,
         "over25Probability": 0.05,
         "under25Probability": 0.95,
-        "homeWinProbability": 0.3197,
-        "drawProbability": 0.5268,
-        "awayWinProbability": 0.3379,
+        "homeWinProbability": 0.3193,
+        "drawProbability": 0.525,
+        "awayWinProbability": 0.3394,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.4601
+          "probability": 0.4581
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 65,
@@ -643,12 +572,12 @@
       "confidenceScore": 95
     },
     {
-      "id": "fix_32_10_BorussiaDortmund",
+      "id": "fix_32_9_BorussiaDortmund",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Fri 08/01",
-      "dateIso": "2026-12-18T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-25T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "19:30",
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Mainz",
@@ -659,24 +588,24 @@
       },
       "prediction": {
         "homeExpectedGoals": 3.07,
-        "awayExpectedGoals": 1.29,
-        "totalExpectedGoals": 4.36,
-        "bttsProbability": 0.684,
-        "bttsNoProbability": 0.316,
-        "over25Probability": 0.7962,
-        "under25Probability": 0.2038,
-        "homeWinProbability": 0.7526,
-        "drawProbability": 0.1482,
-        "awayWinProbability": 0.1424,
+        "awayExpectedGoals": 1.3,
+        "totalExpectedGoals": 4.37,
+        "bttsProbability": 0.6869,
+        "bttsNoProbability": 0.3131,
+        "over25Probability": 0.7976,
+        "under25Probability": 0.2024,
+        "homeWinProbability": 0.7513,
+        "drawProbability": 0.1486,
+        "awayWinProbability": 0.1433,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0795
+          "probability": 0.0793
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
+        "overUnderConfidence": 48,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1862,
@@ -686,24 +615,24 @@
       },
       "pred": {
         "homeExpectedGoals": 3.07,
-        "awayExpectedGoals": 1.29,
-        "totalExpectedGoals": 4.36,
-        "bttsProbability": 0.684,
-        "bttsNoProbability": 0.316,
-        "over25Probability": 0.7962,
-        "under25Probability": 0.2038,
-        "homeWinProbability": 0.7526,
-        "drawProbability": 0.1482,
-        "awayWinProbability": 0.1424,
+        "awayExpectedGoals": 1.3,
+        "totalExpectedGoals": 4.37,
+        "bttsProbability": 0.6869,
+        "bttsNoProbability": 0.3131,
+        "over25Probability": 0.7976,
+        "under25Probability": 0.2024,
+        "homeWinProbability": 0.7513,
+        "drawProbability": 0.1486,
+        "awayWinProbability": 0.1433,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0795
+          "probability": 0.0793
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
+        "overUnderConfidence": 48,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1862,
@@ -714,12 +643,12 @@
       "confidenceScore": 80
     },
     {
-      "id": "fix_32_11_EintrachtFrankfurt",
+      "id": "fix_32_10_EintrachtFrankfurt",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 09/01",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "Eintracht Frankfurt",
       "awayTeam": "Schalke",
@@ -731,14 +660,14 @@
       "prediction": {
         "homeExpectedGoals": 3.23,
         "awayExpectedGoals": 1.03,
-        "totalExpectedGoals": 4.25,
-        "bttsProbability": 0.6074,
-        "bttsNoProbability": 0.3926,
-        "over25Probability": 0.7791,
-        "under25Probability": 0.2209,
-        "homeWinProbability": 0.7776,
-        "drawProbability": 0.1235,
-        "awayWinProbability": 0.1307,
+        "totalExpectedGoals": 4.26,
+        "bttsProbability": 0.6104,
+        "bttsNoProbability": 0.3896,
+        "over25Probability": 0.7804,
+        "under25Probability": 0.2196,
+        "homeWinProbability": 0.7766,
+        "drawProbability": 0.124,
+        "awayWinProbability": 0.1313,
         "predictedScore": {
           "home": 3,
           "away": 1,
@@ -758,14 +687,14 @@
       "pred": {
         "homeExpectedGoals": 3.23,
         "awayExpectedGoals": 1.03,
-        "totalExpectedGoals": 4.25,
-        "bttsProbability": 0.6074,
-        "bttsNoProbability": 0.3926,
-        "over25Probability": 0.7791,
-        "under25Probability": 0.2209,
-        "homeWinProbability": 0.7776,
-        "drawProbability": 0.1235,
-        "awayWinProbability": 0.1307,
+        "totalExpectedGoals": 4.26,
+        "bttsProbability": 0.6104,
+        "bttsNoProbability": 0.3896,
+        "over25Probability": 0.7804,
+        "under25Probability": 0.2196,
+        "homeWinProbability": 0.7766,
+        "drawProbability": 0.124,
+        "awayWinProbability": 0.1313,
         "predictedScore": {
           "home": 3,
           "away": 1,
@@ -785,12 +714,12 @@
       "confidenceScore": 78
     },
     {
-      "id": "fix_32_12_FCKoln",
+      "id": "fix_32_11_FCKoln",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 09/01",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "FC Koln",
       "awayTeam": "Freiburg",
@@ -800,20 +729,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.99,
+        "homeExpectedGoals": 1,
         "awayExpectedGoals": 1.66,
-        "totalExpectedGoals": 2.65,
-        "bttsProbability": 0.516,
-        "bttsNoProbability": 0.484,
-        "over25Probability": 0.4936,
-        "under25Probability": 0.5064,
-        "homeWinProbability": 0.2707,
-        "drawProbability": 0.2583,
-        "awayWinProbability": 0.5612,
+        "totalExpectedGoals": 2.66,
+        "bttsProbability": 0.5184,
+        "bttsNoProbability": 0.4816,
+        "over25Probability": 0.4962,
+        "under25Probability": 0.5038,
+        "homeWinProbability": 0.2732,
+        "drawProbability": 0.2579,
+        "awayWinProbability": 0.559,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1232
+          "probability": 0.123
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -822,25 +751,25 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1675,
-          "awayElo": 1835,
-          "eloWinProb": 0.367
+          "awayElo": 1831,
+          "eloWinProb": 0.372
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.99,
+        "homeExpectedGoals": 1,
         "awayExpectedGoals": 1.66,
-        "totalExpectedGoals": 2.65,
-        "bttsProbability": 0.516,
-        "bttsNoProbability": 0.484,
-        "over25Probability": 0.4936,
-        "under25Probability": 0.5064,
-        "homeWinProbability": 0.2707,
-        "drawProbability": 0.2583,
-        "awayWinProbability": 0.5612,
+        "totalExpectedGoals": 2.66,
+        "bttsProbability": 0.5184,
+        "bttsNoProbability": 0.4816,
+        "over25Probability": 0.4962,
+        "under25Probability": 0.5038,
+        "homeWinProbability": 0.2732,
+        "drawProbability": 0.2579,
+        "awayWinProbability": 0.559,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1232
+          "probability": 0.123
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -849,19 +778,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1675,
-          "awayElo": 1835,
-          "eloWinProb": 0.367
+          "awayElo": 1831,
+          "eloWinProb": 0.372
         }
       },
       "confidenceScore": 52
     },
     {
-      "id": "fix_32_13_Hoffenheim",
+      "id": "fix_32_12_Hoffenheim",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 09/01",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "Hoffenheim",
       "awayTeam": "Elversberg",
@@ -872,24 +801,24 @@
       },
       "prediction": {
         "homeExpectedGoals": 2.36,
-        "awayExpectedGoals": 1.83,
-        "totalExpectedGoals": 4.18,
-        "bttsProbability": 0.7606,
-        "bttsNoProbability": 0.2394,
-        "over25Probability": 0.784,
-        "under25Probability": 0.216,
-        "homeWinProbability": 0.5014,
-        "drawProbability": 0.2041,
-        "awayWinProbability": 0.3635,
+        "awayExpectedGoals": 1.84,
+        "totalExpectedGoals": 4.2,
+        "bttsProbability": 0.7628,
+        "bttsNoProbability": 0.2372,
+        "over25Probability": 0.7862,
+        "under25Probability": 0.2138,
+        "homeWinProbability": 0.4996,
+        "drawProbability": 0.204,
+        "awayWinProbability": 0.3655,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0773
+          "probability": 0.0767
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 42,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 45,
+        "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1649,
@@ -899,24 +828,24 @@
       },
       "pred": {
         "homeExpectedGoals": 2.36,
-        "awayExpectedGoals": 1.83,
-        "totalExpectedGoals": 4.18,
-        "bttsProbability": 0.7606,
-        "bttsNoProbability": 0.2394,
-        "over25Probability": 0.784,
-        "under25Probability": 0.216,
-        "homeWinProbability": 0.5014,
-        "drawProbability": 0.2041,
-        "awayWinProbability": 0.3635,
+        "awayExpectedGoals": 1.84,
+        "totalExpectedGoals": 4.2,
+        "bttsProbability": 0.7628,
+        "bttsNoProbability": 0.2372,
+        "over25Probability": 0.7862,
+        "under25Probability": 0.2138,
+        "homeWinProbability": 0.4996,
+        "drawProbability": 0.204,
+        "awayWinProbability": 0.3655,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0773
+          "probability": 0.0767
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 42,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 45,
+        "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1649,
@@ -924,15 +853,15 @@
           "eloWinProb": 0.516
         }
       },
-      "confidenceScore": 78
+      "confidenceScore": 79
     },
     {
-      "id": "fix_32_14_SCPaderborn07",
+      "id": "fix_32_13_SCPaderborn07",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 09/01",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "RB Leipzig",
@@ -943,22 +872,22 @@
       },
       "prediction": {
         "homeExpectedGoals": 2.54,
-        "awayExpectedGoals": 2.75,
-        "totalExpectedGoals": 5.28,
-        "bttsProbability": 0.8529,
-        "bttsNoProbability": 0.1471,
-        "over25Probability": 0.8854,
-        "under25Probability": 0.1146,
-        "homeWinProbability": 0.3655,
-        "drawProbability": 0.1818,
-        "awayWinProbability": 0.5086,
+        "awayExpectedGoals": 2.77,
+        "totalExpectedGoals": 5.31,
+        "bttsProbability": 0.854,
+        "bttsNoProbability": 0.146,
+        "over25Probability": 0.8867,
+        "under25Probability": 0.1133,
+        "homeWinProbability": 0.3633,
+        "drawProbability": 0.1812,
+        "awayWinProbability": 0.511,
         "predictedScore": {
           "home": 2,
           "away": 2,
-          "probability": 0.0616
+          "probability": 0.0612
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 56,
+        "bttsConfidence": 57,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 62,
         "iicdScore": 0.8,
@@ -970,22 +899,22 @@
       },
       "pred": {
         "homeExpectedGoals": 2.54,
-        "awayExpectedGoals": 2.75,
-        "totalExpectedGoals": 5.28,
-        "bttsProbability": 0.8529,
-        "bttsNoProbability": 0.1471,
-        "over25Probability": 0.8854,
-        "under25Probability": 0.1146,
-        "homeWinProbability": 0.3655,
-        "drawProbability": 0.1818,
-        "awayWinProbability": 0.5086,
+        "awayExpectedGoals": 2.77,
+        "totalExpectedGoals": 5.31,
+        "bttsProbability": 0.854,
+        "bttsNoProbability": 0.146,
+        "over25Probability": 0.8867,
+        "under25Probability": 0.1133,
+        "homeWinProbability": 0.3633,
+        "drawProbability": 0.1812,
+        "awayWinProbability": 0.511,
         "predictedScore": {
           "home": 2,
           "away": 2,
-          "probability": 0.0616
+          "probability": 0.0612
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 56,
+        "bttsConfidence": 57,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 62,
         "iicdScore": 0.8,
@@ -998,12 +927,12 @@
       "confidenceScore": 89
     },
     {
-      "id": "fix_32_15_VFBStuttgart",
+      "id": "fix_32_14_VFBStuttgart",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 09/01",
       "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "14:30",
       "homeTeam": "VFB Stuttgart",
       "awayTeam": "Augsburg",
@@ -1013,16 +942,16 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.07,
-        "awayExpectedGoals": 3.12,
-        "totalExpectedGoals": 6.19,
-        "bttsProbability": 0.886,
-        "bttsNoProbability": 0.114,
-        "over25Probability": 0.9181,
-        "under25Probability": 0.0819,
-        "homeWinProbability": 0.4473,
-        "drawProbability": 0.1661,
-        "awayWinProbability": 0.4265,
+        "homeExpectedGoals": 3.08,
+        "awayExpectedGoals": 3.15,
+        "totalExpectedGoals": 6.22,
+        "bttsProbability": 0.8865,
+        "bttsNoProbability": 0.1135,
+        "over25Probability": 0.9184,
+        "under25Probability": 0.0816,
+        "homeWinProbability": 0.4448,
+        "drawProbability": 0.1657,
+        "awayWinProbability": 0.4288,
         "predictedScore": {
           "home": 3,
           "away": 3,
@@ -1040,16 +969,16 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.07,
-        "awayExpectedGoals": 3.12,
-        "totalExpectedGoals": 6.19,
-        "bttsProbability": 0.886,
-        "bttsNoProbability": 0.114,
-        "over25Probability": 0.9181,
-        "under25Probability": 0.0819,
-        "homeWinProbability": 0.4473,
-        "drawProbability": 0.1661,
-        "awayWinProbability": 0.4265,
+        "homeExpectedGoals": 3.08,
+        "awayExpectedGoals": 3.15,
+        "totalExpectedGoals": 6.22,
+        "bttsProbability": 0.8865,
+        "bttsNoProbability": 0.1135,
+        "over25Probability": 0.9184,
+        "under25Probability": 0.0816,
+        "homeWinProbability": 0.4448,
+        "drawProbability": 0.1657,
+        "awayWinProbability": 0.4288,
         "predictedScore": {
           "home": 3,
           "away": 3,
@@ -1067,11 +996,136 @@
         }
       },
       "confidenceScore": 92
+    },
+    {
+      "id": "fix_32_15_BorussiaMonchengladbach",
+      "leagueId": "32",
+      "leagueName": "Bundesliga",
+      "dateRaw": "Sat 09/01",
+      "dateIso": "2026-12-19T12:00:00.000Z",
+      "daysFromNow": 0,
+      "time": "17:30",
+      "homeTeam": "Borussia Monchengladbach",
+      "awayTeam": "Bayern Munich",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 0.6,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 4.6,
+        "bttsProbability": 0.4192,
+        "bttsNoProbability": 0.5808,
+        "over25Probability": 0.7858,
+        "under25Probability": 0.2142,
+        "homeWinProbability": 0.0651,
+        "drawProbability": 0.0558,
+        "awayWinProbability": 0.8654,
+        "predictedScore": {
+          "home": 0,
+          "away": 3,
+          "probability": 0.1077
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 46,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1510,
+          "awayElo": 1877,
+          "eloWinProb": 0.15
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 0.6,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 4.6,
+        "bttsProbability": 0.4192,
+        "bttsNoProbability": 0.5808,
+        "over25Probability": 0.7858,
+        "under25Probability": 0.2142,
+        "homeWinProbability": 0.0651,
+        "drawProbability": 0.0558,
+        "awayWinProbability": 0.8654,
+        "predictedScore": {
+          "home": 0,
+          "away": 3,
+          "probability": 0.1077
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 46,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1510,
+          "awayElo": 1877,
+          "eloWinProb": 0.15
+        }
+      },
+      "confidenceScore": 79
     }
   ],
   "results": [
     {
-      "id": "res_32_1_WerderBremen",
+      "id": "res_32_1_BayernMunich",
+      "leagueId": "32",
+      "leagueName": "Bundesliga",
+      "dateRaw": "Fri 18-Dec-2026",
+      "dateIso": "2026-12-25T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "19:30",
+      "homeTeam": "Bayern Munich",
+      "awayTeam": "Werder Bremen",
+      "score": "2-0",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "totalGoals": 2,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.49,
+        "totalExpectedGoals": 4.99,
+        "bttsProbability": 0.3502,
+        "bttsNoProbability": 0.6498,
+        "over25Probability": 0.7879,
+        "under25Probability": 0.2121,
+        "homeWinProbability": 0.8424,
+        "drawProbability": 0.0342,
+        "awayWinProbability": 0.0791,
+        "predictedScore": {
+          "home": 4,
+          "away": 0,
+          "probability": 0.1163
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 46,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1877,
+          "awayElo": 1710,
+          "eloWinProb": 0.792
+        },
+        "matchFingerprint": "32_bayern munich_werder bremen_Fri 18-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-79DE3C86-2026-12-19",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_32_2_WerderBremen",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 13-Dec-2026",
@@ -1087,16 +1141,16 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.31,
-        "awayExpectedGoals": 3.27,
-        "totalExpectedGoals": 5.58,
-        "bttsProbability": 0.8488,
-        "bttsNoProbability": 0.1512,
-        "over25Probability": 0.8951,
-        "under25Probability": 0.1049,
-        "homeWinProbability": 0.3129,
-        "drawProbability": 0.1639,
-        "awayWinProbability": 0.5666,
+        "homeExpectedGoals": 2.29,
+        "awayExpectedGoals": 3.31,
+        "totalExpectedGoals": 5.6,
+        "bttsProbability": 0.8471,
+        "bttsNoProbability": 0.1529,
+        "over25Probability": 0.895,
+        "under25Probability": 0.105,
+        "homeWinProbability": 0.3068,
+        "drawProbability": 0.1621,
+        "awayWinProbability": 0.5732,
         "predictedScore": {
           "home": 2,
           "away": 3,
@@ -1108,13 +1162,13 @@
         "overUnderConfidence": 63,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1716,
-          "awayElo": 1844,
-          "eloWinProb": 0.41
+          "homeElo": 1710,
+          "awayElo": 1840,
+          "eloWinProb": 0.408
         },
         "matchFingerprint": "32_werder bremen_leverkusen_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-6E101D43-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-51A4B630-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_32_2_Hoffenheim",
+      "id": "res_32_3_Hoffenheim",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 13-Dec-2026",
@@ -1141,20 +1195,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.96,
-        "awayExpectedGoals": 2.62,
-        "totalExpectedGoals": 3.58,
-        "bttsProbability": 0.5722,
-        "bttsNoProbability": 0.4278,
-        "over25Probability": 0.6884,
-        "under25Probability": 0.3116,
-        "homeWinProbability": 0.1865,
-        "drawProbability": 0.1644,
-        "awayWinProbability": 0.7029,
+        "homeExpectedGoals": 0.9,
+        "awayExpectedGoals": 2.81,
+        "totalExpectedGoals": 3.71,
+        "bttsProbability": 0.5573,
+        "bttsNoProbability": 0.4427,
+        "over25Probability": 0.7083,
+        "under25Probability": 0.2917,
+        "homeWinProbability": 0.1563,
+        "drawProbability": 0.146,
+        "awayWinProbability": 0.7434,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.0958
+          "probability": 0.0964
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1163,12 +1217,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1649,
-          "awayElo": 1838,
-          "eloWinProb": 0.329
+          "awayElo": 1877,
+          "eloWinProb": 0.281
         },
         "matchFingerprint": "32_hoffenheim_bayern munich_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-3534C3DE-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-98498D2-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_32_3_Mainz",
+      "id": "res_32_4_Mainz",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 13-Dec-2026",
@@ -1195,20 +1249,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.69,
+        "homeExpectedGoals": 0.7,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.69,
-        "bttsProbability": 0.4668,
-        "bttsNoProbability": 0.5332,
-        "over25Probability": 0.7959,
-        "under25Probability": 0.2041,
-        "homeWinProbability": 0.1358,
-        "drawProbability": 0.0617,
-        "awayWinProbability": 0.7909,
+        "totalExpectedGoals": 4.7,
+        "bttsProbability": 0.4689,
+        "bttsNoProbability": 0.5311,
+        "over25Probability": 0.7963,
+        "under25Probability": 0.2037,
+        "homeWinProbability": 0.1378,
+        "drawProbability": 0.0619,
+        "awayWinProbability": 0.7887,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0977
+          "probability": 0.0972
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1217,12 +1271,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1656,
-          "awayElo": 1835,
-          "eloWinProb": 0.342
+          "awayElo": 1831,
+          "eloWinProb": 0.347
         },
         "matchFingerprint": "32_mainz_freiburg_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-5706293F-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-395C80B1-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_32_4_BorussiaMonchengladbach",
+      "id": "res_32_5_BorussiaMonchengladbach",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1250,19 +1304,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 1.63,
-        "awayExpectedGoals": 3.99,
-        "totalExpectedGoals": 5.61,
-        "bttsProbability": 0.749,
-        "bttsNoProbability": 0.251,
+        "awayExpectedGoals": 4,
+        "totalExpectedGoals": 5.63,
+        "bttsProbability": 0.7487,
+        "bttsNoProbability": 0.2513,
         "over25Probability": 0.8677,
         "under25Probability": 0.1323,
-        "homeWinProbability": 0.1762,
-        "drawProbability": 0.1108,
-        "awayWinProbability": 0.7189,
+        "homeWinProbability": 0.1757,
+        "drawProbability": 0.1102,
+        "awayWinProbability": 0.7192,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.0627
+          "probability": 0.0625
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1275,8 +1329,8 @@
           "eloWinProb": 0.31
         },
         "matchFingerprint": "32_borussia monchengladbach_eintracht frankfurt_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-5F7F1A2-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-1B4306C8-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_32_5_BorussiaDortmund",
+      "id": "res_32_6_BorussiaDortmund",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1304,19 +1358,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.76,
-        "totalExpectedGoals": 6.26,
-        "bttsProbability": 0.7473,
-        "bttsNoProbability": 0.2527,
-        "over25Probability": 0.8616,
-        "under25Probability": 0.1384,
-        "homeWinProbability": 0.7464,
-        "drawProbability": 0.0934,
-        "awayWinProbability": 0.1363,
+        "awayExpectedGoals": 1.77,
+        "totalExpectedGoals": 6.27,
+        "bttsProbability": 0.7496,
+        "bttsNoProbability": 0.2504,
+        "over25Probability": 0.8621,
+        "under25Probability": 0.1379,
+        "homeWinProbability": 0.7451,
+        "drawProbability": 0.094,
+        "awayWinProbability": 0.1372,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0575
+          "probability": 0.0571
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1329,8 +1383,8 @@
           "eloWinProb": 0.775
         },
         "matchFingerprint": "32_borussia dortmund_augsburg_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-41E4AC00-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-6205896D-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_32_6_FCKoln",
+      "id": "res_32_7_FCKoln",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1358,22 +1412,22 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 3.1,
-        "awayExpectedGoals": 1.6,
-        "totalExpectedGoals": 4.7,
-        "bttsProbability": 0.7525,
-        "bttsNoProbability": 0.2475,
-        "over25Probability": 0.8328,
-        "under25Probability": 0.1672,
-        "homeWinProbability": 0.5825,
-        "drawProbability": 0.1581,
-        "awayWinProbability": 0.3054,
+        "awayExpectedGoals": 1.61,
+        "totalExpectedGoals": 4.71,
+        "bttsProbability": 0.7551,
+        "bttsNoProbability": 0.2449,
+        "over25Probability": 0.8342,
+        "under25Probability": 0.1658,
+        "homeWinProbability": 0.5809,
+        "drawProbability": 0.1584,
+        "awayWinProbability": 0.3067,
         "predictedScore": {
           "home": 3,
           "away": 1,
-          "probability": 0.0724
+          "probability": 0.072
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
+        "bttsConfidence": 41,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 53,
         "iicdScore": 0.8,
@@ -1383,8 +1437,8 @@
           "eloWinProb": 0.44
         },
         "matchFingerprint": "32_fc koln_rb leipzig_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-1247AFFC-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-2EB72FAF-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1449,7 @@
       }
     },
     {
-      "id": "res_32_7_SCPaderborn07",
+      "id": "res_32_8_SCPaderborn07",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1412,19 +1466,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 2.27,
-        "awayExpectedGoals": 1.63,
-        "totalExpectedGoals": 3.9,
-        "bttsProbability": 0.7232,
-        "bttsNoProbability": 0.2768,
-        "over25Probability": 0.7444,
-        "under25Probability": 0.2556,
-        "homeWinProbability": 0.5002,
+        "awayExpectedGoals": 1.64,
+        "totalExpectedGoals": 3.92,
+        "bttsProbability": 0.7256,
+        "bttsNoProbability": 0.2744,
+        "over25Probability": 0.7466,
+        "under25Probability": 0.2534,
+        "homeWinProbability": 0.4985,
         "drawProbability": 0.2093,
-        "awayWinProbability": 0.362,
+        "awayWinProbability": 0.3637,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0851
+          "probability": 0.0846
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1437,8 +1491,8 @@
           "eloWinProb": 0.468
         },
         "matchFingerprint": "32_sc paderborn 07_elversberg_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.072Z",
-        "auditHash": "SHA256-IMMUTABLE-5EDF04BD-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-451A3071-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_32_8_VFBStuttgart",
+      "id": "res_32_9_VFBStuttgart",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1468,17 +1522,17 @@
         "homeExpectedGoals": 3.98,
         "awayExpectedGoals": 0.33,
         "totalExpectedGoals": 4.31,
-        "bttsProbability": 0.2598,
-        "bttsNoProbability": 0.7402,
-        "over25Probability": 0.7535,
-        "under25Probability": 0.2465,
-        "homeWinProbability": 0.8643,
-        "drawProbability": 0.0396,
+        "bttsProbability": 0.2617,
+        "bttsNoProbability": 0.7383,
+        "over25Probability": 0.754,
+        "under25Probability": 0.246,
+        "homeWinProbability": 0.8641,
+        "drawProbability": 0.0397,
         "awayWinProbability": 0.0775,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1417
+          "probability": 0.1413
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1491,8 +1545,8 @@
           "eloWinProb": 0.794
         },
         "matchFingerprint": "32_vfb stuttgart_union berlin_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-74E90C9-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.358Z",
+        "auditHash": "SHA256-IMMUTABLE-6EA0F1E-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,11 +1557,11 @@
       }
     },
     {
-      "id": "res_32_9_Hamburger",
+      "id": "res_32_10_Hamburger",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Fri 11-Dec-2026",
-      "dateIso": "2026-12-18T12:00:00.000Z",
+      "dateIso": "2026-12-25T12:00:00.000Z",
       "daysAgo": 0,
       "time": "19:30",
       "homeTeam": "Hamburger",
@@ -1520,19 +1574,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 1.66,
-        "awayExpectedGoals": 1.34,
-        "totalExpectedGoals": 3,
-        "bttsProbability": 0.604,
-        "bttsNoProbability": 0.396,
-        "over25Probability": 0.5765,
-        "under25Probability": 0.4235,
-        "homeWinProbability": 0.5191,
-        "drawProbability": 0.2529,
-        "awayWinProbability": 0.3163,
+        "awayExpectedGoals": 1.35,
+        "totalExpectedGoals": 3.01,
+        "bttsProbability": 0.6065,
+        "bttsNoProbability": 0.3935,
+        "over25Probability": 0.5791,
+        "under25Probability": 0.4209,
+        "homeWinProbability": 0.5176,
+        "drawProbability": 0.2525,
+        "awayWinProbability": 0.318,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1174
+          "probability": 0.117
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1545,8 +1599,8 @@
           "eloWinProb": 0.658
         },
         "matchFingerprint": "32_hamburger_schalke_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-1974BA5-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.359Z",
+        "auditHash": "SHA256-IMMUTABLE-314D802F-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_32_10_Elversberg",
+      "id": "res_32_11_Elversberg",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 06-Dec-2026",
@@ -1574,19 +1628,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.03,
-        "awayExpectedGoals": 1.95,
-        "totalExpectedGoals": 5.98,
-        "bttsProbability": 0.7975,
-        "bttsNoProbability": 0.2025,
-        "over25Probability": 0.8834,
-        "under25Probability": 0.1166,
-        "homeWinProbability": 0.6669,
-        "drawProbability": 0.1214,
-        "awayWinProbability": 0.2193,
+        "awayExpectedGoals": 1.97,
+        "totalExpectedGoals": 5.99,
+        "bttsProbability": 0.7996,
+        "bttsNoProbability": 0.2004,
+        "over25Probability": 0.884,
+        "under25Probability": 0.116,
+        "homeWinProbability": 0.6653,
+        "drawProbability": 0.1219,
+        "awayWinProbability": 0.2206,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0542
+          "probability": 0.0538
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 48,
@@ -1599,8 +1653,8 @@
           "eloWinProb": 0.629
         },
         "matchFingerprint": "32_elversberg_vfb stuttgart_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-224092A9-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.359Z",
+        "auditHash": "SHA256-IMMUTABLE-5B1E0F8B-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_32_11_Schalke",
+      "id": "res_32_12_Schalke",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sun 06-Dec-2026",
@@ -1628,19 +1682,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 0.99,
-        "totalExpectedGoals": 1.24,
-        "bttsProbability": 0.1436,
-        "bttsNoProbability": 0.8564,
-        "over25Probability": 0.13,
-        "under25Probability": 0.87,
-        "homeWinProbability": 0.1293,
-        "drawProbability": 0.3733,
-        "awayWinProbability": 0.6281,
+        "awayExpectedGoals": 1,
+        "totalExpectedGoals": 1.25,
+        "bttsProbability": 0.1443,
+        "bttsNoProbability": 0.8557,
+        "over25Probability": 0.1319,
+        "under25Probability": 0.8681,
+        "homeWinProbability": 0.1288,
+        "drawProbability": 0.3709,
+        "awayWinProbability": 0.6301,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2928
+          "probability": 0.2903
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 57,
@@ -1653,8 +1707,8 @@
           "eloWinProb": 0.206
         },
         "matchFingerprint": "32_schalke_borussia dortmund_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-3E0CF62B-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.359Z",
+        "auditHash": "SHA256-IMMUTABLE-332424CB-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_32_12_EintrachtFrankfurt",
+      "id": "res_32_13_EintrachtFrankfurt",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1681,20 +1735,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.1,
-        "awayExpectedGoals": 1.38,
-        "totalExpectedGoals": 3.48,
-        "bttsProbability": 0.6611,
-        "bttsNoProbability": 0.3389,
-        "over25Probability": 0.6742,
-        "under25Probability": 0.3258,
-        "homeWinProbability": 0.5536,
-        "drawProbability": 0.2204,
-        "awayWinProbability": 0.3021,
+        "homeExpectedGoals": 2.12,
+        "awayExpectedGoals": 1.17,
+        "totalExpectedGoals": 3.3,
+        "bttsProbability": 0.6125,
+        "bttsNoProbability": 0.3875,
+        "over25Probability": 0.6382,
+        "under25Probability": 0.3618,
+        "homeWinProbability": 0.5887,
+        "drawProbability": 0.2164,
+        "awayWinProbability": 0.2696,
         "predictedScore": {
-          "home": 1,
+          "home": 2,
           "away": 1,
-          "probability": 0.0945
+          "probability": 0.0979
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1703,23 +1757,23 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1714,
-          "awayElo": 1716,
-          "eloWinProb": 0.59
+          "awayElo": 1710,
+          "eloWinProb": 0.598
         },
         "matchFingerprint": "32_eintracht frankfurt_werder bremen_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-29EC890-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.359Z",
+        "auditHash": "SHA256-IMMUTABLE-12E7D8A2-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": true,
         "overUnderHit": true,
         "bothHit": true,
-        "exactScoreHit": false
+        "exactScoreHit": true
       }
     },
     {
-      "id": "res_32_13_Augsburg",
+      "id": "res_32_14_Augsburg",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1736,19 +1790,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 2.44,
-        "awayExpectedGoals": 0.55,
+        "awayExpectedGoals": 0.56,
         "totalExpectedGoals": 3,
-        "bttsProbability": 0.3914,
-        "bttsNoProbability": 0.6086,
-        "over25Probability": 0.5728,
-        "under25Probability": 0.4272,
-        "homeWinProbability": 0.7338,
-        "drawProbability": 0.1522,
-        "awayWinProbability": 0.1648,
+        "bttsProbability": 0.3939,
+        "bttsNoProbability": 0.6061,
+        "over25Probability": 0.5741,
+        "under25Probability": 0.4259,
+        "homeWinProbability": 0.7332,
+        "drawProbability": 0.1526,
+        "awayWinProbability": 0.1652,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1489
+          "probability": 0.1481
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1761,8 +1815,8 @@
           "eloWinProb": 0.643
         },
         "matchFingerprint": "32_augsburg_fc koln_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-2F1C1D2C-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.359Z",
+        "auditHash": "SHA256-IMMUTABLE-1DEF1814-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
@@ -1773,7 +1827,7 @@
       }
     },
     {
-      "id": "res_32_14_Freiburg",
+      "id": "res_32_15_Freiburg",
       "leagueId": "32",
       "leagueName": "Bundesliga",
       "dateRaw": "Sat 05-Dec-2026",
@@ -1789,20 +1843,20 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 3.38,
-        "awayExpectedGoals": 0.6,
-        "totalExpectedGoals": 3.97,
-        "bttsProbability": 0.4262,
-        "bttsNoProbability": 0.5738,
-        "over25Probability": 0.7358,
-        "under25Probability": 0.2642,
-        "homeWinProbability": 0.8424,
-        "drawProbability": 0.0851,
-        "awayWinProbability": 0.0877,
+        "homeExpectedGoals": 3.36,
+        "awayExpectedGoals": 0.61,
+        "totalExpectedGoals": 3.96,
+        "bttsProbability": 0.4308,
+        "bttsNoProbability": 0.5692,
+        "over25Probability": 0.7348,
+        "under25Probability": 0.2652,
+        "homeWinProbability": 0.8397,
+        "drawProbability": 0.0869,
+        "awayWinProbability": 0.0898,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1207
+          "probability": 0.1199
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1810,72 +1864,18 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1835,
+          "homeElo": 1831,
           "awayElo": 1649,
-          "eloWinProb": 0.809
+          "eloWinProb": 0.806
         },
         "matchFingerprint": "32_freiburg_hoffenheim_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-738C724C-2026-12-18",
+        "lockedAt": "2026-12-19T11:43:58.359Z",
+        "auditHash": "SHA256-IMMUTABLE-5AEFED4-2026-12-19",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": false,
         "overUnderHit": false,
-        "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_32_15_Leverkusen",
-      "leagueId": "32",
-      "leagueName": "Bundesliga",
-      "dateRaw": "Sat 05-Dec-2026",
-      "dateIso": "2026-12-19T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "14:30",
-      "homeTeam": "Leverkusen",
-      "awayTeam": "Borussia Monchengladbach",
-      "score": "3-1",
-      "homeGoals": 3,
-      "awayGoals": 1,
-      "totalGoals": 4,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.58,
-        "totalExpectedGoals": 5.08,
-        "bttsProbability": 0.3996,
-        "bttsNoProbability": 0.6004,
-        "over25Probability": 0.7956,
-        "under25Probability": 0.2044,
-        "homeWinProbability": 0.8782,
-        "drawProbability": 0.0388,
-        "awayWinProbability": 0.0403,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1059
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1844,
-          "awayElo": 1510,
-          "eloWinProb": 0.909
-        },
-        "matchFingerprint": "32_leverkusen_borussia monchengladbach_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-18T12:18:33.073Z",
-        "auditHash": "SHA256-IMMUTABLE-7EB5CDE6-2026-12-18",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": true,
         "bothHit": false,
         "exactScoreHit": false
       }
@@ -1913,8 +1913,39 @@
       "sntF": 5.5,
       "sntA": 7.7
     },
-    "Leverkusen": {
+    "Bayern Munich": {
       "pos": 2,
+      "team": "Bayern Munich",
+      "p": 14,
+      "hw": 5,
+      "hd": 2,
+      "hl": 0,
+      "hf": 24,
+      "ha": 5,
+      "aw": 3,
+      "ad": 3,
+      "al": 1,
+      "af": 10,
+      "aa": 8,
+      "gd": 21,
+      "pts": 29,
+      "ppg": 2.07,
+      "form": "",
+      "ycF": 0.6,
+      "ycA": 2.3,
+      "rcF": 0,
+      "rcA": 0,
+      "psF": 69,
+      "psA": 31,
+      "cF": 7.1,
+      "cA": 4,
+      "stF": 5.9,
+      "stA": 3.4,
+      "sntF": 7.4,
+      "sntA": 5.3
+    },
+    "Leverkusen": {
+      "pos": 3,
       "team": "Leverkusen",
       "p": 13,
       "hw": 5,
@@ -1945,7 +1976,7 @@
       "sntA": 5.6
     },
     "Freiburg": {
-      "pos": 3,
+      "pos": 4,
       "team": "Freiburg",
       "p": 13,
       "hw": 4,
@@ -1974,37 +2005,6 @@
       "stA": 4,
       "sntF": 5.5,
       "sntA": 4.7
-    },
-    "Bayern Munich": {
-      "pos": 4,
-      "team": "Bayern Munich",
-      "p": 13,
-      "hw": 4,
-      "hd": 2,
-      "hl": 0,
-      "hf": 22,
-      "ha": 5,
-      "aw": 3,
-      "ad": 3,
-      "al": 1,
-      "af": 10,
-      "aa": 8,
-      "gd": 19,
-      "pts": 26,
-      "ppg": 2,
-      "form": "",
-      "ycF": 0.6,
-      "ycA": 2.3,
-      "rcF": 0,
-      "rcA": 0,
-      "psF": 69,
-      "psA": 31,
-      "cF": 7.1,
-      "cA": 4,
-      "stF": 5.9,
-      "stA": 3.4,
-      "sntF": 7.4,
-      "sntA": 5.3
     },
     "RB Leipzig": {
       "pos": 5,
@@ -2071,7 +2071,7 @@
     "Werder Bremen": {
       "pos": 7,
       "team": "Werder Bremen",
-      "p": 13,
+      "p": 14,
       "hw": 4,
       "hd": 2,
       "hl": 1,
@@ -2079,25 +2079,25 @@
       "ha": 11,
       "aw": 1,
       "ad": 2,
-      "al": 3,
+      "al": 4,
       "af": 8,
-      "aa": 12,
-      "gd": 2,
+      "aa": 14,
+      "gd": 0,
       "pts": 19,
-      "ppg": 1.46,
+      "ppg": 1.35,
       "form": "",
-      "ycF": 1.7,
-      "ycA": 1.3,
+      "ycF": 1.4,
+      "ycA": 1.1,
       "rcF": 0,
       "rcA": 0,
-      "psF": 45,
-      "psA": 56,
-      "cF": 4.2,
+      "psF": 43,
+      "psA": 57,
+      "cF": 3.7,
       "cA": 7.7,
-      "stF": 4.8,
-      "stA": 6.2,
-      "sntF": 5.2,
-      "sntA": 6.8
+      "stF": 4.7,
+      "stA": 6.6,
+      "sntF": 4.7,
+      "sntA": 6.6
     },
     "Elversberg": {
       "pos": 8,
@@ -2444,30 +2444,30 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 10,
-    "bttsAccuracy": 66.7,
+    "bttsHits": 11,
+    "bttsAccuracy": 73.3,
     "overUnderEvaluated": 15,
-    "overUnderHits": 13,
-    "overUnderAccuracy": 86.7,
+    "overUnderHits": 12,
+    "overUnderAccuracy": 80,
     "overallAccuracy": 76.7,
-    "exactScoreHits": 1,
-    "exactScoreAccuracy": 6.7,
+    "exactScoreHits": 2,
+    "exactScoreAccuracy": 13.3,
     "confusionMatrix": {
       "btts": {
         "predictedYesActualYes": 8,
         "predictedYesActualNo": 1,
-        "predictedNoActualYes": 4,
-        "predictedNoActualNo": 2
+        "predictedNoActualYes": 3,
+        "predictedNoActualNo": 3
       },
       "overUnder": {
-        "predictedOverActualOver": 12,
-        "predictedOverActualUnder": 2,
+        "predictedOverActualOver": 11,
+        "predictedOverActualUnder": 3,
         "predictedUnderActualOver": 0,
         "predictedUnderActualUnder": 1
       }
     },
-    "logLoss": 0.4898,
-    "brierScore": 0.1581,
+    "logLoss": 0.5202,
+    "brierScore": 0.1708,
     "simulatedRoi": 46.4
   },
   "parameters": {
