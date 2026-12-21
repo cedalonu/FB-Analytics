@@ -1,109 +1,38 @@
 {
   "leagueId": "74",
   "leagueName": "Australia A-League",
-  "timestamp": "2026-12-20T12:04:22.603Z",
+  "timestamp": "2026-12-21T14:44:58.037Z",
   "fixtures": [
     {
-      "id": "fix_74_1_MacarthurFC",
-      "leagueId": "74",
-      "leagueName": "Australia A-League",
-      "dateRaw": "Mon 21/12",
-      "dateIso": "2026-12-21T12:00:00.000Z",
-      "daysFromNow": 1,
-      "time": "08:00",
-      "homeTeam": "Macarthur FC",
-      "awayTeam": "Central Coast Mariners",
-      "odds": {
-        "home": 1.77,
-        "draw": 4.07,
-        "away": 4.41
-      },
-      "prediction": {
-        "homeExpectedGoals": 3.51,
-        "awayExpectedGoals": 0.28,
-        "totalExpectedGoals": 3.79,
-        "bttsProbability": 0.2352,
-        "bttsNoProbability": 0.7648,
-        "over25Probability": 0.7029,
-        "under25Probability": 0.2971,
-        "homeWinProbability": 0.8883,
-        "drawProbability": 0.0541,
-        "awayWinProbability": 0.059,
-        "predictedScore": {
-          "home": 3,
-          "away": 0,
-          "probability": 0.1621
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 42,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1799,
-          "awayElo": 1562,
-          "eloWinProb": 0.85
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 3.51,
-        "awayExpectedGoals": 0.28,
-        "totalExpectedGoals": 3.79,
-        "bttsProbability": 0.2352,
-        "bttsNoProbability": 0.7648,
-        "over25Probability": 0.7029,
-        "under25Probability": 0.2971,
-        "homeWinProbability": 0.8883,
-        "drawProbability": 0.0541,
-        "awayWinProbability": 0.059,
-        "predictedScore": {
-          "home": 3,
-          "away": 0,
-          "probability": 0.1621
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 42,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1799,
-          "awayElo": 1562,
-          "eloWinProb": 0.85
-        }
-      },
-      "confidenceScore": 76
-    },
-    {
-      "id": "fix_74_2_WesternSydney",
+      "id": "fix_74_1_WesternSydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 26/12",
       "dateIso": "2026-12-26T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "08:40",
       "homeTeam": "Western Sydney",
       "awayTeam": "Newcastle Jets",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.75,
+        "draw": 4.5,
+        "away": 4.11
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.85,
-        "totalExpectedGoals": 6.35,
-        "bttsProbability": 0.7609,
-        "bttsNoProbability": 0.2391,
-        "over25Probability": 0.8648,
-        "under25Probability": 0.1352,
-        "homeWinProbability": 0.7602,
-        "drawProbability": 0.0971,
-        "awayWinProbability": 0.12,
+        "awayExpectedGoals": 1.77,
+        "totalExpectedGoals": 6.27,
+        "bttsProbability": 0.7495,
+        "bttsNoProbability": 0.2505,
+        "over25Probability": 0.8621,
+        "under25Probability": 0.1379,
+        "homeWinProbability": 0.7692,
+        "drawProbability": 0.094,
+        "awayWinProbability": 0.1131,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0552
+          "probability": 0.0572
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -111,26 +40,26 @@
         "overUnderConfidence": 47,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1792,
-          "awayElo": 1572,
-          "eloWinProb": 0.838
+          "homeElo": 1796,
+          "awayElo": 1568,
+          "eloWinProb": 0.844
         }
       },
       "pred": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 1.85,
-        "totalExpectedGoals": 6.35,
-        "bttsProbability": 0.7609,
-        "bttsNoProbability": 0.2391,
-        "over25Probability": 0.8648,
-        "under25Probability": 0.1352,
-        "homeWinProbability": 0.7602,
-        "drawProbability": 0.0971,
-        "awayWinProbability": 0.12,
+        "awayExpectedGoals": 1.77,
+        "totalExpectedGoals": 6.27,
+        "bttsProbability": 0.7495,
+        "bttsNoProbability": 0.2505,
+        "over25Probability": 0.8621,
+        "under25Probability": 0.1379,
+        "homeWinProbability": 0.7692,
+        "drawProbability": 0.094,
+        "awayWinProbability": 0.1131,
         "predictedScore": {
           "home": 4,
           "away": 1,
-          "probability": 0.0552
+          "probability": 0.0572
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -138,20 +67,20 @@
         "overUnderConfidence": 47,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1792,
-          "awayElo": 1572,
-          "eloWinProb": 0.838
+          "homeElo": 1796,
+          "awayElo": 1568,
+          "eloWinProb": 0.844
         }
       },
       "confidenceScore": 86
     },
     {
-      "id": "fix_74_3_MelbourneCity",
+      "id": "fix_74_2_MelbourneCity",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 27/12",
-      "dateIso": "2026-12-20T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-27T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "07:00",
       "homeTeam": "Melbourne City",
       "awayTeam": "Auckland FC",
@@ -161,20 +90,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.35,
-        "awayExpectedGoals": 1.28,
-        "totalExpectedGoals": 3.63,
-        "bttsProbability": 0.6548,
-        "bttsNoProbability": 0.3452,
-        "over25Probability": 0.6992,
-        "under25Probability": 0.3008,
-        "homeWinProbability": 0.5885,
-        "drawProbability": 0.1998,
-        "awayWinProbability": 0.2797,
+        "homeExpectedGoals": 2.33,
+        "awayExpectedGoals": 1.24,
+        "totalExpectedGoals": 3.57,
+        "bttsProbability": 0.6435,
+        "bttsNoProbability": 0.3565,
+        "over25Probability": 0.6886,
+        "under25Probability": 0.3114,
+        "homeWinProbability": 0.5914,
+        "drawProbability": 0.2005,
+        "awayWinProbability": 0.2764,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0938
+          "probability": 0.0948
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -188,20 +117,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.35,
-        "awayExpectedGoals": 1.28,
-        "totalExpectedGoals": 3.63,
-        "bttsProbability": 0.6548,
-        "bttsNoProbability": 0.3452,
-        "over25Probability": 0.6992,
-        "under25Probability": 0.3008,
-        "homeWinProbability": 0.5885,
-        "drawProbability": 0.1998,
-        "awayWinProbability": 0.2797,
+        "homeExpectedGoals": 2.33,
+        "awayExpectedGoals": 1.24,
+        "totalExpectedGoals": 3.57,
+        "bttsProbability": 0.6435,
+        "bttsNoProbability": 0.3565,
+        "over25Probability": 0.6886,
+        "under25Probability": 0.3114,
+        "homeWinProbability": 0.5914,
+        "drawProbability": 0.2005,
+        "awayWinProbability": 0.2764,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0938
+          "probability": 0.0948
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -214,15 +143,15 @@
           "eloWinProb": 0.556
         }
       },
-      "confidenceScore": 70
+      "confidenceScore": 69
     },
     {
-      "id": "fix_74_4_AdelaideUnited",
+      "id": "fix_74_3_AdelaideUnited",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 27/12",
-      "dateIso": "2026-12-20T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-27T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "09:00",
       "homeTeam": "Adelaide United",
       "awayTeam": "Central Coast Mariners",
@@ -232,68 +161,68 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.34,
-        "awayExpectedGoals": 0.71,
-        "totalExpectedGoals": 2.05,
-        "bttsProbability": 0.3843,
-        "bttsNoProbability": 0.6157,
-        "over25Probability": 0.3381,
-        "under25Probability": 0.6619,
-        "homeWinProbability": 0.5245,
-        "drawProbability": 0.2982,
-        "awayWinProbability": 0.2816,
+        "homeExpectedGoals": 1.18,
+        "awayExpectedGoals": 1.4,
+        "totalExpectedGoals": 2.58,
+        "bttsProbability": 0.5288,
+        "bttsNoProbability": 0.4712,
+        "over25Probability": 0.4757,
+        "under25Probability": 0.5243,
+        "homeWinProbability": 0.3669,
+        "drawProbability": 0.2784,
+        "awayWinProbability": 0.452,
         "predictedScore": {
           "home": 1,
-          "away": 0,
-          "probability": 0.1643
+          "away": 1,
+          "probability": 0.1328
         },
-        "bttsPick": "BTTS_NO",
+        "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1533,
-          "awayElo": 1562,
-          "eloWinProb": 0.552
+          "awayElo": 1616,
+          "eloWinProb": 0.474
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.34,
-        "awayExpectedGoals": 0.71,
-        "totalExpectedGoals": 2.05,
-        "bttsProbability": 0.3843,
-        "bttsNoProbability": 0.6157,
-        "over25Probability": 0.3381,
-        "under25Probability": 0.6619,
-        "homeWinProbability": 0.5245,
-        "drawProbability": 0.2982,
-        "awayWinProbability": 0.2816,
+        "homeExpectedGoals": 1.18,
+        "awayExpectedGoals": 1.4,
+        "totalExpectedGoals": 2.58,
+        "bttsProbability": 0.5288,
+        "bttsNoProbability": 0.4712,
+        "over25Probability": 0.4757,
+        "under25Probability": 0.5243,
+        "homeWinProbability": 0.3669,
+        "drawProbability": 0.2784,
+        "awayWinProbability": 0.452,
         "predictedScore": {
           "home": 1,
-          "away": 0,
-          "probability": 0.1643
+          "away": 1,
+          "probability": 0.1328
         },
-        "bttsPick": "BTTS_NO",
+        "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1533,
-          "awayElo": 1562,
-          "eloWinProb": 0.552
+          "awayElo": 1616,
+          "eloWinProb": 0.474
         }
       },
-      "confidenceScore": 66
+      "confidenceScore": 53
     },
     {
-      "id": "fix_74_5_Sydney",
+      "id": "fix_74_4_Sydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Mon 28/12",
       "dateIso": "2026-12-21T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "08:00",
       "homeTeam": "Sydney",
       "awayTeam": "Macarthur FC",
@@ -304,19 +233,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.23,
-        "awayExpectedGoals": 1.05,
-        "totalExpectedGoals": 2.27,
-        "bttsProbability": 0.4661,
-        "bttsNoProbability": 0.5339,
-        "over25Probability": 0.3964,
-        "under25Probability": 0.6036,
-        "homeWinProbability": 0.4743,
-        "drawProbability": 0.3002,
-        "awayWinProbability": 0.3305,
+        "awayExpectedGoals": 1,
+        "totalExpectedGoals": 2.23,
+        "bttsProbability": 0.4556,
+        "bttsNoProbability": 0.5444,
+        "over25Probability": 0.3854,
+        "under25Probability": 0.6146,
+        "homeWinProbability": 0.4843,
+        "drawProbability": 0.3024,
+        "awayWinProbability": 0.3191,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1402
+          "probability": 0.1403
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -325,25 +254,25 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1821,
-          "awayElo": 1799,
-          "eloWinProb": 0.623
+          "awayElo": 1792,
+          "eloWinProb": 0.632
         }
       },
       "pred": {
         "homeExpectedGoals": 1.23,
-        "awayExpectedGoals": 1.05,
-        "totalExpectedGoals": 2.27,
-        "bttsProbability": 0.4661,
-        "bttsNoProbability": 0.5339,
-        "over25Probability": 0.3964,
-        "under25Probability": 0.6036,
-        "homeWinProbability": 0.4743,
-        "drawProbability": 0.3002,
-        "awayWinProbability": 0.3305,
+        "awayExpectedGoals": 1,
+        "totalExpectedGoals": 2.23,
+        "bttsProbability": 0.4556,
+        "bttsNoProbability": 0.5444,
+        "over25Probability": 0.3854,
+        "under25Probability": 0.6146,
+        "homeWinProbability": 0.4843,
+        "drawProbability": 0.3024,
+        "awayWinProbability": 0.3191,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1402
+          "probability": 0.1403
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -352,19 +281,19 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1821,
-          "awayElo": 1799,
-          "eloWinProb": 0.623
+          "awayElo": 1792,
+          "eloWinProb": 0.632
         }
       },
-      "confidenceScore": 60
+      "confidenceScore": 61
     },
     {
-      "id": "fix_74_6_MelbourneVictory",
+      "id": "fix_74_5_MelbourneVictory",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Tue 29/12",
       "dateIso": "2026-12-22T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "08:00",
       "homeTeam": "Melbourne Victory",
       "awayTeam": "Wellington",
@@ -374,23 +303,23 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.28,
-        "awayExpectedGoals": 3.15,
-        "totalExpectedGoals": 3.43,
-        "bttsProbability": 0.2293,
-        "bttsNoProbability": 0.7707,
-        "over25Probability": 0.6498,
-        "under25Probability": 0.3502,
-        "homeWinProbability": 0.1353,
-        "drawProbability": 0.071,
-        "awayWinProbability": 0.8085,
+        "homeExpectedGoals": 0.27,
+        "awayExpectedGoals": 3.05,
+        "totalExpectedGoals": 3.33,
+        "bttsProbability": 0.2271,
+        "bttsNoProbability": 0.7729,
+        "over25Probability": 0.6329,
+        "under25Probability": 0.3671,
+        "homeWinProbability": 0.136,
+        "drawProbability": 0.0764,
+        "awayWinProbability": 0.8058,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1693
+          "probability": 0.1703
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 43,
+        "bttsConfidence": 44,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
@@ -401,23 +330,23 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.28,
-        "awayExpectedGoals": 3.15,
-        "totalExpectedGoals": 3.43,
-        "bttsProbability": 0.2293,
-        "bttsNoProbability": 0.7707,
-        "over25Probability": 0.6498,
-        "under25Probability": 0.3502,
-        "homeWinProbability": 0.1353,
-        "drawProbability": 0.071,
-        "awayWinProbability": 0.8085,
+        "homeExpectedGoals": 0.27,
+        "awayExpectedGoals": 3.05,
+        "totalExpectedGoals": 3.33,
+        "bttsProbability": 0.2271,
+        "bttsNoProbability": 0.7729,
+        "over25Probability": 0.6329,
+        "under25Probability": 0.3671,
+        "homeWinProbability": 0.136,
+        "drawProbability": 0.0764,
+        "awayWinProbability": 0.8058,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1693
+          "probability": 0.1703
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 43,
+        "bttsConfidence": 44,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
@@ -430,12 +359,12 @@
       "confidenceScore": 77
     },
     {
-      "id": "fix_74_7_Brisbane",
+      "id": "fix_74_6_Brisbane",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Wed 30/12",
       "dateIso": "2026-12-23T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "08:40",
       "homeTeam": "Brisbane",
       "awayTeam": "Perth",
@@ -445,25 +374,25 @@
         "away": 3.32
       },
       "prediction": {
-        "homeExpectedGoals": 1.04,
-        "awayExpectedGoals": 0.5,
-        "totalExpectedGoals": 1.54,
-        "bttsProbability": 0.2598,
-        "bttsNoProbability": 0.7402,
-        "over25Probability": 0.201,
-        "under25Probability": 0.799,
-        "homeWinProbability": 0.5753,
-        "drawProbability": 0.354,
-        "awayWinProbability": 0.1945,
+        "homeExpectedGoals": 1.03,
+        "awayExpectedGoals": 0.48,
+        "totalExpectedGoals": 1.51,
+        "bttsProbability": 0.2524,
+        "bttsNoProbability": 0.7476,
+        "over25Probability": 0.1948,
+        "under25Probability": 0.8052,
+        "homeWinProbability": 0.5761,
+        "drawProbability": 0.3567,
+        "awayWinProbability": 0.1921,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2212
+          "probability": 0.2265
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 48,
+        "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1782,
@@ -472,25 +401,25 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.04,
-        "awayExpectedGoals": 0.5,
-        "totalExpectedGoals": 1.54,
-        "bttsProbability": 0.2598,
-        "bttsNoProbability": 0.7402,
-        "over25Probability": 0.201,
-        "under25Probability": 0.799,
-        "homeWinProbability": 0.5753,
-        "drawProbability": 0.354,
-        "awayWinProbability": 0.1945,
+        "homeExpectedGoals": 1.03,
+        "awayExpectedGoals": 0.48,
+        "totalExpectedGoals": 1.51,
+        "bttsProbability": 0.2524,
+        "bttsNoProbability": 0.7476,
+        "over25Probability": 0.1948,
+        "under25Probability": 0.8052,
+        "homeWinProbability": 0.5761,
+        "drawProbability": 0.3567,
+        "awayWinProbability": 0.1921,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.2212
+          "probability": 0.2265
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 48,
+        "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1782,
@@ -498,15 +427,15 @@
           "eloWinProb": 0.753
         }
       },
-      "confidenceScore": 80
+      "confidenceScore": 81
     },
     {
-      "id": "fix_74_8_CentralCoastMariners",
+      "id": "fix_74_7_CentralCoastMariners",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Thu 31/12",
       "dateIso": "2026-12-24T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "08:00",
       "homeTeam": "Central Coast Mariners",
       "awayTeam": "Melbourne City",
@@ -516,20 +445,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.99,
-        "awayExpectedGoals": 1.14,
-        "totalExpectedGoals": 2.13,
-        "bttsProbability": 0.4357,
-        "bttsNoProbability": 0.5643,
-        "over25Probability": 0.3586,
-        "under25Probability": 0.6414,
-        "homeWinProbability": 0.3283,
-        "drawProbability": 0.312,
-        "awayWinProbability": 0.4688,
+        "homeExpectedGoals": 1.06,
+        "awayExpectedGoals": 1.02,
+        "totalExpectedGoals": 2.07,
+        "bttsProbability": 0.4247,
+        "bttsNoProbability": 0.5753,
+        "over25Probability": 0.3434,
+        "under25Probability": 0.6566,
+        "homeWinProbability": 0.384,
+        "drawProbability": 0.3179,
+        "awayWinProbability": 0.4093,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1422
+          "probability": 0.1432
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -537,26 +466,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1562,
+          "homeElo": 1616,
           "awayElo": 1721,
-          "eloWinProb": 0.368
+          "eloWinProb": 0.443
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.99,
-        "awayExpectedGoals": 1.14,
-        "totalExpectedGoals": 2.13,
-        "bttsProbability": 0.4357,
-        "bttsNoProbability": 0.5643,
-        "over25Probability": 0.3586,
-        "under25Probability": 0.6414,
-        "homeWinProbability": 0.3283,
-        "drawProbability": 0.312,
-        "awayWinProbability": 0.4688,
+        "homeExpectedGoals": 1.06,
+        "awayExpectedGoals": 1.02,
+        "totalExpectedGoals": 2.07,
+        "bttsProbability": 0.4247,
+        "bttsNoProbability": 0.5753,
+        "over25Probability": 0.3434,
+        "under25Probability": 0.6566,
+        "homeWinProbability": 0.384,
+        "drawProbability": 0.3179,
+        "awayWinProbability": 0.4093,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1422
+          "probability": 0.1432
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -564,20 +493,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1562,
+          "homeElo": 1616,
           "awayElo": 1721,
-          "eloWinProb": 0.368
+          "eloWinProb": 0.443
         }
       },
-      "confidenceScore": 64
+      "confidenceScore": 66
     },
     {
-      "id": "fix_74_9_AucklandFC",
+      "id": "fix_74_8_AucklandFC",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 01/01",
       "dateIso": "2026-12-25T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "04:00",
       "homeTeam": "Auckland FC",
       "awayTeam": "Adelaide United",
@@ -587,20 +516,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.51,
-        "awayExpectedGoals": 0.42,
-        "totalExpectedGoals": 3.93,
-        "bttsProbability": 0.325,
-        "bttsNoProbability": 0.675,
-        "over25Probability": 0.724,
-        "under25Probability": 0.276,
-        "homeWinProbability": 0.8705,
-        "drawProbability": 0.0648,
-        "awayWinProbability": 0.0698,
+        "homeExpectedGoals": 3.48,
+        "awayExpectedGoals": 0.41,
+        "totalExpectedGoals": 3.88,
+        "bttsProbability": 0.3171,
+        "bttsNoProbability": 0.6829,
+        "over25Probability": 0.7183,
+        "under25Probability": 0.2817,
+        "homeWinProbability": 0.8711,
+        "drawProbability": 0.0653,
+        "awayWinProbability": 0.0697,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1417
+          "probability": 0.1441
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -614,20 +543,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.51,
-        "awayExpectedGoals": 0.42,
-        "totalExpectedGoals": 3.93,
-        "bttsProbability": 0.325,
-        "bttsNoProbability": 0.675,
-        "over25Probability": 0.724,
-        "under25Probability": 0.276,
-        "homeWinProbability": 0.8705,
-        "drawProbability": 0.0648,
-        "awayWinProbability": 0.0698,
+        "homeExpectedGoals": 3.48,
+        "awayExpectedGoals": 0.41,
+        "totalExpectedGoals": 3.88,
+        "bttsProbability": 0.3171,
+        "bttsNoProbability": 0.6829,
+        "over25Probability": 0.7183,
+        "under25Probability": 0.2817,
+        "homeWinProbability": 0.8711,
+        "drawProbability": 0.0653,
+        "awayWinProbability": 0.0697,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1417
+          "probability": 0.1441
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -643,12 +572,12 @@
       "confidenceScore": 72
     },
     {
-      "id": "fix_74_10_WesternSydney",
+      "id": "fix_74_9_WesternSydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 01/01",
       "dateIso": "2026-12-25T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "08:00",
       "homeTeam": "Western Sydney",
       "awayTeam": "Macarthur FC",
@@ -658,20 +587,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.53,
-        "awayExpectedGoals": 2.74,
-        "totalExpectedGoals": 4.27,
-        "bttsProbability": 0.7305,
-        "bttsNoProbability": 0.2695,
-        "over25Probability": 0.7917,
-        "under25Probability": 0.2083,
-        "homeWinProbability": 0.3296,
-        "drawProbability": 0.1783,
-        "awayWinProbability": 0.5497,
+        "homeExpectedGoals": 1.54,
+        "awayExpectedGoals": 2.61,
+        "totalExpectedGoals": 4.16,
+        "bttsProbability": 0.7275,
+        "bttsNoProbability": 0.2725,
+        "over25Probability": 0.7781,
+        "under25Probability": 0.2219,
+        "homeWinProbability": 0.3457,
+        "drawProbability": 0.187,
+        "awayWinProbability": 0.5291,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0803
+          "probability": 0.0826
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -679,26 +608,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1792,
-          "awayElo": 1799,
-          "eloWinProb": 0.583
+          "homeElo": 1796,
+          "awayElo": 1792,
+          "eloWinProb": 0.598
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.53,
-        "awayExpectedGoals": 2.74,
-        "totalExpectedGoals": 4.27,
-        "bttsProbability": 0.7305,
-        "bttsNoProbability": 0.2695,
-        "over25Probability": 0.7917,
-        "under25Probability": 0.2083,
-        "homeWinProbability": 0.3296,
-        "drawProbability": 0.1783,
-        "awayWinProbability": 0.5497,
+        "homeExpectedGoals": 1.54,
+        "awayExpectedGoals": 2.61,
+        "totalExpectedGoals": 4.16,
+        "bttsProbability": 0.7275,
+        "bttsNoProbability": 0.2725,
+        "over25Probability": 0.7781,
+        "under25Probability": 0.2219,
+        "homeWinProbability": 0.3457,
+        "drawProbability": 0.187,
+        "awayWinProbability": 0.5291,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0803
+          "probability": 0.0826
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -706,12 +635,83 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1792,
-          "awayElo": 1799,
-          "eloWinProb": 0.583
+          "homeElo": 1796,
+          "awayElo": 1792,
+          "eloWinProb": 0.598
         }
       },
-      "confidenceScore": 79
+      "confidenceScore": 78
+    },
+    {
+      "id": "fix_74_10_Wellington",
+      "leagueId": "74",
+      "leagueName": "Australia A-League",
+      "dateRaw": "Sat 02/01",
+      "dateIso": "2026-12-26T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "04:00",
+      "homeTeam": "Wellington",
+      "awayTeam": "Newcastle Jets",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 3.61,
+        "awayExpectedGoals": 0.92,
+        "totalExpectedGoals": 4.53,
+        "bttsProbability": 0.5673,
+        "bttsNoProbability": 0.4327,
+        "over25Probability": 0.7984,
+        "under25Probability": 0.2016,
+        "homeWinProbability": 0.8437,
+        "drawProbability": 0.0938,
+        "awayWinProbability": 0.0749,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0848
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 48,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1853,
+          "awayElo": 1568,
+          "eloWinProb": 0.882
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 3.61,
+        "awayExpectedGoals": 0.92,
+        "totalExpectedGoals": 4.53,
+        "bttsProbability": 0.5673,
+        "bttsNoProbability": 0.4327,
+        "over25Probability": 0.7984,
+        "under25Probability": 0.2016,
+        "homeWinProbability": 0.8437,
+        "drawProbability": 0.0938,
+        "awayWinProbability": 0.0749,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0848
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 48,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1853,
+          "awayElo": 1568,
+          "eloWinProb": 0.882
+        }
+      },
+      "confidenceScore": 80
     },
     {
       "id": "fix_74_11_Sydney",
@@ -719,7 +719,7 @@
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 02/01",
       "dateIso": "2026-12-26T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "08:40",
       "homeTeam": "Sydney",
       "awayTeam": "Brisbane",
@@ -730,19 +730,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.7,
-        "awayExpectedGoals": 1.11,
-        "totalExpectedGoals": 1.82,
-        "bttsProbability": 0.3472,
-        "bttsNoProbability": 0.6528,
-        "over25Probability": 0.2741,
-        "under25Probability": 0.7259,
-        "homeWinProbability": 0.3712,
-        "drawProbability": 0.3323,
-        "awayWinProbability": 0.4128,
+        "awayExpectedGoals": 1.08,
+        "totalExpectedGoals": 1.78,
+        "bttsProbability": 0.3393,
+        "bttsNoProbability": 0.6607,
+        "over25Probability": 0.2632,
+        "under25Probability": 0.7368,
+        "homeWinProbability": 0.3735,
+        "drawProbability": 0.3379,
+        "awayWinProbability": 0.4068,
         "predictedScore": {
           "home": 0,
-          "away": 1,
-          "probability": 0.1731
+          "away": 0,
+          "probability": 0.1768
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -757,19 +757,19 @@
       },
       "pred": {
         "homeExpectedGoals": 0.7,
-        "awayExpectedGoals": 1.11,
-        "totalExpectedGoals": 1.82,
-        "bttsProbability": 0.3472,
-        "bttsNoProbability": 0.6528,
-        "over25Probability": 0.2741,
-        "under25Probability": 0.7259,
-        "homeWinProbability": 0.3712,
-        "drawProbability": 0.3323,
-        "awayWinProbability": 0.4128,
+        "awayExpectedGoals": 1.08,
+        "totalExpectedGoals": 1.78,
+        "bttsProbability": 0.3393,
+        "bttsNoProbability": 0.6607,
+        "over25Probability": 0.2632,
+        "under25Probability": 0.7368,
+        "homeWinProbability": 0.3735,
+        "drawProbability": 0.3379,
+        "awayWinProbability": 0.4068,
         "predictedScore": {
           "home": 0,
-          "away": 1,
-          "probability": 0.1731
+          "away": 0,
+          "probability": 0.1768
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -782,15 +782,15 @@
           "eloWinProb": 0.645
         }
       },
-      "confidenceScore": 73
+      "confidenceScore": 74
     },
     {
       "id": "fix_74_12_MelbourneVictory",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 03/01",
-      "dateIso": "2026-12-20T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2026-12-27T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "06:00",
       "homeTeam": "Melbourne Victory",
       "awayTeam": "Perth",
@@ -800,20 +800,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.58,
-        "awayExpectedGoals": 0.46,
-        "totalExpectedGoals": 2.04,
-        "bttsProbability": 0.297,
-        "bttsNoProbability": 0.703,
-        "over25Probability": 0.333,
-        "under25Probability": 0.667,
-        "homeWinProbability": 0.645,
-        "drawProbability": 0.2545,
-        "awayWinProbability": 0.1894,
+        "homeExpectedGoals": 1.56,
+        "awayExpectedGoals": 0.44,
+        "totalExpectedGoals": 2.01,
+        "bttsProbability": 0.2887,
+        "bttsNoProbability": 0.7113,
+        "over25Probability": 0.3253,
+        "under25Probability": 0.6747,
+        "homeWinProbability": 0.6454,
+        "drawProbability": 0.256,
+        "awayWinProbability": 0.188,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2004
+          "probability": 0.2045
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -827,20 +827,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.58,
-        "awayExpectedGoals": 0.46,
-        "totalExpectedGoals": 2.04,
-        "bttsProbability": 0.297,
-        "bttsNoProbability": 0.703,
-        "over25Probability": 0.333,
-        "under25Probability": 0.667,
-        "homeWinProbability": 0.645,
-        "drawProbability": 0.2545,
-        "awayWinProbability": 0.1894,
+        "homeExpectedGoals": 1.56,
+        "awayExpectedGoals": 0.44,
+        "totalExpectedGoals": 2.01,
+        "bttsProbability": 0.2887,
+        "bttsNoProbability": 0.7113,
+        "over25Probability": 0.3253,
+        "under25Probability": 0.6747,
+        "homeWinProbability": 0.6454,
+        "drawProbability": 0.256,
+        "awayWinProbability": 0.188,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2004
+          "probability": 0.2045
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -853,7 +853,7 @@
           "eloWinProb": 0.641
         }
       },
-      "confidenceScore": 70
+      "confidenceScore": 71
     },
     {
       "id": "fix_74_13_CentralCoastMariners",
@@ -861,7 +861,7 @@
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 08/01",
       "dateIso": "2026-12-25T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "08:40",
       "homeTeam": "Central Coast Mariners",
       "awayTeam": "Western Sydney",
@@ -871,20 +871,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.33,
-        "awayExpectedGoals": 1.96,
-        "totalExpectedGoals": 2.29,
-        "bttsProbability": 0.2452,
-        "bttsNoProbability": 0.7548,
-        "over25Probability": 0.3995,
-        "under25Probability": 0.6005,
-        "homeWinProbability": 0.1297,
-        "drawProbability": 0.1865,
-        "awayWinProbability": 0.7485,
+        "homeExpectedGoals": 0.35,
+        "awayExpectedGoals": 1.76,
+        "totalExpectedGoals": 2.11,
+        "bttsProbability": 0.2496,
+        "bttsNoProbability": 0.7504,
+        "over25Probability": 0.352,
+        "under25Probability": 0.648,
+        "homeWinProbability": 0.1601,
+        "drawProbability": 0.2179,
+        "awayWinProbability": 0.6979,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1948
+          "probability": 0.2089
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -892,26 +892,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1562,
-          "awayElo": 1792,
-          "eloWinProb": 0.279
+          "homeElo": 1616,
+          "awayElo": 1796,
+          "eloWinProb": 0.34
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.33,
-        "awayExpectedGoals": 1.96,
-        "totalExpectedGoals": 2.29,
-        "bttsProbability": 0.2452,
-        "bttsNoProbability": 0.7548,
-        "over25Probability": 0.3995,
-        "under25Probability": 0.6005,
-        "homeWinProbability": 0.1297,
-        "drawProbability": 0.1865,
-        "awayWinProbability": 0.7485,
+        "homeExpectedGoals": 0.35,
+        "awayExpectedGoals": 1.76,
+        "totalExpectedGoals": 2.11,
+        "bttsProbability": 0.2496,
+        "bttsNoProbability": 0.7504,
+        "over25Probability": 0.352,
+        "under25Probability": 0.648,
+        "homeWinProbability": 0.1601,
+        "drawProbability": 0.2179,
+        "awayWinProbability": 0.6979,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1948
+          "probability": 0.2089
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -919,9 +919,9 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1562,
-          "awayElo": 1792,
-          "eloWinProb": 0.279
+          "homeElo": 1616,
+          "awayElo": 1796,
+          "eloWinProb": 0.34
         }
       },
       "confidenceScore": 75
@@ -932,7 +932,7 @@
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 08/01",
       "dateIso": "2026-12-25T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "10:45",
       "homeTeam": "Perth",
       "awayTeam": "Macarthur FC",
@@ -942,20 +942,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.88,
-        "awayExpectedGoals": 0.9,
-        "totalExpectedGoals": 1.79,
-        "bttsProbability": 0.357,
-        "bttsNoProbability": 0.643,
-        "over25Probability": 0.2658,
-        "under25Probability": 0.7342,
-        "homeWinProbability": 0.3441,
-        "drawProbability": 0.3464,
-        "awayWinProbability": 0.4307,
+        "homeExpectedGoals": 0.89,
+        "awayExpectedGoals": 0.87,
+        "totalExpectedGoals": 1.75,
+        "bttsProbability": 0.3483,
+        "bttsNoProbability": 0.6517,
+        "over25Probability": 0.2563,
+        "under25Probability": 0.7437,
+        "homeWinProbability": 0.353,
+        "drawProbability": 0.3504,
+        "awayWinProbability": 0.4192,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.1755
+          "probability": 0.1816
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -964,25 +964,25 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1653,
-          "awayElo": 1799,
-          "eloWinProb": 0.385
+          "awayElo": 1792,
+          "eloWinProb": 0.395
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.88,
-        "awayExpectedGoals": 0.9,
-        "totalExpectedGoals": 1.79,
-        "bttsProbability": 0.357,
-        "bttsNoProbability": 0.643,
-        "over25Probability": 0.2658,
-        "under25Probability": 0.7342,
-        "homeWinProbability": 0.3441,
-        "drawProbability": 0.3464,
-        "awayWinProbability": 0.4307,
+        "homeExpectedGoals": 0.89,
+        "awayExpectedGoals": 0.87,
+        "totalExpectedGoals": 1.75,
+        "bttsProbability": 0.3483,
+        "bttsNoProbability": 0.6517,
+        "over25Probability": 0.2563,
+        "under25Probability": 0.7437,
+        "homeWinProbability": 0.353,
+        "drawProbability": 0.3504,
+        "awayWinProbability": 0.4192,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.1755
+          "probability": 0.1816
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -991,11 +991,11 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1653,
-          "awayElo": 1799,
-          "eloWinProb": 0.385
+          "awayElo": 1792,
+          "eloWinProb": 0.395
         }
       },
-      "confidenceScore": 73
+      "confidenceScore": 74
     },
     {
       "id": "fix_74_15_NewcastleJets",
@@ -1003,7 +1003,7 @@
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 09/01",
       "dateIso": "2026-12-26T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "06:00",
       "homeTeam": "Newcastle Jets",
       "awayTeam": "Auckland FC",
@@ -1013,20 +1013,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.74,
+        "homeExpectedGoals": 0.73,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.74,
-        "bttsProbability": 0.4888,
-        "bttsNoProbability": 0.5112,
-        "over25Probability": 0.8007,
-        "under25Probability": 0.1993,
-        "homeWinProbability": 0.1395,
-        "drawProbability": 0.0645,
-        "awayWinProbability": 0.7853,
+        "totalExpectedGoals": 4.73,
+        "bttsProbability": 0.4837,
+        "bttsNoProbability": 0.5163,
+        "over25Probability": 0.7996,
+        "under25Probability": 0.2004,
+        "homeWinProbability": 0.1372,
+        "drawProbability": 0.0639,
+        "awayWinProbability": 0.788,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0931
+          "probability": 0.0941
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1034,26 +1034,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.6,
         "eloBlend": {
-          "homeElo": 1572,
+          "homeElo": 1568,
           "awayElo": 1747,
-          "eloWinProb": 0.347
+          "eloWinProb": 0.342
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.74,
+        "homeExpectedGoals": 0.73,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.74,
-        "bttsProbability": 0.4888,
-        "bttsNoProbability": 0.5112,
-        "over25Probability": 0.8007,
-        "under25Probability": 0.1993,
-        "homeWinProbability": 0.1395,
-        "drawProbability": 0.0645,
-        "awayWinProbability": 0.7853,
+        "totalExpectedGoals": 4.73,
+        "bttsProbability": 0.4837,
+        "bttsNoProbability": 0.5163,
+        "over25Probability": 0.7996,
+        "under25Probability": 0.2004,
+        "homeWinProbability": 0.1372,
+        "drawProbability": 0.0639,
+        "awayWinProbability": 0.788,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0931
+          "probability": 0.0941
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1061,9 +1061,9 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.6,
         "eloBlend": {
-          "homeElo": 1572,
+          "homeElo": 1568,
           "awayElo": 1747,
-          "eloWinProb": 0.347
+          "eloWinProb": 0.342
         }
       },
       "confidenceScore": 80
@@ -1071,11 +1071,65 @@
   ],
   "results": [
     {
-      "id": "res_74_1_AdelaideUnited",
+      "id": "res_74_1_MacarthurFC",
+      "leagueId": "74",
+      "leagueName": "Australia A-League",
+      "dateRaw": "Mon 21-Dec-2026",
+      "dateIso": "2026-12-21T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "08:00",
+      "homeTeam": "Macarthur FC",
+      "awayTeam": "Central Coast Mariners",
+      "score": "2-3",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "totalGoals": 5,
+      "actualBtts": true,
+      "actualOver25": true,
+      "prediction": {
+        "homeExpectedGoals": 3.42,
+        "awayExpectedGoals": 0.9,
+        "totalExpectedGoals": 4.32,
+        "bttsProbability": 0.5632,
+        "bttsNoProbability": 0.4368,
+        "over25Probability": 0.7814,
+        "under25Probability": 0.2186,
+        "homeWinProbability": 0.8092,
+        "drawProbability": 0.104,
+        "awayWinProbability": 0.1077,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.0885
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 45,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1792,
+          "awayElo": 1616,
+          "eloWinProb": 0.8
+        },
+        "matchFingerprint": "74_macarthur fc_central coast mariners_Mon 21-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-4BC9DB68-2026-12-21",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": true,
+        "bothHit": true,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_74_2_AdelaideUnited",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 20-Dec-2026",
-      "dateIso": "2026-12-20T12:00:00.000Z",
+      "dateIso": "2026-12-27T12:00:00.000Z",
       "daysAgo": 0,
       "time": "08:00",
       "homeTeam": "Adelaide United",
@@ -1088,19 +1142,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.99,
-        "awayExpectedGoals": 1.39,
-        "totalExpectedGoals": 2.38,
-        "bttsProbability": 0.4792,
-        "bttsNoProbability": 0.5208,
-        "over25Probability": 0.4246,
-        "under25Probability": 0.5754,
-        "homeWinProbability": 0.3573,
-        "drawProbability": 0.2865,
-        "awayWinProbability": 0.4564,
+        "awayExpectedGoals": 1.34,
+        "totalExpectedGoals": 2.32,
+        "bttsProbability": 0.4703,
+        "bttsNoProbability": 0.5297,
+        "over25Probability": 0.4104,
+        "under25Probability": 0.5896,
+        "homeWinProbability": 0.3645,
+        "drawProbability": 0.2919,
+        "awayWinProbability": 0.4458,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1351
+          "probability": 0.1369
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1109,12 +1163,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1533,
-          "awayElo": 1572,
-          "eloWinProb": 0.537
+          "awayElo": 1568,
+          "eloWinProb": 0.543
         },
         "matchFingerprint": "74_adelaide united_newcastle jets_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.599Z",
-        "auditHash": "SHA256-IMMUTABLE-6ADFE218-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-99C19B4-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_74_2_MelbourneCity",
+      "id": "res_74_3_MelbourneCity",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 19-Dec-2026",
@@ -1141,20 +1195,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.6,
-        "awayExpectedGoals": 0.59,
-        "totalExpectedGoals": 2.19,
-        "bttsProbability": 0.3628,
-        "bttsNoProbability": 0.6372,
-        "over25Probability": 0.3749,
-        "under25Probability": 0.6251,
-        "homeWinProbability": 0.6212,
-        "drawProbability": 0.258,
-        "awayWinProbability": 0.2109,
+        "homeExpectedGoals": 1.59,
+        "awayExpectedGoals": 0.57,
+        "totalExpectedGoals": 2.16,
+        "bttsProbability": 0.3534,
+        "bttsNoProbability": 0.6466,
+        "over25Probability": 0.3661,
+        "under25Probability": 0.6339,
+        "homeWinProbability": 0.6222,
+        "drawProbability": 0.2594,
+        "awayWinProbability": 0.2091,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1724
+          "probability": 0.1767
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1167,8 +1221,8 @@
           "eloWinProb": 0.636
         },
         "matchFingerprint": "74_melbourne city_melbourne victory_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.599Z",
-        "auditHash": "SHA256-IMMUTABLE-71CF4D49-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-58F03B17-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_74_3_Brisbane",
+      "id": "res_74_4_Brisbane",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 19-Dec-2026",
@@ -1196,33 +1250,33 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 0.3,
-        "awayExpectedGoals": 1.04,
-        "totalExpectedGoals": 1.34,
-        "bttsProbability": 0.1738,
-        "bttsNoProbability": 0.8262,
-        "over25Probability": 0.1525,
-        "under25Probability": 0.8475,
-        "homeWinProbability": 0.2689,
-        "drawProbability": 0.3603,
-        "awayWinProbability": 0.497,
+        "awayExpectedGoals": 1.01,
+        "totalExpectedGoals": 1.31,
+        "bttsProbability": 0.1691,
+        "bttsNoProbability": 0.8309,
+        "over25Probability": 0.1455,
+        "under25Probability": 0.8545,
+        "homeWinProbability": 0.2674,
+        "drawProbability": 0.3671,
+        "awayWinProbability": 0.494,
         "predictedScore": {
           "home": 0,
-          "away": 1,
-          "probability": 0.2666
+          "away": 0,
+          "probability": 0.2744
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 42,
+        "bttsConfidence": 43,
         "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 45,
+        "overUnderConfidence": 46,
         "iicdScore": 0.65,
         "eloBlend": {
           "homeElo": 1782,
-          "awayElo": 1792,
-          "eloWinProb": 0.578
+          "awayElo": 1796,
+          "eloWinProb": 0.573
         },
         "matchFingerprint": "74_brisbane_western sydney_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-67F7E72B-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-6294A863-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_74_4_Wellington",
+      "id": "res_74_5_Wellington",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 19-Dec-2026",
@@ -1249,23 +1303,23 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.56,
-        "awayExpectedGoals": 2.19,
-        "totalExpectedGoals": 5.75,
-        "bttsProbability": 0.8364,
-        "bttsNoProbability": 0.1636,
-        "over25Probability": 0.8948,
-        "under25Probability": 0.1052,
-        "homeWinProbability": 0.6511,
+        "homeExpectedGoals": 3.53,
+        "awayExpectedGoals": 2.12,
+        "totalExpectedGoals": 5.65,
+        "bttsProbability": 0.8298,
+        "bttsNoProbability": 0.1702,
+        "over25Probability": 0.891,
+        "under25Probability": 0.109,
+        "homeWinProbability": 0.6562,
         "drawProbability": 0.1495,
-        "awayWinProbability": 0.2315,
+        "awayWinProbability": 0.2275,
         "predictedScore": {
           "home": 3,
           "away": 2,
-          "probability": 0.0574
+          "probability": 0.058
         },
         "bttsPick": "BTTS_SI",
-        "bttsConfidence": 54,
+        "bttsConfidence": 53,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 63,
         "iicdScore": 0.8,
@@ -1275,8 +1329,8 @@
           "eloWinProb": 0.728
         },
         "matchFingerprint": "74_wellington_auckland fc_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-79165B14-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-565392B1-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_74_5_Sydney",
+      "id": "res_74_6_Sydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 18-Dec-2026",
@@ -1303,20 +1357,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.22,
-        "awayExpectedGoals": 0.37,
-        "totalExpectedGoals": 3.59,
-        "bttsProbability": 0.2958,
-        "bttsNoProbability": 0.7042,
-        "over25Probability": 0.6788,
-        "under25Probability": 0.3212,
-        "homeWinProbability": 0.8545,
-        "drawProbability": 0.0759,
-        "awayWinProbability": 0.0849,
+        "homeExpectedGoals": 3.19,
+        "awayExpectedGoals": 0.36,
+        "totalExpectedGoals": 3.55,
+        "bttsProbability": 0.2882,
+        "bttsNoProbability": 0.7118,
+        "over25Probability": 0.6722,
+        "under25Probability": 0.3278,
+        "homeWinProbability": 0.8548,
+        "drawProbability": 0.0766,
+        "awayWinProbability": 0.0847,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.153
+          "probability": 0.1551
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1329,8 +1383,8 @@
           "eloWinProb": 0.793
         },
         "matchFingerprint": "74_sydney_perth_Fri 18-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-2BE431F-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-24F2E52D-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_74_6_AdelaideUnited",
+      "id": "res_74_7_AdelaideUnited",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Tue 15-Dec-2026",
@@ -1358,22 +1412,22 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 1.93,
-        "totalExpectedGoals": 2.18,
-        "bttsProbability": 0.1923,
-        "bttsNoProbability": 0.8077,
-        "over25Probability": 0.3719,
-        "under25Probability": 0.6281,
-        "homeWinProbability": 0.114,
-        "drawProbability": 0.1806,
-        "awayWinProbability": 0.768,
+        "awayExpectedGoals": 1.87,
+        "totalExpectedGoals": 2.12,
+        "bttsProbability": 0.1904,
+        "bttsNoProbability": 0.8096,
+        "over25Probability": 0.3561,
+        "under25Probability": 0.6439,
+        "homeWinProbability": 0.1154,
+        "drawProbability": 0.1892,
+        "awayWinProbability": 0.7612,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.2146
+          "probability": 0.2207
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 49,
+        "bttsConfidence": 50,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
@@ -1383,8 +1437,8 @@
           "eloWinProb": 0.257
         },
         "matchFingerprint": "74_adelaide united_brisbane_Tue 15-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-57305F18-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-421DEEAA-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,11 +1449,11 @@
       }
     },
     {
-      "id": "res_74_7_WesternSydney",
+      "id": "res_74_8_WesternSydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 13-Dec-2026",
-      "dateIso": "2026-12-20T12:00:00.000Z",
+      "dateIso": "2026-12-27T12:00:00.000Z",
       "daysAgo": 0,
       "time": "08:00",
       "homeTeam": "Western Sydney",
@@ -1414,17 +1468,17 @@
         "homeExpectedGoals": 0.7,
         "awayExpectedGoals": 4,
         "totalExpectedGoals": 4.7,
-        "bttsProbability": 0.4716,
-        "bttsNoProbability": 0.5284,
-        "over25Probability": 0.7969,
-        "under25Probability": 0.2031,
-        "homeWinProbability": 0.1937,
-        "drawProbability": 0.0623,
-        "awayWinProbability": 0.7326,
+        "bttsProbability": 0.4706,
+        "bttsNoProbability": 0.5294,
+        "over25Probability": 0.7967,
+        "under25Probability": 0.2033,
+        "homeWinProbability": 0.1956,
+        "drawProbability": 0.0622,
+        "awayWinProbability": 0.7308,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0967
+          "probability": 0.0969
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1432,13 +1486,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1792,
+          "homeElo": 1796,
           "awayElo": 1853,
-          "eloWinProb": 0.506
+          "eloWinProb": 0.512
         },
         "matchFingerprint": "74_western sydney_wellington_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-72A50841-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-15242E80-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_74_8_MelbourneVictory",
+      "id": "res_74_9_MelbourneVictory",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1465,20 +1519,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.24,
-        "awayExpectedGoals": 0.87,
-        "totalExpectedGoals": 3.11,
-        "bttsProbability": 0.5245,
-        "bttsNoProbability": 0.4755,
-        "over25Probability": 0.5988,
-        "under25Probability": 0.4012,
-        "homeWinProbability": 0.6978,
-        "drawProbability": 0.1953,
-        "awayWinProbability": 0.1738,
+        "homeExpectedGoals": 2.23,
+        "awayExpectedGoals": 0.84,
+        "totalExpectedGoals": 3.07,
+        "bttsProbability": 0.512,
+        "bttsNoProbability": 0.488,
+        "over25Probability": 0.5903,
+        "under25Probability": 0.4097,
+        "homeWinProbability": 0.7034,
+        "drawProbability": 0.1943,
+        "awayWinProbability": 0.1689,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1115
+          "probability": 0.1152
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1487,12 +1541,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1689,
-          "awayElo": 1572,
-          "eloWinProb": 0.74
+          "awayElo": 1568,
+          "eloWinProb": 0.745
         },
         "matchFingerprint": "74_melbourne victory_newcastle jets_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-4822FA05-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.035Z",
+        "auditHash": "SHA256-IMMUTABLE-268D5A7C-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1557,7 @@
       }
     },
     {
-      "id": "res_74_9_CentralCoastMariners",
+      "id": "res_74_10_CentralCoastMariners",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1524,11 +1578,11 @@
         "totalExpectedGoals": 2.47,
         "bttsProbability": 0.1995,
         "bttsNoProbability": 0.8005,
-        "over25Probability": 0.4461,
-        "under25Probability": 0.5539,
-        "homeWinProbability": 0.1201,
-        "drawProbability": 0.1442,
-        "awayWinProbability": 0.7848,
+        "over25Probability": 0.4457,
+        "under25Probability": 0.5543,
+        "homeWinProbability": 0.1439,
+        "drawProbability": 0.1444,
+        "awayWinProbability": 0.7609,
         "predictedScore": {
           "home": 0,
           "away": 2,
@@ -1540,13 +1594,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1562,
+          "homeElo": 1616,
           "awayElo": 1782,
-          "eloWinProb": 0.291
+          "eloWinProb": 0.359
         },
         "matchFingerprint": "74_central coast mariners_brisbane_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-493B404D-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.036Z",
+        "auditHash": "SHA256-IMMUTABLE-1AC4CFF-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_74_10_AucklandFC",
+      "id": "res_74_11_AucklandFC",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sat 12-Dec-2026",
@@ -1574,22 +1628,22 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.5,
-        "awayExpectedGoals": 0.48,
-        "totalExpectedGoals": 0.98,
-        "bttsProbability": 0.1564,
-        "bttsNoProbability": 0.8436,
-        "over25Probability": 0.0774,
-        "under25Probability": 0.9226,
-        "homeWinProbability": 0.3431,
-        "drawProbability": 0.4807,
-        "awayWinProbability": 0.3444,
+        "awayExpectedGoals": 0.47,
+        "totalExpectedGoals": 0.96,
+        "bttsProbability": 0.1516,
+        "bttsNoProbability": 0.8484,
+        "over25Probability": 0.0739,
+        "under25Probability": 0.9261,
+        "homeWinProbability": 0.3438,
+        "drawProbability": 0.4856,
+        "awayWinProbability": 0.3405,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.3792
+          "probability": 0.3864
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 55,
+        "bttsConfidence": 56,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 68,
         "iicdScore": 0.8,
@@ -1599,8 +1653,8 @@
           "eloWinProb": 0.487
         },
         "matchFingerprint": "74_auckland fc_sydney_Sat 12-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.600Z",
-        "auditHash": "SHA256-IMMUTABLE-41DDC184-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.036Z",
+        "auditHash": "SHA256-IMMUTABLE-708130CB-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_74_11_Perth",
+      "id": "res_74_12_Perth",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 11-Dec-2026",
@@ -1627,20 +1681,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.24,
-        "awayExpectedGoals": 0.44,
-        "totalExpectedGoals": 2.68,
-        "bttsProbability": 0.3213,
-        "bttsNoProbability": 0.6787,
-        "over25Probability": 0.4999,
-        "under25Probability": 0.5001,
-        "homeWinProbability": 0.6814,
-        "drawProbability": 0.1625,
-        "awayWinProbability": 0.2116,
+        "homeExpectedGoals": 2.22,
+        "awayExpectedGoals": 0.43,
+        "totalExpectedGoals": 2.65,
+        "bttsProbability": 0.3127,
+        "bttsNoProbability": 0.6873,
+        "over25Probability": 0.4916,
+        "under25Probability": 0.5084,
+        "homeWinProbability": 0.6815,
+        "drawProbability": 0.1635,
+        "awayWinProbability": 0.2109,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.172
+          "probability": 0.1747
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1653,8 +1707,8 @@
           "eloWinProb": 0.496
         },
         "matchFingerprint": "74_perth_melbourne city_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.601Z",
-        "auditHash": "SHA256-IMMUTABLE-26207878-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.036Z",
+        "auditHash": "SHA256-IMMUTABLE-453D72DF-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_74_12_AdelaideUnited",
+      "id": "res_74_13_AdelaideUnited",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Fri 11-Dec-2026",
@@ -1682,19 +1736,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 0.27,
-        "awayExpectedGoals": 2.03,
-        "totalExpectedGoals": 2.3,
-        "bttsProbability": 0.2061,
-        "bttsNoProbability": 0.7939,
-        "over25Probability": 0.4029,
-        "under25Probability": 0.5971,
-        "homeWinProbability": 0.1071,
-        "drawProbability": 0.1688,
-        "awayWinProbability": 0.7824,
+        "awayExpectedGoals": 1.95,
+        "totalExpectedGoals": 2.22,
+        "bttsProbability": 0.2039,
+        "bttsNoProbability": 0.7961,
+        "over25Probability": 0.381,
+        "under25Probability": 0.619,
+        "homeWinProbability": 0.1116,
+        "drawProbability": 0.1801,
+        "awayWinProbability": 0.7708,
         "predictedScore": {
           "home": 0,
-          "away": 2,
-          "probability": 0.2074
+          "away": 1,
+          "probability": 0.209
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 47,
@@ -1703,27 +1757,27 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1533,
-          "awayElo": 1799,
-          "eloWinProb": 0.239
+          "awayElo": 1792,
+          "eloWinProb": 0.247
         },
         "matchFingerprint": "74_adelaide united_macarthur fc_Fri 11-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.601Z",
-        "auditHash": "SHA256-IMMUTABLE-54141619-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.036Z",
+        "auditHash": "SHA256-IMMUTABLE-10EC16A5-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": true,
         "overUnderHit": true,
         "bothHit": true,
-        "exactScoreHit": false
+        "exactScoreHit": true
       }
     },
     {
-      "id": "res_74_13_Sydney",
+      "id": "res_74_14_Sydney",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 06-Dec-2026",
-      "dateIso": "2026-12-20T12:00:00.000Z",
+      "dateIso": "2026-12-27T12:00:00.000Z",
       "daysAgo": 0,
       "time": "06:00",
       "homeTeam": "Sydney",
@@ -1735,22 +1789,22 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.05,
-        "awayExpectedGoals": 0.76,
-        "totalExpectedGoals": 3.81,
-        "bttsProbability": 0.5039,
-        "bttsNoProbability": 0.4961,
-        "over25Probability": 0.7196,
-        "under25Probability": 0.2804,
-        "homeWinProbability": 0.7909,
-        "drawProbability": 0.1186,
-        "awayWinProbability": 0.1236,
+        "homeExpectedGoals": 3.02,
+        "awayExpectedGoals": 0.74,
+        "totalExpectedGoals": 3.76,
+        "bttsProbability": 0.4932,
+        "bttsNoProbability": 0.5068,
+        "over25Probability": 0.7118,
+        "under25Probability": 0.2882,
+        "homeWinProbability": 0.792,
+        "drawProbability": 0.1189,
+        "awayWinProbability": 0.1227,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1046
+          "probability": 0.1071
         },
-        "bttsPick": "BTTS_SI",
+        "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 40,
@@ -1761,23 +1815,23 @@
           "eloWinProb": 0.757
         },
         "matchFingerprint": "74_sydney_melbourne victory_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.601Z",
-        "auditHash": "SHA256-IMMUTABLE-6CC63667-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.036Z",
+        "auditHash": "SHA256-IMMUTABLE-41BB489C-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
-        "bttsHit": true,
+        "bttsHit": false,
         "overUnderHit": true,
-        "bothHit": true,
+        "bothHit": false,
         "exactScoreHit": false
       }
     },
     {
-      "id": "res_74_14_Wellington",
+      "id": "res_74_15_Wellington",
       "leagueId": "74",
       "leagueName": "Australia A-League",
       "dateRaw": "Sun 06-Dec-2026",
-      "dateIso": "2026-12-20T12:00:00.000Z",
+      "dateIso": "2026-12-27T12:00:00.000Z",
       "daysAgo": 0,
       "time": "02:00",
       "homeTeam": "Wellington",
@@ -1790,19 +1844,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.67,
-        "totalExpectedGoals": 5.17,
-        "bttsProbability": 0.4397,
-        "bttsNoProbability": 0.5603,
-        "over25Probability": 0.8021,
-        "under25Probability": 0.1979,
-        "homeWinProbability": 0.8711,
-        "drawProbability": 0.0428,
-        "awayWinProbability": 0.0447,
+        "awayExpectedGoals": 0.65,
+        "totalExpectedGoals": 5.15,
+        "bttsProbability": 0.4302,
+        "bttsNoProbability": 0.5698,
+        "over25Probability": 0.8005,
+        "under25Probability": 0.1995,
+        "homeWinProbability": 0.8723,
+        "drawProbability": 0.0418,
+        "awayWinProbability": 0.0442,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0975
+          "probability": 0.0995
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1815,67 +1869,13 @@
           "eloWinProb": 0.902
         },
         "matchFingerprint": "74_wellington_adelaide united_Sun 06-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.601Z",
-        "auditHash": "SHA256-IMMUTABLE-4C9444E7-2026-12-20",
+        "lockedAt": "2026-12-21T14:44:58.036Z",
+        "auditHash": "SHA256-IMMUTABLE-29546F61-2026-12-21",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": false,
         "overUnderHit": true,
-        "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_74_15_WesternSydney",
-      "leagueId": "74",
-      "leagueName": "Australia A-League",
-      "dateRaw": "Sat 05-Dec-2026",
-      "dateIso": "2026-12-26T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "08:40",
-      "homeTeam": "Western Sydney",
-      "awayTeam": "Perth",
-      "score": "1-0",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "totalGoals": 1,
-      "actualBtts": false,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 4.02,
-        "awayExpectedGoals": 0.99,
-        "totalExpectedGoals": 5,
-        "bttsProbability": 0.5844,
-        "bttsNoProbability": 0.4156,
-        "over25Probability": 0.8234,
-        "under25Probability": 0.1766,
-        "homeWinProbability": 0.8043,
-        "drawProbability": 0.0778,
-        "awayWinProbability": 0.1112,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.0729
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.65,
-        "eloBlend": {
-          "homeElo": 1792,
-          "awayElo": 1653,
-          "eloWinProb": 0.764
-        },
-        "matchFingerprint": "74_western sydney_perth_Sat 05-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-20T12:04:22.601Z",
-        "auditHash": "SHA256-IMMUTABLE-60B433A8-2026-12-20",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": false,
         "bothHit": false,
         "exactScoreHit": false
       }
@@ -1944,39 +1944,8 @@
       "sntF": 6,
       "sntA": 4
     },
-    "Macarthur FC": {
-      "pos": 3,
-      "team": "Macarthur FC",
-      "p": 7,
-      "hw": 2,
-      "hd": 1,
-      "hl": 1,
-      "hf": 5,
-      "ha": 3,
-      "aw": 2,
-      "ad": 1,
-      "al": 0,
-      "af": 4,
-      "aa": 2,
-      "gd": 4,
-      "pts": 14,
-      "ppg": 2,
-      "form": "",
-      "ycF": 1.3,
-      "ycA": 1.3,
-      "rcF": 0,
-      "rcA": 0,
-      "psF": 46,
-      "psA": 54,
-      "cF": 3.7,
-      "cA": 7,
-      "stF": 3.7,
-      "stA": 4,
-      "sntF": 1.3,
-      "sntA": 7.3
-    },
     "Western Sydney": {
-      "pos": 4,
+      "pos": 3,
       "team": "Western Sydney",
       "p": 8,
       "hw": 3,
@@ -1993,6 +1962,37 @@
       "pts": 14,
       "ppg": 1.75,
       "form": ""
+    },
+    "Macarthur FC": {
+      "pos": 4,
+      "team": "Macarthur FC",
+      "p": 8,
+      "hw": 2,
+      "hd": 1,
+      "hl": 2,
+      "hf": 7,
+      "ha": 6,
+      "aw": 2,
+      "ad": 1,
+      "al": 0,
+      "af": 4,
+      "aa": 2,
+      "gd": 3,
+      "pts": 14,
+      "ppg": 1.75,
+      "form": "",
+      "ycF": 1.3,
+      "ycA": 1.3,
+      "rcF": 0,
+      "rcA": 0,
+      "psF": 46,
+      "psA": 54,
+      "cF": 3.7,
+      "cA": 7,
+      "stF": 3.7,
+      "stA": 4,
+      "sntF": 1.3,
+      "sntA": 7.3
     },
     "Brisbane": {
       "pos": 5,
@@ -2149,8 +2149,39 @@
       "sntF": 3.2,
       "sntA": 6.4
     },
-    "Newcastle Jets": {
+    "Central Coast Mariners": {
       "pos": 10,
+      "team": "Central Coast Mariners",
+      "p": 8,
+      "hw": 0,
+      "hd": 2,
+      "hl": 2,
+      "hf": 4,
+      "ha": 6,
+      "aw": 1,
+      "ad": 1,
+      "al": 2,
+      "af": 5,
+      "aa": 9,
+      "gd": -6,
+      "pts": 6,
+      "ppg": 0.75,
+      "form": "",
+      "ycF": 1.3,
+      "ycA": 0.5,
+      "rcF": 0.3,
+      "rcA": 0.3,
+      "psF": 53,
+      "psA": 47,
+      "cF": 3.8,
+      "cA": 5.5,
+      "stF": 5,
+      "stA": 5.8,
+      "sntF": 4.8,
+      "sntA": 5.3
+    },
+    "Newcastle Jets": {
+      "pos": 11,
       "team": "Newcastle Jets",
       "p": 6,
       "hw": 0,
@@ -2179,37 +2210,6 @@
       "stA": 4.3,
       "sntF": 5.3,
       "sntA": 6.8
-    },
-    "Central Coast Mariners": {
-      "pos": 11,
-      "team": "Central Coast Mariners",
-      "p": 7,
-      "hw": 0,
-      "hd": 2,
-      "hl": 2,
-      "hf": 4,
-      "ha": 6,
-      "aw": 0,
-      "ad": 1,
-      "al": 2,
-      "af": 2,
-      "aa": 7,
-      "gd": -7,
-      "pts": 3,
-      "ppg": 0.42,
-      "form": "",
-      "ycF": 1.7,
-      "ycA": 0.7,
-      "rcF": 0.3,
-      "rcA": 0.3,
-      "psF": 57,
-      "psA": 43,
-      "cF": 3.7,
-      "cA": 3.7,
-      "stF": 4.7,
-      "stA": 5,
-      "sntF": 4.7,
-      "sntA": 3.3
     },
     "Adelaide United": {
       "pos": 12,
@@ -2249,28 +2249,28 @@
     "bttsHits": 10,
     "bttsAccuracy": 66.7,
     "overUnderEvaluated": 15,
-    "overUnderHits": 13,
-    "overUnderAccuracy": 86.7,
-    "overallAccuracy": 76.7,
-    "exactScoreHits": 2,
-    "exactScoreAccuracy": 13.3,
+    "overUnderHits": 14,
+    "overUnderAccuracy": 93.3,
+    "overallAccuracy": 80,
+    "exactScoreHits": 3,
+    "exactScoreAccuracy": 20,
     "confusionMatrix": {
       "btts": {
         "predictedYesActualYes": 3,
-        "predictedYesActualNo": 1,
-        "predictedNoActualYes": 4,
+        "predictedYesActualNo": 0,
+        "predictedNoActualYes": 5,
         "predictedNoActualNo": 7
       },
       "overUnder": {
-        "predictedOverActualOver": 6,
-        "predictedOverActualUnder": 1,
+        "predictedOverActualOver": 7,
+        "predictedOverActualUnder": 0,
         "predictedUnderActualOver": 1,
         "predictedUnderActualUnder": 7
       }
     },
-    "logLoss": 0.5517,
-    "brierScore": 0.1839,
-    "simulatedRoi": 46.4
+    "logLoss": 0.4935,
+    "brierScore": 0.1583,
+    "simulatedRoi": 52.8
   },
   "parameters": {
     "homeAdvantage": 1.18,
