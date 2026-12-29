@@ -1,251 +1,38 @@
 {
   "leagueId": "37",
   "leagueName": "Primeira Liga",
-  "timestamp": "2026-12-28T15:58:44.115Z",
+  "timestamp": "2026-12-29T14:47:08.869Z",
   "fixtures": [
     {
-      "id": "fix_37_1_Maritimo",
-      "leagueId": "37",
-      "leagueName": "Primeira Liga",
-      "dateRaw": "Mon 28/12",
-      "dateIso": "2026-12-28T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "18:00",
-      "homeTeam": "Maritimo",
-      "awayTeam": "Braga",
-      "odds": {
-        "home": 4.9,
-        "draw": 3.9,
-        "away": 1.75
-      },
-      "prediction": {
-        "homeExpectedGoals": 0.65,
-        "awayExpectedGoals": 1.98,
-        "totalExpectedGoals": 2.63,
-        "bttsProbability": 0.4161,
-        "bttsNoProbability": 0.5839,
-        "over25Probability": 0.4886,
-        "under25Probability": 0.5114,
-        "homeWinProbability": 0.1835,
-        "drawProbability": 0.2097,
-        "awayWinProbability": 0.6795,
-        "predictedScore": {
-          "home": 0,
-          "away": 2,
-          "probability": 0.1417
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1519,
-          "awayElo": 1709,
-          "eloWinProb": 0.327
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 0.65,
-        "awayExpectedGoals": 1.98,
-        "totalExpectedGoals": 2.63,
-        "bttsProbability": 0.4161,
-        "bttsNoProbability": 0.5839,
-        "over25Probability": 0.4886,
-        "under25Probability": 0.5114,
-        "homeWinProbability": 0.1835,
-        "drawProbability": 0.2097,
-        "awayWinProbability": 0.6795,
-        "predictedScore": {
-          "home": 0,
-          "away": 2,
-          "probability": 0.1417
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1519,
-          "awayElo": 1709,
-          "eloWinProb": 0.327
-        }
-      },
-      "confidenceScore": 58
-    },
-    {
-      "id": "fix_37_2_GilVicente",
-      "leagueId": "37",
-      "leagueName": "Primeira Liga",
-      "dateRaw": "Mon 28/12",
-      "dateIso": "2026-12-28T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "18:45",
-      "homeTeam": "Gil Vicente",
-      "awayTeam": "Arouca",
-      "odds": {
-        "home": 2.13,
-        "draw": 3.44,
-        "away": 3.69
-      },
-      "prediction": {
-        "homeExpectedGoals": 0.96,
-        "awayExpectedGoals": 0.6,
-        "totalExpectedGoals": 1.56,
-        "bttsProbability": 0.2855,
-        "bttsNoProbability": 0.7145,
-        "over25Probability": 0.2059,
-        "under25Probability": 0.7941,
-        "homeWinProbability": 0.481,
-        "drawProbability": 0.3647,
-        "awayWinProbability": 0.282,
-        "predictedScore": {
-          "home": 0,
-          "away": 0,
-          "probability": 0.2178
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1699,
-          "awayElo": 1698,
-          "eloWinProb": 0.594
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 0.96,
-        "awayExpectedGoals": 0.6,
-        "totalExpectedGoals": 1.56,
-        "bttsProbability": 0.2855,
-        "bttsNoProbability": 0.7145,
-        "over25Probability": 0.2059,
-        "under25Probability": 0.7941,
-        "homeWinProbability": 0.481,
-        "drawProbability": 0.3647,
-        "awayWinProbability": 0.282,
-        "predictedScore": {
-          "home": 0,
-          "away": 0,
-          "probability": 0.2178
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 47,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1699,
-          "awayElo": 1698,
-          "eloWinProb": 0.594
-        }
-      },
-      "confidenceScore": 79
-    },
-    {
-      "id": "fix_37_3_Porto",
-      "leagueId": "37",
-      "leagueName": "Primeira Liga",
-      "dateRaw": "Mon 28/12",
-      "dateIso": "2026-12-28T12:00:00.000Z",
-      "daysFromNow": 0,
-      "time": "20:45",
-      "homeTeam": "Porto",
-      "awayTeam": "CD Nacional",
-      "odds": {
-        "home": 1.09,
-        "draw": 12.1,
-        "away": 30
-      },
-      "prediction": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.24,
-        "totalExpectedGoals": 4.74,
-        "bttsProbability": 0.1958,
-        "bttsNoProbability": 0.8042,
-        "over25Probability": 0.7655,
-        "under25Probability": 0.2345,
-        "homeWinProbability": 0.8887,
-        "drawProbability": 0.0224,
-        "awayWinProbability": 0.0405,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1487
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 49,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1904,
-          "awayElo": 1605,
-          "eloWinProb": 0.89
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.24,
-        "totalExpectedGoals": 4.74,
-        "bttsProbability": 0.1958,
-        "bttsNoProbability": 0.8042,
-        "over25Probability": 0.7655,
-        "under25Probability": 0.2345,
-        "homeWinProbability": 0.8887,
-        "drawProbability": 0.0224,
-        "awayWinProbability": 0.0405,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1487
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 49,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 42,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1904,
-          "awayElo": 1605,
-          "eloWinProb": 0.89
-        }
-      },
-      "confidenceScore": 80
-    },
-    {
-      "id": "fix_37_4_CasaPia",
+      "id": "fix_37_1_CasaPia",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Tue 29/12",
       "dateIso": "2026-12-29T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "18:45",
       "homeTeam": "Casa Pia",
       "awayTeam": "Famalicao",
       "odds": {
-        "home": 3.12,
-        "draw": 3.46,
-        "away": 2.38
+        "home": 2.98,
+        "draw": 3.38,
+        "away": 2.5
       },
       "prediction": {
         "homeExpectedGoals": 0.33,
-        "awayExpectedGoals": 3.25,
-        "totalExpectedGoals": 3.57,
-        "bttsProbability": 0.2644,
-        "bttsNoProbability": 0.7356,
-        "over25Probability": 0.6744,
-        "under25Probability": 0.3256,
-        "homeWinProbability": 0.1685,
-        "drawProbability": 0.0702,
-        "awayWinProbability": 0.774,
+        "awayExpectedGoals": 3.24,
+        "totalExpectedGoals": 3.56,
+        "bttsProbability": 0.2657,
+        "bttsNoProbability": 0.7343,
+        "over25Probability": 0.6731,
+        "under25Probability": 0.3269,
+        "homeWinProbability": 0.1702,
+        "drawProbability": 0.071,
+        "awayWinProbability": 0.7721,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1601
+          "probability": 0.1599
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -253,26 +40,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1535,
-          "awayElo": 1633,
-          "eloWinProb": 0.453
+          "homeElo": 1531,
+          "awayElo": 1626,
+          "eloWinProb": 0.457
         }
       },
       "pred": {
         "homeExpectedGoals": 0.33,
-        "awayExpectedGoals": 3.25,
-        "totalExpectedGoals": 3.57,
-        "bttsProbability": 0.2644,
-        "bttsNoProbability": 0.7356,
-        "over25Probability": 0.6744,
-        "under25Probability": 0.3256,
-        "homeWinProbability": 0.1685,
-        "drawProbability": 0.0702,
-        "awayWinProbability": 0.774,
+        "awayExpectedGoals": 3.24,
+        "totalExpectedGoals": 3.56,
+        "bttsProbability": 0.2657,
+        "bttsNoProbability": 0.7343,
+        "over25Probability": 0.6731,
+        "under25Probability": 0.3269,
+        "homeWinProbability": 0.1702,
+        "drawProbability": 0.071,
+        "awayWinProbability": 0.7721,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1601
+          "probability": 0.1599
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -280,43 +67,43 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1535,
-          "awayElo": 1633,
-          "eloWinProb": 0.453
+          "homeElo": 1531,
+          "awayElo": 1626,
+          "eloWinProb": 0.457
         }
       },
-      "confidenceScore": 74
+      "confidenceScore": 73
     },
     {
-      "id": "fix_37_5_Benfica",
+      "id": "fix_37_2_Benfica",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Tue 29/12",
       "dateIso": "2026-12-29T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "20:45",
       "homeTeam": "Benfica",
       "awayTeam": "Sporting Lisbon",
       "odds": {
-        "home": 1.73,
-        "draw": 4.27,
-        "away": 4.58
+        "home": 1.76,
+        "draw": 4.11,
+        "away": 4.54
       },
       "prediction": {
-        "homeExpectedGoals": 2.12,
-        "awayExpectedGoals": 1.29,
+        "homeExpectedGoals": 2.11,
+        "awayExpectedGoals": 1.3,
         "totalExpectedGoals": 3.41,
-        "bttsProbability": 0.6417,
-        "bttsNoProbability": 0.3583,
+        "bttsProbability": 0.6429,
+        "bttsNoProbability": 0.3571,
         "over25Probability": 0.6603,
         "under25Probability": 0.3397,
-        "homeWinProbability": 0.6094,
-        "drawProbability": 0.2184,
-        "awayWinProbability": 0.2476,
+        "homeWinProbability": 0.606,
+        "drawProbability": 0.2191,
+        "awayWinProbability": 0.2505,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0958
+          "probability": 0.096
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -324,26 +111,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1901,
-          "awayElo": 1814,
-          "eloWinProb": 0.706
+          "homeElo": 1885,
+          "awayElo": 1801,
+          "eloWinProb": 0.702
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.12,
-        "awayExpectedGoals": 1.29,
+        "homeExpectedGoals": 2.11,
+        "awayExpectedGoals": 1.3,
         "totalExpectedGoals": 3.41,
-        "bttsProbability": 0.6417,
-        "bttsNoProbability": 0.3583,
+        "bttsProbability": 0.6429,
+        "bttsNoProbability": 0.3571,
         "over25Probability": 0.6603,
         "under25Probability": 0.3397,
-        "homeWinProbability": 0.6094,
-        "drawProbability": 0.2184,
-        "awayWinProbability": 0.2476,
+        "homeWinProbability": 0.606,
+        "drawProbability": 0.2191,
+        "awayWinProbability": 0.2505,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0958
+          "probability": 0.096
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -351,43 +138,43 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1901,
-          "awayElo": 1814,
-          "eloWinProb": 0.706
+          "homeElo": 1885,
+          "awayElo": 1801,
+          "eloWinProb": 0.702
         }
       },
       "confidenceScore": 66
     },
     {
-      "id": "fix_37_6_Estoril-Praia",
+      "id": "fix_37_3_Estoril-Praia",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Wed 30/12",
       "dateIso": "2026-12-30T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "20:15",
       "homeTeam": "Estoril-Praia",
       "awayTeam": "Alverca",
       "odds": {
-        "home": 2.76,
+        "home": 2.64,
         "draw": 3.44,
-        "away": 2.64
+        "away": 2.76
       },
       "prediction": {
         "homeExpectedGoals": 0.71,
-        "awayExpectedGoals": 1.63,
+        "awayExpectedGoals": 1.62,
         "totalExpectedGoals": 2.34,
-        "bttsProbability": 0.4149,
-        "bttsNoProbability": 0.5851,
-        "over25Probability": 0.4148,
-        "under25Probability": 0.5852,
-        "homeWinProbability": 0.2291,
-        "drawProbability": 0.2573,
-        "awayWinProbability": 0.6034,
+        "bttsProbability": 0.4163,
+        "bttsNoProbability": 0.5837,
+        "over25Probability": 0.4136,
+        "under25Probability": 0.5864,
+        "homeWinProbability": 0.2332,
+        "drawProbability": 0.2589,
+        "awayWinProbability": 0.5983,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1504
+          "probability": 0.15
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -395,26 +182,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1492,
-          "awayElo": 1649,
-          "eloWinProb": 0.371
+          "homeElo": 1490,
+          "awayElo": 1642,
+          "eloWinProb": 0.377
         }
       },
       "pred": {
         "homeExpectedGoals": 0.71,
-        "awayExpectedGoals": 1.63,
+        "awayExpectedGoals": 1.62,
         "totalExpectedGoals": 2.34,
-        "bttsProbability": 0.4149,
-        "bttsNoProbability": 0.5851,
-        "over25Probability": 0.4148,
-        "under25Probability": 0.5852,
-        "homeWinProbability": 0.2291,
-        "drawProbability": 0.2573,
-        "awayWinProbability": 0.6034,
+        "bttsProbability": 0.4163,
+        "bttsNoProbability": 0.5837,
+        "over25Probability": 0.4136,
+        "under25Probability": 0.5864,
+        "homeWinProbability": 0.2332,
+        "drawProbability": 0.2589,
+        "awayWinProbability": 0.5983,
         "predictedScore": {
           "home": 0,
           "away": 1,
-          "probability": 0.1504
+          "probability": 0.15
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -422,20 +209,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1492,
-          "awayElo": 1649,
-          "eloWinProb": 0.371
+          "homeElo": 1490,
+          "awayElo": 1642,
+          "eloWinProb": 0.377
         }
       },
       "confidenceScore": 59
     },
     {
-      "id": "fix_37_7_SportingLisbon",
+      "id": "fix_37_4_SportingLisbon",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sat 02/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "20:30",
       "homeTeam": "Sporting Lisbon",
       "awayTeam": "Santa Clara",
@@ -446,15 +233,15 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.23,
-        "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 2.3,
-        "bttsProbability": 0.4738,
-        "bttsNoProbability": 0.5262,
-        "over25Probability": 0.4049,
-        "under25Probability": 0.5951,
-        "homeWinProbability": 0.4814,
-        "drawProbability": 0.2982,
-        "awayWinProbability": 0.3247,
+        "awayExpectedGoals": 1.08,
+        "totalExpectedGoals": 2.31,
+        "bttsProbability": 0.4744,
+        "bttsNoProbability": 0.5256,
+        "over25Probability": 0.4054,
+        "under25Probability": 0.5946,
+        "homeWinProbability": 0.4794,
+        "drawProbability": 0.2981,
+        "awayWinProbability": 0.3268,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -466,22 +253,22 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1814,
-          "awayElo": 1769,
-          "eloWinProb": 0.653
+          "homeElo": 1801,
+          "awayElo": 1758,
+          "eloWinProb": 0.651
         }
       },
       "pred": {
         "homeExpectedGoals": 1.23,
-        "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 2.3,
-        "bttsProbability": 0.4738,
-        "bttsNoProbability": 0.5262,
-        "over25Probability": 0.4049,
-        "under25Probability": 0.5951,
-        "homeWinProbability": 0.4814,
-        "drawProbability": 0.2982,
-        "awayWinProbability": 0.3247,
+        "awayExpectedGoals": 1.08,
+        "totalExpectedGoals": 2.31,
+        "bttsProbability": 0.4744,
+        "bttsNoProbability": 0.5256,
+        "over25Probability": 0.4054,
+        "under25Probability": 0.5946,
+        "homeWinProbability": 0.4794,
+        "drawProbability": 0.2981,
+        "awayWinProbability": 0.3268,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -493,39 +280,39 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1814,
-          "awayElo": 1769,
-          "eloWinProb": 0.653
+          "homeElo": 1801,
+          "awayElo": 1758,
+          "eloWinProb": 0.651
         }
       },
-      "confidenceScore": 60
+      "confidenceScore": 59
     },
     {
-      "id": "fix_37_8_Moreirense",
+      "id": "fix_37_5_Moreirense",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 03/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "15:30",
       "homeTeam": "Moreirense",
       "awayTeam": "Academico de Viseu",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 2.64,
+        "draw": 3.21,
+        "away": 2.93
       },
       "prediction": {
-        "homeExpectedGoals": 1.4,
-        "awayExpectedGoals": 2.12,
+        "homeExpectedGoals": 1.41,
+        "awayExpectedGoals": 2.11,
         "totalExpectedGoals": 3.52,
-        "bttsProbability": 0.6677,
-        "bttsNoProbability": 0.3323,
-        "over25Probability": 0.6814,
-        "under25Probability": 0.3186,
-        "homeWinProbability": 0.3352,
-        "drawProbability": 0.2195,
-        "awayWinProbability": 0.5211,
+        "bttsProbability": 0.6686,
+        "bttsNoProbability": 0.3314,
+        "over25Probability": 0.6817,
+        "under25Probability": 0.3183,
+        "homeWinProbability": 0.3373,
+        "drawProbability": 0.2198,
+        "awayWinProbability": 0.5187,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -537,22 +324,22 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1598,
-          "awayElo": 1664,
-          "eloWinProb": 0.499
+          "homeElo": 1592,
+          "awayElo": 1656,
+          "eloWinProb": 0.501
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.4,
-        "awayExpectedGoals": 2.12,
+        "homeExpectedGoals": 1.41,
+        "awayExpectedGoals": 2.11,
         "totalExpectedGoals": 3.52,
-        "bttsProbability": 0.6677,
-        "bttsNoProbability": 0.3323,
-        "over25Probability": 0.6814,
-        "under25Probability": 0.3186,
-        "homeWinProbability": 0.3352,
-        "drawProbability": 0.2195,
-        "awayWinProbability": 0.5211,
+        "bttsProbability": 0.6686,
+        "bttsNoProbability": 0.3314,
+        "over25Probability": 0.6817,
+        "under25Probability": 0.3183,
+        "homeWinProbability": 0.3373,
+        "drawProbability": 0.2198,
+        "awayWinProbability": 0.5187,
         "predictedScore": {
           "home": 1,
           "away": 1,
@@ -564,43 +351,43 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1598,
-          "awayElo": 1664,
-          "eloWinProb": 0.499
+          "homeElo": 1592,
+          "awayElo": 1656,
+          "eloWinProb": 0.501
         }
       },
       "confidenceScore": 68
     },
     {
-      "id": "fix_37_9_VitoriaGuimaraes",
+      "id": "fix_37_6_VitoriaGuimaraes",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 03/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "20:30",
       "homeTeam": "Vitoria Guimaraes",
       "awayTeam": "Rio Ave",
       "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
+        "home": 1.65,
+        "draw": 4,
+        "away": 5.73
       },
       "prediction": {
         "homeExpectedGoals": 1.64,
         "awayExpectedGoals": 0.33,
         "totalExpectedGoals": 1.97,
-        "bttsProbability": 0.2301,
-        "bttsNoProbability": 0.7699,
-        "over25Probability": 0.3136,
-        "under25Probability": 0.6864,
-        "homeWinProbability": 0.6968,
-        "drawProbability": 0.2354,
+        "bttsProbability": 0.2304,
+        "bttsNoProbability": 0.7696,
+        "over25Probability": 0.3141,
+        "under25Probability": 0.6859,
+        "homeWinProbability": 0.697,
+        "drawProbability": 0.2351,
         "awayWinProbability": 0.15,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2248
+          "probability": 0.2246
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 43,
@@ -608,8 +395,8 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1615,
-          "awayElo": 1539,
+          "homeElo": 1610,
+          "awayElo": 1534,
           "eloWinProb": 0.692
         }
       },
@@ -617,17 +404,17 @@
         "homeExpectedGoals": 1.64,
         "awayExpectedGoals": 0.33,
         "totalExpectedGoals": 1.97,
-        "bttsProbability": 0.2301,
-        "bttsNoProbability": 0.7699,
-        "over25Probability": 0.3136,
-        "under25Probability": 0.6864,
-        "homeWinProbability": 0.6968,
-        "drawProbability": 0.2354,
+        "bttsProbability": 0.2304,
+        "bttsNoProbability": 0.7696,
+        "over25Probability": 0.3141,
+        "under25Probability": 0.6859,
+        "homeWinProbability": 0.697,
+        "drawProbability": 0.2351,
         "awayWinProbability": 0.15,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2248
+          "probability": 0.2246
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 43,
@@ -635,20 +422,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1615,
-          "awayElo": 1539,
+          "homeElo": 1610,
+          "awayElo": 1534,
           "eloWinProb": 0.692
         }
       },
       "confidenceScore": 77
     },
     {
-      "id": "fix_37_10_Estoril-Praia",
+      "id": "fix_37_7_Estoril-Praia",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Mon 04/01",
-      "dateIso": "2026-12-28T12:00:00.000Z",
-      "daysFromNow": 0,
+      "dateIso": "2027-01-04T12:00:00.000Z",
+      "daysFromNow": 6,
       "time": "20:15",
       "homeTeam": "Estoril-Praia",
       "awayTeam": "Maritimo",
@@ -658,20 +445,20 @@
         "away": 3.52
       },
       "prediction": {
-        "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 0.93,
+        "homeExpectedGoals": 1.27,
+        "awayExpectedGoals": 0.92,
         "totalExpectedGoals": 2.19,
-        "bttsProbability": 0.4406,
-        "bttsNoProbability": 0.5594,
-        "over25Probability": 0.3733,
-        "under25Probability": 0.6267,
-        "homeWinProbability": 0.4743,
-        "drawProbability": 0.303,
-        "awayWinProbability": 0.3288,
+        "bttsProbability": 0.4405,
+        "bttsNoProbability": 0.5595,
+        "over25Probability": 0.3749,
+        "under25Probability": 0.6251,
+        "homeWinProbability": 0.4819,
+        "drawProbability": 0.3017,
+        "awayWinProbability": 0.3219,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1391
+          "probability": 0.1385
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -679,26 +466,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1492,
-          "awayElo": 1519,
-          "eloWinProb": 0.554
+          "homeElo": 1490,
+          "awayElo": 1510,
+          "eloWinProb": 0.564
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 0.93,
+        "homeExpectedGoals": 1.27,
+        "awayExpectedGoals": 0.92,
         "totalExpectedGoals": 2.19,
-        "bttsProbability": 0.4406,
-        "bttsNoProbability": 0.5594,
-        "over25Probability": 0.3733,
-        "under25Probability": 0.6267,
-        "homeWinProbability": 0.4743,
-        "drawProbability": 0.303,
-        "awayWinProbability": 0.3288,
+        "bttsProbability": 0.4405,
+        "bttsNoProbability": 0.5595,
+        "over25Probability": 0.3749,
+        "under25Probability": 0.6251,
+        "homeWinProbability": 0.4819,
+        "drawProbability": 0.3017,
+        "awayWinProbability": 0.3219,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1391
+          "probability": 0.1385
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -706,20 +493,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1492,
-          "awayElo": 1519,
-          "eloWinProb": 0.554
+          "homeElo": 1490,
+          "awayElo": 1510,
+          "eloWinProb": 0.564
         }
       },
       "confidenceScore": 63
     },
     {
-      "id": "fix_37_11_Alverca",
+      "id": "fix_37_8_Alverca",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 10/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "15:30",
       "homeTeam": "Alverca",
       "awayTeam": "Maritimo",
@@ -729,20 +516,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.96,
+        "homeExpectedGoals": 2.97,
         "awayExpectedGoals": 0.8,
-        "totalExpectedGoals": 3.76,
-        "bttsProbability": 0.5184,
-        "bttsNoProbability": 0.4816,
-        "over25Probability": 0.713,
-        "under25Probability": 0.287,
-        "homeWinProbability": 0.7801,
-        "drawProbability": 0.1276,
-        "awayWinProbability": 0.1298,
+        "totalExpectedGoals": 3.77,
+        "bttsProbability": 0.5179,
+        "bttsNoProbability": 0.4821,
+        "over25Probability": 0.7145,
+        "under25Probability": 0.2855,
+        "homeWinProbability": 0.7819,
+        "drawProbability": 0.1266,
+        "awayWinProbability": 0.1285,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1023
+          "probability": 0.102
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -750,26 +537,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1649,
-          "awayElo": 1519,
-          "eloWinProb": 0.754
+          "homeElo": 1642,
+          "awayElo": 1510,
+          "eloWinProb": 0.757
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.96,
+        "homeExpectedGoals": 2.97,
         "awayExpectedGoals": 0.8,
-        "totalExpectedGoals": 3.76,
-        "bttsProbability": 0.5184,
-        "bttsNoProbability": 0.4816,
-        "over25Probability": 0.713,
-        "under25Probability": 0.287,
-        "homeWinProbability": 0.7801,
-        "drawProbability": 0.1276,
-        "awayWinProbability": 0.1298,
+        "totalExpectedGoals": 3.77,
+        "bttsProbability": 0.5179,
+        "bttsNoProbability": 0.4821,
+        "over25Probability": 0.7145,
+        "under25Probability": 0.2855,
+        "homeWinProbability": 0.7819,
+        "drawProbability": 0.1266,
+        "awayWinProbability": 0.1285,
         "predictedScore": {
           "home": 2,
           "away": 0,
-          "probability": 0.1023
+          "probability": 0.102
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -777,20 +564,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1649,
-          "awayElo": 1519,
-          "eloWinProb": 0.754
+          "homeElo": 1642,
+          "awayElo": 1510,
+          "eloWinProb": 0.757
         }
       },
       "confidenceScore": 71
     },
     {
-      "id": "fix_37_12_CDNacional",
+      "id": "fix_37_9_CDNacional",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 10/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "15:30",
       "homeTeam": "CD Nacional",
       "awayTeam": "Gil Vicente",
@@ -801,15 +588,15 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.59,
-        "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 2.15,
-        "bttsProbability": 0.3596,
-        "bttsNoProbability": 0.6404,
-        "over25Probability": 0.3627,
-        "under25Probability": 0.6373,
-        "homeWinProbability": 0.2476,
-        "drawProbability": 0.2653,
-        "awayWinProbability": 0.5798,
+        "awayExpectedGoals": 1.58,
+        "totalExpectedGoals": 2.16,
+        "bttsProbability": 0.358,
+        "bttsNoProbability": 0.642,
+        "over25Probability": 0.3667,
+        "under25Probability": 0.6333,
+        "homeWinProbability": 0.2402,
+        "drawProbability": 0.2614,
+        "awayWinProbability": 0.5897,
         "predictedScore": {
           "home": 0,
           "away": 1,
@@ -821,22 +608,22 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1605,
-          "awayElo": 1699,
-          "eloWinProb": 0.458
+          "homeElo": 1592,
+          "awayElo": 1695,
+          "eloWinProb": 0.446
         }
       },
       "pred": {
         "homeExpectedGoals": 0.59,
-        "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 2.15,
-        "bttsProbability": 0.3596,
-        "bttsNoProbability": 0.6404,
-        "over25Probability": 0.3627,
-        "under25Probability": 0.6373,
-        "homeWinProbability": 0.2476,
-        "drawProbability": 0.2653,
-        "awayWinProbability": 0.5798,
+        "awayExpectedGoals": 1.58,
+        "totalExpectedGoals": 2.16,
+        "bttsProbability": 0.358,
+        "bttsNoProbability": 0.642,
+        "over25Probability": 0.3667,
+        "under25Probability": 0.6333,
+        "homeWinProbability": 0.2402,
+        "drawProbability": 0.2614,
+        "awayWinProbability": 0.5897,
         "predictedScore": {
           "home": 0,
           "away": 1,
@@ -848,20 +635,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1605,
-          "awayElo": 1699,
-          "eloWinProb": 0.458
+          "homeElo": 1592,
+          "awayElo": 1695,
+          "eloWinProb": 0.446
         }
       },
       "confidenceScore": 64
     },
     {
-      "id": "fix_37_13_AcademicodeViseu",
+      "id": "fix_37_10_AcademicodeViseu",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 10/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "18:00",
       "homeTeam": "Academico de Viseu",
       "awayTeam": "Casa Pia",
@@ -874,17 +661,17 @@
         "homeExpectedGoals": 1.13,
         "awayExpectedGoals": 0.81,
         "totalExpectedGoals": 1.94,
-        "bttsProbability": 0.3837,
-        "bttsNoProbability": 0.6163,
-        "over25Probability": 0.3076,
-        "under25Probability": 0.6924,
-        "homeWinProbability": 0.5395,
-        "drawProbability": 0.3239,
-        "awayWinProbability": 0.25,
+        "bttsProbability": 0.3845,
+        "bttsNoProbability": 0.6155,
+        "over25Probability": 0.3077,
+        "under25Probability": 0.6923,
+        "homeWinProbability": 0.5358,
+        "drawProbability": 0.3243,
+        "awayWinProbability": 0.2533,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1548
+          "probability": 0.154
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -892,26 +679,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1664,
-          "awayElo": 1535,
-          "eloWinProb": 0.753
+          "homeElo": 1656,
+          "awayElo": 1531,
+          "eloWinProb": 0.749
         }
       },
       "pred": {
         "homeExpectedGoals": 1.13,
         "awayExpectedGoals": 0.81,
         "totalExpectedGoals": 1.94,
-        "bttsProbability": 0.3837,
-        "bttsNoProbability": 0.6163,
-        "over25Probability": 0.3076,
-        "under25Probability": 0.6924,
-        "homeWinProbability": 0.5395,
-        "drawProbability": 0.3239,
-        "awayWinProbability": 0.25,
+        "bttsProbability": 0.3845,
+        "bttsNoProbability": 0.6155,
+        "over25Probability": 0.3077,
+        "under25Probability": 0.6923,
+        "homeWinProbability": 0.5358,
+        "drawProbability": 0.3243,
+        "awayWinProbability": 0.2533,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.1548
+          "probability": 0.154
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -919,20 +706,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1664,
-          "awayElo": 1535,
-          "eloWinProb": 0.753
+          "homeElo": 1656,
+          "awayElo": 1531,
+          "eloWinProb": 0.749
         }
       },
       "confidenceScore": 69
     },
     {
-      "id": "fix_37_14_Arouca",
+      "id": "fix_37_11_Arouca",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 10/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "18:00",
       "homeTeam": "Arouca",
       "awayTeam": "Benfica",
@@ -942,20 +729,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.85,
-        "awayExpectedGoals": 2.12,
-        "totalExpectedGoals": 2.98,
-        "bttsProbability": 0.5099,
-        "bttsNoProbability": 0.4901,
-        "over25Probability": 0.5702,
-        "under25Probability": 0.4298,
-        "homeWinProbability": 0.1958,
-        "drawProbability": 0.2055,
-        "awayWinProbability": 0.6696,
+        "homeExpectedGoals": 0.88,
+        "awayExpectedGoals": 2.09,
+        "totalExpectedGoals": 2.96,
+        "bttsProbability": 0.5158,
+        "bttsNoProbability": 0.4842,
+        "over25Probability": 0.5672,
+        "under25Probability": 0.4328,
+        "homeWinProbability": 0.2062,
+        "drawProbability": 0.2103,
+        "awayWinProbability": 0.6562,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.1149
+          "probability": 0.1126
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -963,26 +750,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1698,
-          "awayElo": 1901,
-          "eloWinProb": 0.311
+          "homeElo": 1694,
+          "awayElo": 1885,
+          "eloWinProb": 0.326
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.85,
-        "awayExpectedGoals": 2.12,
-        "totalExpectedGoals": 2.98,
-        "bttsProbability": 0.5099,
-        "bttsNoProbability": 0.4901,
-        "over25Probability": 0.5702,
-        "under25Probability": 0.4298,
-        "homeWinProbability": 0.1958,
-        "drawProbability": 0.2055,
-        "awayWinProbability": 0.6696,
+        "homeExpectedGoals": 0.88,
+        "awayExpectedGoals": 2.09,
+        "totalExpectedGoals": 2.96,
+        "bttsProbability": 0.5158,
+        "bttsNoProbability": 0.4842,
+        "over25Probability": 0.5672,
+        "under25Probability": 0.4328,
+        "homeWinProbability": 0.2062,
+        "drawProbability": 0.2103,
+        "awayWinProbability": 0.6562,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.1149
+          "probability": 0.1126
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -990,20 +777,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1698,
-          "awayElo": 1901,
-          "eloWinProb": 0.311
+          "homeElo": 1694,
+          "awayElo": 1885,
+          "eloWinProb": 0.326
         }
       },
       "confidenceScore": 57
     },
     {
-      "id": "fix_37_15_RioAve",
+      "id": "fix_37_12_RioAve",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 10/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 6,
+      "daysFromNow": 5,
       "time": "18:00",
       "homeTeam": "Rio Ave",
       "awayTeam": "Moreirense",
@@ -1013,20 +800,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.63,
+        "homeExpectedGoals": 1.64,
         "awayExpectedGoals": 2.41,
         "totalExpectedGoals": 4.04,
-        "bttsProbability": 0.7336,
-        "bttsNoProbability": 0.2664,
-        "over25Probability": 0.7642,
-        "under25Probability": 0.2358,
-        "homeWinProbability": 0.3429,
-        "drawProbability": 0.2013,
-        "awayWinProbability": 0.5238,
+        "bttsProbability": 0.7343,
+        "bttsNoProbability": 0.2657,
+        "over25Probability": 0.7646,
+        "under25Probability": 0.2354,
+        "homeWinProbability": 0.344,
+        "drawProbability": 0.2014,
+        "awayWinProbability": 0.5226,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0832
+          "probability": 0.0831
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1034,26 +821,26 @@
         "overUnderConfidence": 42,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1539,
-          "awayElo": 1598,
-          "eloWinProb": 0.509
+          "homeElo": 1534,
+          "awayElo": 1592,
+          "eloWinProb": 0.51
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.63,
+        "homeExpectedGoals": 1.64,
         "awayExpectedGoals": 2.41,
         "totalExpectedGoals": 4.04,
-        "bttsProbability": 0.7336,
-        "bttsNoProbability": 0.2664,
-        "over25Probability": 0.7642,
-        "under25Probability": 0.2358,
-        "homeWinProbability": 0.3429,
-        "drawProbability": 0.2013,
-        "awayWinProbability": 0.5238,
+        "bttsProbability": 0.7343,
+        "bttsNoProbability": 0.2657,
+        "over25Probability": 0.7646,
+        "under25Probability": 0.2354,
+        "homeWinProbability": 0.344,
+        "drawProbability": 0.2014,
+        "awayWinProbability": 0.5226,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0832
+          "probability": 0.0831
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1061,17 +848,392 @@
         "overUnderConfidence": 42,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1539,
-          "awayElo": 1598,
-          "eloWinProb": 0.509
+          "homeElo": 1534,
+          "awayElo": 1592,
+          "eloWinProb": 0.51
         }
       },
       "confidenceScore": 76
+    },
+    {
+      "id": "fix_37_13_Braga",
+      "leagueId": "37",
+      "leagueName": "Primeira Liga",
+      "dateRaw": "Sun 10/01",
+      "dateIso": "2027-01-03T12:00:00.000Z",
+      "daysFromNow": 5,
+      "time": "20:30",
+      "homeTeam": "Braga",
+      "awayTeam": "Porto",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.18,
+        "awayExpectedGoals": 3.17,
+        "totalExpectedGoals": 4.35,
+        "bttsProbability": 0.6545,
+        "bttsNoProbability": 0.3455,
+        "over25Probability": 0.7926,
+        "under25Probability": 0.2074,
+        "homeWinProbability": 0.1823,
+        "drawProbability": 0.1357,
+        "awayWinProbability": 0.7191,
+        "predictedScore": {
+          "home": 1,
+          "away": 3,
+          "probability": 0.0809
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 47,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1722,
+          "awayElo": 1910,
+          "eloWinProb": 0.33
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.18,
+        "awayExpectedGoals": 3.17,
+        "totalExpectedGoals": 4.35,
+        "bttsProbability": 0.6545,
+        "bttsNoProbability": 0.3455,
+        "over25Probability": 0.7926,
+        "under25Probability": 0.2074,
+        "homeWinProbability": 0.1823,
+        "drawProbability": 0.1357,
+        "awayWinProbability": 0.7191,
+        "predictedScore": {
+          "home": 1,
+          "away": 3,
+          "probability": 0.0809
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 47,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1722,
+          "awayElo": 1910,
+          "eloWinProb": 0.33
+        }
+      },
+      "confidenceScore": 79
+    },
+    {
+      "id": "fix_37_14_Famalicao",
+      "leagueId": "37",
+      "leagueName": "Primeira Liga",
+      "dateRaw": "Mon 11/01",
+      "dateIso": "2027-01-04T12:00:00.000Z",
+      "daysFromNow": 6,
+      "time": "18:45",
+      "homeTeam": "Famalicao",
+      "awayTeam": "Vitoria Guimaraes",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.58,
+        "awayExpectedGoals": 0.66,
+        "totalExpectedGoals": 2.25,
+        "bttsProbability": 0.3922,
+        "bttsNoProbability": 0.6078,
+        "over25Probability": 0.3896,
+        "under25Probability": 0.6104,
+        "homeWinProbability": 0.5976,
+        "drawProbability": 0.2631,
+        "awayWinProbability": 0.2312,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.1606
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1626,
+          "awayElo": 1610,
+          "eloWinProb": 0.615
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.58,
+        "awayExpectedGoals": 0.66,
+        "totalExpectedGoals": 2.25,
+        "bttsProbability": 0.3922,
+        "bttsNoProbability": 0.6078,
+        "over25Probability": 0.3896,
+        "under25Probability": 0.6104,
+        "homeWinProbability": 0.5976,
+        "drawProbability": 0.2631,
+        "awayWinProbability": 0.2312,
+        "predictedScore": {
+          "home": 1,
+          "away": 0,
+          "probability": 0.1606
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1626,
+          "awayElo": 1610,
+          "eloWinProb": 0.615
+        }
+      },
+      "confidenceScore": 61
+    },
+    {
+      "id": "fix_37_15_EstreladaAmadora",
+      "leagueId": "37",
+      "leagueName": "Primeira Liga",
+      "dateRaw": "Mon 11/01",
+      "dateIso": "2027-01-04T12:00:00.000Z",
+      "daysFromNow": 6,
+      "time": "20:15",
+      "homeTeam": "Estrela da Amadora",
+      "awayTeam": "Estoril-Praia",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 3,
+        "awayExpectedGoals": 0.55,
+        "totalExpectedGoals": 3.55,
+        "bttsProbability": 0.3991,
+        "bttsNoProbability": 0.6009,
+        "over25Probability": 0.6768,
+        "under25Probability": 0.3232,
+        "homeWinProbability": 0.7968,
+        "drawProbability": 0.1049,
+        "awayWinProbability": 0.1272,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.1294
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1579,
+          "awayElo": 1490,
+          "eloWinProb": 0.708
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 3,
+        "awayExpectedGoals": 0.55,
+        "totalExpectedGoals": 3.55,
+        "bttsProbability": 0.3991,
+        "bttsNoProbability": 0.6009,
+        "over25Probability": 0.6768,
+        "under25Probability": 0.3232,
+        "homeWinProbability": 0.7968,
+        "drawProbability": 0.1049,
+        "awayWinProbability": 0.1272,
+        "predictedScore": {
+          "home": 3,
+          "away": 0,
+          "probability": 0.1294
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1579,
+          "awayElo": 1490,
+          "eloWinProb": 0.708
+        }
+      },
+      "confidenceScore": 68
     }
   ],
   "results": [
     {
-      "id": "res_37_1_SantaClara",
+      "id": "res_37_1_Porto",
+      "leagueId": "37",
+      "leagueName": "Primeira Liga",
+      "dateRaw": "Mon 28-Dec-2026",
+      "dateIso": "2027-01-04T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "20:45",
+      "homeTeam": "Porto",
+      "awayTeam": "CD Nacional",
+      "score": "3-1",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "totalGoals": 4,
+      "actualBtts": true,
+      "actualOver25": true,
+      "prediction": {
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.26,
+        "totalExpectedGoals": 4.76,
+        "bttsProbability": 0.2065,
+        "bttsNoProbability": 0.7935,
+        "over25Probability": 0.7669,
+        "under25Probability": 0.2331,
+        "homeWinProbability": 0.8916,
+        "drawProbability": 0.0231,
+        "awayWinProbability": 0.0371,
+        "predictedScore": {
+          "home": 4,
+          "away": 0,
+          "probability": 0.1465
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 47,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1910,
+          "awayElo": 1592,
+          "eloWinProb": 0.901
+        },
+        "matchFingerprint": "37_porto_cd nacional_Mon 28-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-6ACFA864-2026-12-29",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": true,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_37_2_GilVicente",
+      "leagueId": "37",
+      "leagueName": "Primeira Liga",
+      "dateRaw": "Mon 28-Dec-2026",
+      "dateIso": "2027-01-04T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "18:45",
+      "homeTeam": "Gil Vicente",
+      "awayTeam": "Arouca",
+      "score": "1-1",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "totalGoals": 2,
+      "actualBtts": true,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 0.95,
+        "awayExpectedGoals": 0.61,
+        "totalExpectedGoals": 1.56,
+        "bttsProbability": 0.2884,
+        "bttsNoProbability": 0.7116,
+        "over25Probability": 0.2067,
+        "under25Probability": 0.7933,
+        "homeWinProbability": 0.476,
+        "drawProbability": 0.3655,
+        "awayWinProbability": 0.2864,
+        "predictedScore": {
+          "home": 0,
+          "away": 0,
+          "probability": 0.2171
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "UNDER_2_5",
+        "overUnderConfidence": 47,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1695,
+          "awayElo": 1694,
+          "eloWinProb": 0.594
+        },
+        "matchFingerprint": "37_gil vicente_arouca_Mon 28-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-781B1E9-2026-12-29",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": false,
+        "overUnderHit": true,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_37_3_Maritimo",
+      "leagueId": "37",
+      "leagueName": "Primeira Liga",
+      "dateRaw": "Mon 28-Dec-2026",
+      "dateIso": "2027-01-04T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "18:00",
+      "homeTeam": "Maritimo",
+      "awayTeam": "Braga",
+      "score": "0-2",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "totalGoals": 2,
+      "actualBtts": false,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 0.49,
+        "awayExpectedGoals": 2.26,
+        "totalExpectedGoals": 2.75,
+        "bttsProbability": 0.3489,
+        "bttsNoProbability": 0.6511,
+        "over25Probability": 0.5161,
+        "under25Probability": 0.4839,
+        "homeWinProbability": 0.1442,
+        "drawProbability": 0.1649,
+        "awayWinProbability": 0.7471,
+        "predictedScore": {
+          "home": 0,
+          "away": 2,
+          "probability": 0.1637
+        },
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1510,
+          "awayElo": 1722,
+          "eloWinProb": 0.3
+        },
+        "matchFingerprint": "37_maritimo_braga_Mon 28-Dec_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-2853FCBF-2026-12-29",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": true
+      }
+    },
+    {
+      "id": "res_37_4_SantaClara",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 27-Dec-2026",
@@ -1087,20 +1249,20 @@
       "actualBtts": false,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 4.5,
+        "homeExpectedGoals": 4.48,
         "awayExpectedGoals": 0.78,
-        "totalExpectedGoals": 5.28,
-        "bttsProbability": 0.4878,
-        "bttsNoProbability": 0.5122,
-        "over25Probability": 0.8101,
-        "under25Probability": 0.1899,
-        "homeWinProbability": 0.8319,
-        "drawProbability": 0.0482,
-        "awayWinProbability": 0.0805,
+        "totalExpectedGoals": 5.26,
+        "bttsProbability": 0.4919,
+        "bttsNoProbability": 0.5081,
+        "over25Probability": 0.8109,
+        "under25Probability": 0.1891,
+        "homeWinProbability": 0.8299,
+        "drawProbability": 0.0493,
+        "awayWinProbability": 0.0828,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.0874
+          "probability": 0.0869
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1108,13 +1270,13 @@
         "overUnderConfidence": 50,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1769,
-          "awayElo": 1584,
-          "eloWinProb": 0.808
+          "homeElo": 1758,
+          "awayElo": 1579,
+          "eloWinProb": 0.803
         },
         "matchFingerprint": "37_santa clara_estrela da amadora_Sun 27-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.112Z",
-        "auditHash": "SHA256-IMMUTABLE-4B418478-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-365493BB-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1287,7 @@
       }
     },
     {
-      "id": "res_37_2_SportingLisbon",
+      "id": "res_37_5_SportingLisbon",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Tue 22-Dec-2026",
@@ -1142,19 +1304,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.33,
-        "totalExpectedGoals": 4.83,
-        "bttsProbability": 0.2545,
-        "bttsNoProbability": 0.7455,
-        "over25Probability": 0.7737,
-        "under25Probability": 0.2263,
-        "homeWinProbability": 0.8891,
-        "drawProbability": 0.0265,
-        "awayWinProbability": 0.0374,
+        "awayExpectedGoals": 0.34,
+        "totalExpectedGoals": 4.84,
+        "bttsProbability": 0.2584,
+        "bttsNoProbability": 0.7416,
+        "over25Probability": 0.7743,
+        "under25Probability": 0.2257,
+        "homeWinProbability": 0.8868,
+        "drawProbability": 0.0268,
+        "awayWinProbability": 0.0395,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1364
+          "probability": 0.1356
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1162,13 +1324,13 @@
         "overUnderConfidence": 44,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1814,
-          "awayElo": 1492,
-          "eloWinProb": 0.903
+          "homeElo": 1801,
+          "awayElo": 1490,
+          "eloWinProb": 0.897
         },
         "matchFingerprint": "37_sporting lisbon_estoril-praia_Tue 22-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.112Z",
-        "auditHash": "SHA256-IMMUTABLE-6C5A5E0F-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-11C71302-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1341,7 @@
       }
     },
     {
-      "id": "res_37_3_Braga",
+      "id": "res_37_6_Braga",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Tue 22-Dec-2026",
@@ -1195,20 +1357,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.51,
-        "awayExpectedGoals": 1.24,
-        "totalExpectedGoals": 3.75,
-        "bttsProbability": 0.6531,
-        "bttsNoProbability": 0.3469,
-        "over25Probability": 0.7183,
-        "under25Probability": 0.2817,
-        "homeWinProbability": 0.6466,
-        "drawProbability": 0.1861,
-        "awayWinProbability": 0.2296,
+        "homeExpectedGoals": 2.61,
+        "awayExpectedGoals": 1.2,
+        "totalExpectedGoals": 3.8,
+        "bttsProbability": 0.647,
+        "bttsNoProbability": 0.353,
+        "over25Probability": 0.7264,
+        "under25Probability": 0.2736,
+        "homeWinProbability": 0.6712,
+        "drawProbability": 0.1774,
+        "awayWinProbability": 0.2099,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0919
+          "probability": 0.0906
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1216,13 +1378,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1709,
-          "awayElo": 1664,
-          "eloWinProb": 0.653
+          "homeElo": 1722,
+          "awayElo": 1656,
+          "eloWinProb": 0.68
         },
         "matchFingerprint": "37_braga_academico de viseu_Tue 22-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-42F5B5CB-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-B37AFE7-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,11 +1395,11 @@
       }
     },
     {
-      "id": "res_37_4_Famalicao",
+      "id": "res_37_7_Famalicao",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Mon 21-Dec-2026",
-      "dateIso": "2026-12-28T12:00:00.000Z",
+      "dateIso": "2027-01-04T12:00:00.000Z",
       "daysAgo": 0,
       "time": "20:45",
       "homeTeam": "Famalicao",
@@ -1249,20 +1411,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.79,
+        "homeExpectedGoals": 0.78,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.79,
-        "bttsProbability": 0.5104,
-        "bttsNoProbability": 0.4896,
-        "over25Probability": 0.8055,
-        "under25Probability": 0.1945,
-        "homeWinProbability": 0.102,
-        "drawProbability": 0.0675,
-        "awayWinProbability": 0.8208,
+        "totalExpectedGoals": 4.78,
+        "bttsProbability": 0.5041,
+        "bttsNoProbability": 0.4959,
+        "over25Probability": 0.8041,
+        "under25Probability": 0.1959,
+        "homeWinProbability": 0.0968,
+        "drawProbability": 0.0666,
+        "awayWinProbability": 0.8266,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0885
+          "probability": 0.0899
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1270,13 +1432,13 @@
         "overUnderConfidence": 49,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1633,
-          "awayElo": 1904,
-          "eloWinProb": 0.234
+          "homeElo": 1626,
+          "awayElo": 1910,
+          "eloWinProb": 0.221
         },
         "matchFingerprint": "37_famalicao_porto_Mon 21-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-13BAD6E1-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-43787B52-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,11 +1449,11 @@
       }
     },
     {
-      "id": "res_37_5_RioAve",
+      "id": "res_37_8_RioAve",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Mon 21-Dec-2026",
-      "dateIso": "2026-12-28T12:00:00.000Z",
+      "dateIso": "2027-01-04T12:00:00.000Z",
       "daysAgo": 0,
       "time": "18:45",
       "homeTeam": "Rio Ave",
@@ -1303,20 +1465,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.59,
+        "homeExpectedGoals": 0.6,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.59,
-        "bttsProbability": 0.4145,
-        "bttsNoProbability": 0.5855,
-        "over25Probability": 0.7848,
-        "under25Probability": 0.2152,
-        "homeWinProbability": 0.0661,
-        "drawProbability": 0.0552,
-        "awayWinProbability": 0.8648,
+        "totalExpectedGoals": 4.6,
+        "bttsProbability": 0.4199,
+        "bttsNoProbability": 0.5801,
+        "over25Probability": 0.7859,
+        "under25Probability": 0.2141,
+        "homeWinProbability": 0.0694,
+        "drawProbability": 0.0559,
+        "awayWinProbability": 0.8611,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1087
+          "probability": 0.1075
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1324,13 +1486,13 @@
         "overUnderConfidence": 46,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1539,
-          "awayElo": 1901,
-          "eloWinProb": 0.153
+          "homeElo": 1534,
+          "awayElo": 1885,
+          "eloWinProb": 0.162
         },
         "matchFingerprint": "37_rio ave_benfica_Mon 21-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-382CD6F1-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-66D1647C-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1503,7 @@
       }
     },
     {
-      "id": "res_37_6_SantaClara",
+      "id": "res_37_9_SantaClara",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 20-Dec-2026",
@@ -1357,16 +1519,16 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.46,
-        "awayExpectedGoals": 0.31,
-        "totalExpectedGoals": 2.77,
-        "bttsProbability": 0.2478,
-        "bttsNoProbability": 0.7522,
-        "over25Probability": 0.5205,
-        "under25Probability": 0.4795,
-        "homeWinProbability": 0.8188,
-        "drawProbability": 0.1264,
-        "awayWinProbability": 0.0965,
+        "homeExpectedGoals": 2.44,
+        "awayExpectedGoals": 0.32,
+        "totalExpectedGoals": 2.76,
+        "bttsProbability": 0.2496,
+        "bttsNoProbability": 0.7504,
+        "over25Probability": 0.5166,
+        "under25Probability": 0.4834,
+        "homeWinProbability": 0.8147,
+        "drawProbability": 0.1287,
+        "awayWinProbability": 0.0992,
         "predictedScore": {
           "home": 2,
           "away": 0,
@@ -1378,13 +1540,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1769,
-          "awayElo": 1615,
-          "eloWinProb": 0.779
+          "homeElo": 1758,
+          "awayElo": 1610,
+          "eloWinProb": 0.773
         },
         "matchFingerprint": "37_santa clara_vitoria guimaraes_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-60FEBD42-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-455719D8-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1557,7 @@
       }
     },
     {
-      "id": "res_37_7_EstreladaAmadora",
+      "id": "res_37_10_EstreladaAmadora",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 20-Dec-2026",
@@ -1411,20 +1573,20 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 2.57,
-        "awayExpectedGoals": 1.15,
-        "totalExpectedGoals": 3.72,
-        "bttsProbability": 0.6308,
-        "bttsNoProbability": 0.3692,
-        "over25Probability": 0.7124,
-        "under25Probability": 0.2876,
-        "homeWinProbability": 0.6742,
-        "drawProbability": 0.1781,
-        "awayWinProbability": 0.2068,
+        "homeExpectedGoals": 2.59,
+        "awayExpectedGoals": 1.14,
+        "totalExpectedGoals": 3.73,
+        "bttsProbability": 0.6299,
+        "bttsNoProbability": 0.3701,
+        "over25Probability": 0.7143,
+        "under25Probability": 0.2857,
+        "homeWinProbability": 0.6786,
+        "drawProbability": 0.1764,
+        "awayWinProbability": 0.2033,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0921
+          "probability": 0.0917
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1432,13 +1594,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1584,
-          "awayElo": 1519,
-          "eloWinProb": 0.679
+          "homeElo": 1579,
+          "awayElo": 1510,
+          "eloWinProb": 0.684
         },
         "matchFingerprint": "37_estrela da amadora_maritimo_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-3743390-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-51CC80A2-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1611,7 @@
       }
     },
     {
-      "id": "res_37_8_CDNacional",
+      "id": "res_37_11_CDNacional",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 20-Dec-2026",
@@ -1465,20 +1627,20 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.42,
-        "awayExpectedGoals": 1.42,
+        "homeExpectedGoals": 1.4,
+        "awayExpectedGoals": 1.44,
         "totalExpectedGoals": 2.84,
-        "bttsProbability": 0.581,
-        "bttsNoProbability": 0.419,
-        "over25Probability": 0.5387,
-        "under25Probability": 0.4613,
-        "homeWinProbability": 0.4493,
-        "drawProbability": 0.2652,
-        "awayWinProbability": 0.3782,
+        "bttsProbability": 0.5812,
+        "bttsNoProbability": 0.4188,
+        "over25Probability": 0.539,
+        "under25Probability": 0.461,
+        "homeWinProbability": 0.4413,
+        "drawProbability": 0.265,
+        "awayWinProbability": 0.3863,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1251
+          "probability": 0.125
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1486,13 +1648,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1605,
-          "awayElo": 1598,
-          "eloWinProb": 0.602
+          "homeElo": 1592,
+          "awayElo": 1592,
+          "eloWinProb": 0.592
         },
         "matchFingerprint": "37_cd nacional_moreirense_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-176A9E2D-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-729A0091-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1665,7 @@
       }
     },
     {
-      "id": "res_37_9_Arouca",
+      "id": "res_37_12_Arouca",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sat 19-Dec-2026",
@@ -1519,20 +1681,20 @@
       "actualBtts": true,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.5,
+        "homeExpectedGoals": 1.51,
         "awayExpectedGoals": 0.31,
-        "totalExpectedGoals": 1.8,
-        "bttsProbability": 0.2094,
-        "bttsNoProbability": 0.7906,
-        "over25Probability": 0.2699,
-        "under25Probability": 0.7301,
-        "homeWinProbability": 0.713,
-        "drawProbability": 0.2587,
-        "awayWinProbability": 0.1187,
+        "totalExpectedGoals": 1.81,
+        "bttsProbability": 0.2102,
+        "bttsNoProbability": 0.7898,
+        "over25Probability": 0.273,
+        "under25Probability": 0.727,
+        "homeWinProbability": 0.7147,
+        "drawProbability": 0.2566,
+        "awayWinProbability": 0.1183,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.2421
+          "probability": 0.2411
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 46,
@@ -1540,13 +1702,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1698,
-          "awayElo": 1535,
+          "homeElo": 1694,
+          "awayElo": 1531,
           "eloWinProb": 0.788
         },
         "matchFingerprint": "37_arouca_casa pia_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-569BC9E7-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-186E6B41-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1719,7 @@
       }
     },
     {
-      "id": "res_37_10_Alverca",
+      "id": "res_37_13_Alverca",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sat 19-Dec-2026",
@@ -1576,17 +1738,17 @@
         "homeExpectedGoals": 0.84,
         "awayExpectedGoals": 0.97,
         "totalExpectedGoals": 1.81,
-        "bttsProbability": 0.3607,
-        "bttsNoProbability": 0.6393,
-        "over25Probability": 0.2717,
-        "under25Probability": 0.7283,
-        "homeWinProbability": 0.3739,
-        "drawProbability": 0.343,
-        "awayWinProbability": 0.4032,
+        "bttsProbability": 0.3611,
+        "bttsNoProbability": 0.6389,
+        "over25Probability": 0.2724,
+        "under25Probability": 0.7276,
+        "homeWinProbability": 0.371,
+        "drawProbability": 0.3425,
+        "awayWinProbability": 0.4064,
         "predictedScore": {
           "home": 0,
           "away": 0,
-          "probability": 0.1719
+          "probability": 0.1714
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1594,13 +1756,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1649,
-          "awayElo": 1699,
-          "eloWinProb": 0.522
+          "homeElo": 1642,
+          "awayElo": 1695,
+          "eloWinProb": 0.517
         },
         "matchFingerprint": "37_alverca_gil vicente_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.113Z",
-        "auditHash": "SHA256-IMMUTABLE-D6F3602-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-6D40D98F-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,11 +1773,11 @@
       }
     },
     {
-      "id": "res_37_11_Benfica",
+      "id": "res_37_14_Benfica",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Mon 14-Dec-2026",
-      "dateIso": "2026-12-28T12:00:00.000Z",
+      "dateIso": "2027-01-04T12:00:00.000Z",
       "daysAgo": 0,
       "time": "20:15",
       "homeTeam": "Benfica",
@@ -1627,20 +1789,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.63,
-        "awayExpectedGoals": 0.51,
-        "totalExpectedGoals": 4.14,
-        "bttsProbability": 0.3776,
-        "bttsNoProbability": 0.6224,
-        "over25Probability": 0.7497,
-        "under25Probability": 0.2503,
-        "homeWinProbability": 0.858,
-        "drawProbability": 0.0656,
-        "awayWinProbability": 0.0785,
+        "homeExpectedGoals": 3.09,
+        "awayExpectedGoals": 0.58,
+        "totalExpectedGoals": 3.67,
+        "bttsProbability": 0.4175,
+        "bttsNoProbability": 0.5825,
+        "over25Probability": 0.6959,
+        "under25Probability": 0.3041,
+        "homeWinProbability": 0.8253,
+        "drawProbability": 0.1017,
+        "awayWinProbability": 0.0995,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1269
+          "probability": 0.1251
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1648,13 +1810,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1901,
-          "awayElo": 1709,
-          "eloWinProb": 0.814
+          "homeElo": 1885,
+          "awayElo": 1722,
+          "eloWinProb": 0.788
         },
         "matchFingerprint": "37_benfica_braga_Mon 14-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.114Z",
-        "auditHash": "SHA256-IMMUTABLE-50FB2642-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.867Z",
+        "auditHash": "SHA256-IMMUTABLE-1D9AE8E1-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1827,7 @@
       }
     },
     {
-      "id": "res_37_12_Porto",
+      "id": "res_37_15_Porto",
       "leagueId": "37",
       "leagueName": "Primeira Liga",
       "dateRaw": "Sun 13-Dec-2026",
@@ -1682,201 +1844,39 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.36,
-        "totalExpectedGoals": 4.86,
-        "bttsProbability": 0.2736,
-        "bttsNoProbability": 0.7264,
-        "over25Probability": 0.7765,
-        "under25Probability": 0.2235,
-        "homeWinProbability": 0.8873,
-        "drawProbability": 0.0279,
-        "awayWinProbability": 0.0383,
+        "awayExpectedGoals": 0.39,
+        "totalExpectedGoals": 4.89,
+        "bttsProbability": 0.2908,
+        "bttsNoProbability": 0.7092,
+        "over25Probability": 0.779,
+        "under25Probability": 0.221,
+        "homeWinProbability": 0.8879,
+        "drawProbability": 0.0292,
+        "awayWinProbability": 0.0368,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1324
+          "probability": 0.1288
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 44,
+        "overUnderConfidence": 45,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1904,
-          "awayElo": 1584,
-          "eloWinProb": 0.902
+          "homeElo": 1910,
+          "awayElo": 1579,
+          "eloWinProb": 0.907
         },
         "matchFingerprint": "37_porto_estrela da amadora_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.114Z",
-        "auditHash": "SHA256-IMMUTABLE-2F0A4713-2026-12-28",
+        "lockedAt": "2026-12-29T14:47:08.868Z",
+        "auditHash": "SHA256-IMMUTABLE-7F5DE812-2026-12-29",
         "isImmutable": true
       },
       "evaluation": {
         "bttsHit": false,
         "overUnderHit": true,
         "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_37_13_VitoriaGuimaraes",
-      "leagueId": "37",
-      "leagueName": "Primeira Liga",
-      "dateRaw": "Sun 13-Dec-2026",
-      "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "18:00",
-      "homeTeam": "Vitoria Guimaraes",
-      "awayTeam": "Alverca",
-      "score": "2-1",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "totalGoals": 3,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 1.69,
-        "awayExpectedGoals": 0.89,
-        "totalExpectedGoals": 2.58,
-        "bttsProbability": 0.4864,
-        "bttsNoProbability": 0.5136,
-        "over25Probability": 0.4754,
-        "under25Probability": 0.5246,
-        "homeWinProbability": 0.5519,
-        "drawProbability": 0.2542,
-        "awayWinProbability": 0.2826,
-        "predictedScore": {
-          "home": 1,
-          "away": 0,
-          "probability": 0.1215
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1615,
-          "awayElo": 1649,
-          "eloWinProb": 0.544
-        },
-        "matchFingerprint": "37_vitoria guimaraes_alverca_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.114Z",
-        "auditHash": "SHA256-IMMUTABLE-44799A62-2026-12-28",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": false,
-        "bothHit": false,
-        "exactScoreHit": false
-      }
-    },
-    {
-      "id": "res_37_14_CasaPia",
-      "leagueId": "37",
-      "leagueName": "Primeira Liga",
-      "dateRaw": "Sun 13-Dec-2026",
-      "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "15:30",
-      "homeTeam": "Casa Pia",
-      "awayTeam": "CD Nacional",
-      "score": "0-1",
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "totalGoals": 1,
-      "actualBtts": false,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 0.3,
-        "awayExpectedGoals": 1.83,
-        "totalExpectedGoals": 2.13,
-        "bttsProbability": 0.221,
-        "bttsNoProbability": 0.779,
-        "over25Probability": 0.3567,
-        "under25Probability": 0.6433,
-        "homeWinProbability": 0.2047,
-        "drawProbability": 0.202,
-        "awayWinProbability": 0.6636,
-        "predictedScore": {
-          "home": 0,
-          "away": 1,
-          "probability": 0.214
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 45,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1535,
-          "awayElo": 1605,
-          "eloWinProb": 0.493
-        },
-        "matchFingerprint": "37_casa pia_cd nacional_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.114Z",
-        "auditHash": "SHA256-IMMUTABLE-486BF54E-2026-12-28",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
-        "exactScoreHit": true
-      }
-    },
-    {
-      "id": "res_37_15_Moreirense",
-      "leagueId": "37",
-      "leagueName": "Primeira Liga",
-      "dateRaw": "Sun 13-Dec-2026",
-      "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "15:30",
-      "homeTeam": "Moreirense",
-      "awayTeam": "Famalicao",
-      "score": "2-2",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "totalGoals": 4,
-      "actualBtts": true,
-      "actualOver25": true,
-      "prediction": {
-        "homeExpectedGoals": 1.6,
-        "awayExpectedGoals": 2.25,
-        "totalExpectedGoals": 3.85,
-        "bttsProbability": 0.7162,
-        "bttsNoProbability": 0.2838,
-        "over25Probability": 0.7366,
-        "under25Probability": 0.2634,
-        "homeWinProbability": 0.3637,
-        "drawProbability": 0.2105,
-        "awayWinProbability": 0.4978,
-        "predictedScore": {
-          "home": 1,
-          "away": 2,
-          "probability": 0.0863
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1598,
-          "awayElo": 1633,
-          "eloWinProb": 0.543
-        },
-        "matchFingerprint": "37_moreirense_famalicao_Sun 13-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-28T15:58:44.114Z",
-        "auditHash": "SHA256-IMMUTABLE-67D73552-2026-12-28",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": true,
-        "overUnderHit": true,
-        "bothHit": true,
         "exactScoreHit": false
       }
     }
@@ -1885,20 +1885,20 @@
     "Porto": {
       "pos": 1,
       "team": "Porto",
-      "p": 15,
-      "hw": 7,
+      "p": 16,
+      "hw": 8,
       "hd": 0,
       "hl": 0,
-      "hf": 18,
-      "ha": 4,
+      "hf": 21,
+      "ha": 5,
       "aw": 7,
       "ad": 1,
       "al": 0,
       "af": 20,
       "aa": 8,
-      "gd": 26,
-      "pts": 43,
-      "ppg": 2.86,
+      "gd": 28,
+      "pts": 46,
+      "ppg": 2.87,
       "form": "",
       "ycF": 2.1,
       "ycA": 1.8,
@@ -2009,51 +2009,51 @@
     "Braga": {
       "pos": 5,
       "team": "Braga",
-      "p": 15,
+      "p": 16,
       "hw": 5,
       "hd": 0,
       "hl": 2,
       "hf": 13,
       "ha": 9,
-      "aw": 2,
+      "aw": 3,
       "ad": 3,
       "al": 3,
-      "af": 9,
+      "af": 11,
       "aa": 10,
-      "gd": 3,
-      "pts": 24,
-      "ppg": 1.6,
+      "gd": 5,
+      "pts": 27,
+      "ppg": 1.68,
       "form": "",
-      "ycF": 2,
-      "ycA": 2.3,
+      "ycF": 1.9,
+      "ycA": 2.4,
       "rcF": 0.1,
       "rcA": 0.1,
       "psF": 58,
       "psA": 42,
-      "cF": 6,
+      "cF": 5.7,
       "cA": 3.8,
-      "stF": 3.5,
+      "stF": 3.7,
       "stA": 4,
-      "sntF": 6.5,
-      "sntA": 3.9
+      "sntF": 6.1,
+      "sntA": 4.6
     },
     "Gil Vicente": {
       "pos": 6,
       "team": "Gil Vicente",
-      "p": 15,
+      "p": 16,
       "hw": 3,
-      "hd": 2,
+      "hd": 3,
       "hl": 3,
-      "hf": 8,
-      "ha": 8,
+      "hf": 9,
+      "ha": 9,
       "aw": 4,
       "ad": 1,
       "al": 2,
       "af": 7,
       "aa": 6,
       "gd": 1,
-      "pts": 24,
-      "ppg": 1.6,
+      "pts": 25,
+      "ppg": 1.56,
       "form": "",
       "ycF": 2.7,
       "ycA": 2.7,
@@ -2071,33 +2071,33 @@
     "Arouca": {
       "pos": 7,
       "team": "Arouca",
-      "p": 15,
+      "p": 16,
       "hw": 4,
       "hd": 2,
       "hl": 1,
       "hf": 10,
       "ha": 4,
       "aw": 2,
-      "ad": 3,
+      "ad": 4,
       "al": 3,
-      "af": 7,
-      "aa": 9,
+      "af": 8,
+      "aa": 10,
       "gd": 4,
-      "pts": 23,
-      "ppg": 1.53,
+      "pts": 24,
+      "ppg": 1.5,
       "form": "",
-      "ycF": 2.5,
-      "ycA": 2.3,
-      "rcF": 0.5,
-      "rcA": 0.5,
+      "ycF": 2.6,
+      "ycA": 2.1,
+      "rcF": 0.4,
+      "rcA": 0.4,
       "psF": 50,
       "psA": 50,
-      "cF": 2.4,
+      "cF": 2.6,
       "cA": 7.4,
-      "stF": 2.9,
-      "stA": 5,
-      "sntF": 5.5,
-      "sntA": 6.8
+      "stF": 3.1,
+      "stA": 4.8,
+      "sntF": 5.7,
+      "sntA": 6.4
     },
     "Academico de Viseu": {
       "pos": 8,
@@ -2195,7 +2195,7 @@
     "CD Nacional": {
       "pos": 11,
       "team": "CD Nacional",
-      "p": 15,
+      "p": 16,
       "hw": 3,
       "hd": 1,
       "hl": 4,
@@ -2203,25 +2203,25 @@
       "ha": 15,
       "aw": 2,
       "ad": 1,
-      "al": 4,
-      "af": 7,
-      "aa": 10,
-      "gd": -10,
+      "al": 5,
+      "af": 8,
+      "aa": 13,
+      "gd": -12,
       "pts": 17,
-      "ppg": 1.13,
+      "ppg": 1.06,
       "form": "",
-      "ycF": 2,
-      "ycA": 2.4,
+      "ycF": 1.9,
+      "ycA": 2.1,
       "rcF": 0.3,
       "rcA": 0.3,
       "psF": 42,
       "psA": 58,
-      "cF": 3.3,
-      "cA": 7.1,
-      "stF": 2.6,
-      "stA": 5.4,
+      "cF": 3.1,
+      "cA": 7.3,
+      "stF": 2.5,
+      "stA": 5.3,
       "sntF": 2.9,
-      "sntA": 5.7
+      "sntA": 5.9
     },
     "Moreirense": {
       "pos": 12,
@@ -2381,20 +2381,20 @@
     "Maritimo": {
       "pos": 17,
       "team": "Maritimo",
-      "p": 14,
+      "p": 15,
       "hw": 1,
       "hd": 1,
-      "hl": 5,
+      "hl": 6,
       "hf": 6,
-      "ha": 13,
+      "ha": 15,
       "aw": 1,
       "ad": 2,
       "al": 4,
       "af": 8,
       "aa": 16,
-      "gd": -15,
+      "gd": -17,
       "pts": 9,
-      "ppg": 0.64,
+      "ppg": 0.6,
       "form": "",
       "ycF": 2.6,
       "ycA": 1.6,
@@ -2444,31 +2444,31 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 8,
-    "bttsAccuracy": 53.3,
+    "bttsHits": 7,
+    "bttsAccuracy": 46.7,
     "overUnderEvaluated": 15,
     "overUnderHits": 11,
     "overUnderAccuracy": 73.3,
-    "overallAccuracy": 63.3,
+    "overallAccuracy": 60,
     "exactScoreHits": 3,
     "exactScoreAccuracy": 20,
     "confusionMatrix": {
       "btts": {
-        "predictedYesActualYes": 5,
+        "predictedYesActualYes": 4,
         "predictedYesActualNo": 0,
-        "predictedNoActualYes": 7,
+        "predictedNoActualYes": 8,
         "predictedNoActualNo": 3
       },
       "overUnder": {
         "predictedOverActualOver": 8,
-        "predictedOverActualUnder": 3,
-        "predictedUnderActualOver": 1,
+        "predictedOverActualUnder": 4,
+        "predictedUnderActualOver": 0,
         "predictedUnderActualUnder": 3
       }
     },
-    "logLoss": 0.6225,
-    "brierScore": 0.2163,
-    "simulatedRoi": 21
+    "logLoss": 0.6749,
+    "brierScore": 0.2399,
+    "simulatedRoi": 14.6
   },
   "parameters": {
     "homeAdvantage": 1.18,
