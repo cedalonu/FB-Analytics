@@ -1,7 +1,7 @@
 {
   "leagueId": "35",
   "leagueName": "Belgian Pro League",
-  "timestamp": "2026-12-30T13:54:35.597Z",
+  "timestamp": "2026-12-31T14:08:37.825Z",
   "fixtures": [
     {
       "id": "fix_35_1_Waasland-Beveren",
@@ -9,7 +9,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Fri 15/01",
       "dateIso": "2027-01-01T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "19:45",
       "homeTeam": "Waasland-Beveren",
       "awayTeam": "Club Brugge",
@@ -80,7 +80,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sat 16/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "15:00",
       "homeTeam": "Lommel",
       "awayTeam": "Anderlecht",
@@ -151,7 +151,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sat 16/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "17:15",
       "homeTeam": "Union St Gilloise",
       "awayTeam": "La Louviere",
@@ -222,7 +222,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sat 16/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "19:45",
       "homeTeam": "Royal Antwerp",
       "awayTeam": "KV Mechelen",
@@ -293,7 +293,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sat 16/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
+      "daysFromNow": 2,
       "time": "19:45",
       "homeTeam": "Westerlo",
       "awayTeam": "Kortrijk",
@@ -364,7 +364,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sun 17/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "12:30",
       "homeTeam": "Sint Truidense VV",
       "awayTeam": "Standard de Liege",
@@ -435,7 +435,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sun 17/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "15:00",
       "homeTeam": "Cercle Brugge",
       "awayTeam": "KRC Genk",
@@ -506,7 +506,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sun 17/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "17:30",
       "homeTeam": "Charleroi",
       "awayTeam": "Gent",
@@ -577,7 +577,7 @@
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sun 17/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "18:15",
       "homeTeam": "Zulte-Waregem",
       "awayTeam": "Leuven",
@@ -643,13 +643,155 @@
       "confidenceScore": 52
     },
     {
-      "id": "fix_35_10_Charleroi",
+      "id": "fix_35_10_KVMechelen",
+      "leagueId": "35",
+      "leagueName": "Belgian Pro League",
+      "dateRaw": "Fri 22/01",
+      "dateIso": "2027-01-01T12:00:00.000Z",
+      "daysFromNow": 1,
+      "time": "19:45",
+      "homeTeam": "KV Mechelen",
+      "awayTeam": "Lommel",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 1.14,
+        "awayExpectedGoals": 3,
+        "totalExpectedGoals": 4.15,
+        "bttsProbability": 0.643,
+        "bttsNoProbability": 0.357,
+        "over25Probability": 0.7709,
+        "under25Probability": 0.2291,
+        "homeWinProbability": 0.2244,
+        "drawProbability": 0.1455,
+        "awayWinProbability": 0.6733,
+        "predictedScore": {
+          "home": 1,
+          "away": 3,
+          "probability": 0.0816
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1563,
+          "awayElo": 1672,
+          "eloWinProb": 0.437
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 1.14,
+        "awayExpectedGoals": 3,
+        "totalExpectedGoals": 4.15,
+        "bttsProbability": 0.643,
+        "bttsNoProbability": 0.357,
+        "over25Probability": 0.7709,
+        "under25Probability": 0.2291,
+        "homeWinProbability": 0.2244,
+        "drawProbability": 0.1455,
+        "awayWinProbability": 0.6733,
+        "predictedScore": {
+          "home": 1,
+          "away": 3,
+          "probability": 0.0816
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 43,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1563,
+          "awayElo": 1672,
+          "eloWinProb": 0.437
+        }
+      },
+      "confidenceScore": 77
+    },
+    {
+      "id": "fix_35_11_Leuven",
       "leagueId": "35",
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sat 23/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
-      "time": "16:00",
+      "daysFromNow": 2,
+      "time": "15:00",
+      "homeTeam": "Leuven",
+      "awayTeam": "Sint Truidense VV",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.05,
+        "awayExpectedGoals": 2.46,
+        "totalExpectedGoals": 4.5,
+        "bttsProbability": 0.7948,
+        "bttsNoProbability": 0.2052,
+        "over25Probability": 0.8214,
+        "under25Probability": 0.1786,
+        "homeWinProbability": 0.4005,
+        "drawProbability": 0.1977,
+        "awayWinProbability": 0.4677,
+        "predictedScore": {
+          "home": 2,
+          "away": 2,
+          "probability": 0.07
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 47,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 51,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1610,
+          "awayElo": 1647,
+          "eloWinProb": 0.54
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.05,
+        "awayExpectedGoals": 2.46,
+        "totalExpectedGoals": 4.5,
+        "bttsProbability": 0.7948,
+        "bttsNoProbability": 0.2052,
+        "over25Probability": 0.8214,
+        "under25Probability": 0.1786,
+        "homeWinProbability": 0.4005,
+        "drawProbability": 0.1977,
+        "awayWinProbability": 0.4677,
+        "predictedScore": {
+          "home": 2,
+          "away": 2,
+          "probability": 0.07
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 47,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 51,
+        "iicdScore": 0.8,
+        "eloBlend": {
+          "homeElo": 1610,
+          "awayElo": 1647,
+          "eloWinProb": 0.54
+        }
+      },
+      "confidenceScore": 82
+    },
+    {
+      "id": "fix_35_12_Charleroi",
+      "leagueId": "35",
+      "leagueName": "Belgian Pro League",
+      "dateRaw": "Sat 23/01",
+      "dateIso": "2027-01-02T12:00:00.000Z",
+      "daysFromNow": 2,
+      "time": "17:15",
       "homeTeam": "Charleroi",
       "awayTeam": "Royal Antwerp",
       "odds": {
@@ -714,84 +856,13 @@
       "confidenceScore": 84
     },
     {
-      "id": "fix_35_11_ClubBrugge",
+      "id": "fix_35_13_Gent",
       "leagueId": "35",
       "leagueName": "Belgian Pro League",
       "dateRaw": "Sat 23/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
-      "time": "16:00",
-      "homeTeam": "Club Brugge",
-      "awayTeam": "La Louviere",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
-      },
-      "prediction": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.43,
-        "totalExpectedGoals": 4.93,
-        "bttsProbability": 0.3146,
-        "bttsNoProbability": 0.6854,
-        "over25Probability": 0.7825,
-        "under25Probability": 0.2175,
-        "homeWinProbability": 0.8813,
-        "drawProbability": 0.0312,
-        "awayWinProbability": 0.0422,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1238
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 45,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1849,
-          "awayElo": 1544,
-          "eloWinProb": 0.894
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.43,
-        "totalExpectedGoals": 4.93,
-        "bttsProbability": 0.3146,
-        "bttsNoProbability": 0.6854,
-        "over25Probability": 0.7825,
-        "under25Probability": 0.2175,
-        "homeWinProbability": 0.8813,
-        "drawProbability": 0.0312,
-        "awayWinProbability": 0.0422,
-        "predictedScore": {
-          "home": 4,
-          "away": 0,
-          "probability": 0.1238
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 45,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1849,
-          "awayElo": 1544,
-          "eloWinProb": 0.894
-        }
-      },
-      "confidenceScore": 78
-    },
-    {
-      "id": "fix_35_12_Gent",
-      "leagueId": "35",
-      "leagueName": "Belgian Pro League",
-      "dateRaw": "Sat 23/01",
-      "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
-      "time": "16:00",
+      "daysFromNow": 2,
+      "time": "19:45",
       "homeTeam": "Gent",
       "awayTeam": "Cercle Brugge",
       "odds": {
@@ -856,217 +927,146 @@
       "confidenceScore": 75
     },
     {
-      "id": "fix_35_13_Kortrijk",
+      "id": "fix_35_14_StandarddeLiege",
       "leagueId": "35",
       "leagueName": "Belgian Pro League",
-      "dateRaw": "Sat 23/01",
-      "dateIso": "2027-01-02T12:00:00.000Z",
+      "dateRaw": "Sun 24/01",
+      "dateIso": "2027-01-03T12:00:00.000Z",
       "daysFromNow": 3,
-      "time": "16:00",
-      "homeTeam": "Kortrijk",
-      "awayTeam": "Anderlecht",
+      "time": "12:30",
+      "homeTeam": "Standard de Liege",
+      "awayTeam": "Westerlo",
       "odds": {
         "home": null,
         "draw": null,
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 1.79,
-        "totalExpectedGoals": 2.04,
-        "bttsProbability": 0.1877,
-        "bttsNoProbability": 0.8123,
-        "over25Probability": 0.3339,
-        "under25Probability": 0.6661,
-        "homeWinProbability": 0.0953,
-        "drawProbability": 0.2018,
-        "awayWinProbability": 0.7732,
+        "homeExpectedGoals": 1.67,
+        "awayExpectedGoals": 0.93,
+        "totalExpectedGoals": 2.6,
+        "bttsProbability": 0.4973,
+        "bttsNoProbability": 0.5027,
+        "over25Probability": 0.4809,
+        "under25Probability": 0.5191,
+        "homeWinProbability": 0.5845,
+        "drawProbability": 0.2565,
+        "awayWinProbability": 0.2485,
         "predictedScore": {
-          "home": 0,
+          "home": 1,
           "away": 1,
-          "probability": 0.2291
+          "probability": 0.1221
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 50,
+        "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1469,
-          "awayElo": 1781,
-          "eloWinProb": 0.194
+          "homeElo": 1671,
+          "awayElo": 1618,
+          "eloWinProb": 0.664
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.25,
-        "awayExpectedGoals": 1.79,
-        "totalExpectedGoals": 2.04,
-        "bttsProbability": 0.1877,
-        "bttsNoProbability": 0.8123,
-        "over25Probability": 0.3339,
-        "under25Probability": 0.6661,
-        "homeWinProbability": 0.0953,
-        "drawProbability": 0.2018,
-        "awayWinProbability": 0.7732,
+        "homeExpectedGoals": 1.67,
+        "awayExpectedGoals": 0.93,
+        "totalExpectedGoals": 2.6,
+        "bttsProbability": 0.4973,
+        "bttsNoProbability": 0.5027,
+        "over25Probability": 0.4809,
+        "under25Probability": 0.5191,
+        "homeWinProbability": 0.5845,
+        "drawProbability": 0.2565,
+        "awayWinProbability": 0.2485,
         "predictedScore": {
-          "home": 0,
+          "home": 1,
           "away": 1,
-          "probability": 0.2291
+          "probability": 0.1221
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 50,
+        "bttsConfidence": 40,
         "overUnderPick": "UNDER_2_5",
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1469,
-          "awayElo": 1781,
-          "eloWinProb": 0.194
+          "homeElo": 1671,
+          "awayElo": 1618,
+          "eloWinProb": 0.664
         }
       },
-      "confidenceScore": 81
+      "confidenceScore": 52
     },
     {
-      "id": "fix_35_14_KRCGenk",
+      "id": "fix_35_15_UnionStGilloise",
       "leagueId": "35",
       "leagueName": "Belgian Pro League",
-      "dateRaw": "Sat 23/01",
-      "dateIso": "2027-01-02T12:00:00.000Z",
+      "dateRaw": "Sun 24/01",
+      "dateIso": "2027-01-03T12:00:00.000Z",
       "daysFromNow": 3,
-      "time": "16:00",
-      "homeTeam": "KRC Genk",
-      "awayTeam": "Zulte-Waregem",
+      "time": "15:00",
+      "homeTeam": "Union St Gilloise",
+      "awayTeam": "Waasland-Beveren",
       "odds": {
         "home": null,
         "draw": null,
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 2.72,
-        "awayExpectedGoals": 0.63,
-        "totalExpectedGoals": 3.36,
-        "bttsProbability": 0.4388,
-        "bttsNoProbability": 0.5612,
-        "over25Probability": 0.6446,
-        "under25Probability": 0.3554,
-        "homeWinProbability": 0.7563,
-        "drawProbability": 0.1338,
-        "awayWinProbability": 0.1522,
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.26,
+        "totalExpectedGoals": 4.76,
+        "bttsProbability": 0.2104,
+        "bttsNoProbability": 0.7896,
+        "over25Probability": 0.7675,
+        "under25Probability": 0.2325,
+        "homeWinProbability": 0.881,
+        "drawProbability": 0.0234,
+        "awayWinProbability": 0.0475,
         "predictedScore": {
-          "home": 2,
+          "home": 4,
           "away": 0,
-          "probability": 0.1293
+          "probability": 0.1457
         },
         "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1699,
-          "awayElo": 1638,
-          "eloWinProb": 0.674
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 2.72,
-        "awayExpectedGoals": 0.63,
-        "totalExpectedGoals": 3.36,
-        "bttsProbability": 0.4388,
-        "bttsNoProbability": 0.5612,
-        "over25Probability": 0.6446,
-        "under25Probability": 0.3554,
-        "homeWinProbability": 0.7563,
-        "drawProbability": 0.1338,
-        "awayWinProbability": 0.1522,
-        "predictedScore": {
-          "home": 2,
-          "away": 0,
-          "probability": 0.1293
-        },
-        "bttsPick": "BTTS_NO",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1699,
-          "awayElo": 1638,
-          "eloWinProb": 0.674
-        }
-      },
-      "confidenceScore": 64
-    },
-    {
-      "id": "fix_35_15_KVMechelen",
-      "leagueId": "35",
-      "leagueName": "Belgian Pro League",
-      "dateRaw": "Sat 23/01",
-      "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 3,
-      "time": "16:00",
-      "homeTeam": "KV Mechelen",
-      "awayTeam": "Lommel",
-      "odds": {
-        "home": null,
-        "draw": null,
-        "away": null
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.14,
-        "awayExpectedGoals": 3,
-        "totalExpectedGoals": 4.15,
-        "bttsProbability": 0.643,
-        "bttsNoProbability": 0.357,
-        "over25Probability": 0.7709,
-        "under25Probability": 0.2291,
-        "homeWinProbability": 0.2244,
-        "drawProbability": 0.1455,
-        "awayWinProbability": 0.6733,
-        "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0816
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
+        "bttsConfidence": 46,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 43,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1563,
-          "awayElo": 1672,
-          "eloWinProb": 0.437
+          "homeElo": 1925,
+          "awayElo": 1658,
+          "eloWinProb": 0.871
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.14,
-        "awayExpectedGoals": 3,
-        "totalExpectedGoals": 4.15,
-        "bttsProbability": 0.643,
-        "bttsNoProbability": 0.357,
-        "over25Probability": 0.7709,
-        "under25Probability": 0.2291,
-        "homeWinProbability": 0.2244,
-        "drawProbability": 0.1455,
-        "awayWinProbability": 0.6733,
+        "homeExpectedGoals": 4.5,
+        "awayExpectedGoals": 0.26,
+        "totalExpectedGoals": 4.76,
+        "bttsProbability": 0.2104,
+        "bttsNoProbability": 0.7896,
+        "over25Probability": 0.7675,
+        "under25Probability": 0.2325,
+        "homeWinProbability": 0.881,
+        "drawProbability": 0.0234,
+        "awayWinProbability": 0.0475,
         "predictedScore": {
-          "home": 1,
-          "away": 3,
-          "probability": 0.0816
+          "home": 4,
+          "away": 0,
+          "probability": 0.1457
         },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
+        "bttsPick": "BTTS_NO",
+        "bttsConfidence": 46,
         "overUnderPick": "OVER_2_5",
         "overUnderConfidence": 43,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1563,
-          "awayElo": 1672,
-          "eloWinProb": 0.437
+          "homeElo": 1925,
+          "awayElo": 1658,
+          "eloWinProb": 0.871
         }
       },
-      "confidenceScore": 77
+      "confidenceScore": 79
     }
   ],
   "results": [
@@ -1113,8 +1113,8 @@
           "eloWinProb": 0.486
         },
         "matchFingerprint": "35_kv mechelen_zulte-waregem_Sun 27-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-32B64E7D-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.823Z",
+        "auditHash": "SHA256-IMMUTABLE-421BC4BD-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1167,8 +1167,8 @@
           "eloWinProb": 0.829
         },
         "matchFingerprint": "35_gent_royal antwerp_Sun 27-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-87EA0A6-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.823Z",
+        "auditHash": "SHA256-IMMUTABLE-17E416E6-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1221,8 +1221,8 @@
           "eloWinProb": 0.629
         },
         "matchFingerprint": "35_krc genk_lommel_Sun 27-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-4F2C8DDD-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.823Z",
+        "auditHash": "SHA256-IMMUTABLE-3FC7179D-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1275,8 +1275,8 @@
           "eloWinProb": 0.759
         },
         "matchFingerprint": "35_anderlecht_sint truidense vv_Sun 27-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-3E1581F5-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.823Z",
+        "auditHash": "SHA256-IMMUTABLE-4D7AF835-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1329,8 +1329,8 @@
           "eloWinProb": 0.43
         },
         "matchFingerprint": "35_la louviere_waasland-beveren_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-23634AA9-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.823Z",
+        "auditHash": "SHA256-IMMUTABLE-13FDD469-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1383,8 +1383,8 @@
           "eloWinProb": 0.252
         },
         "matchFingerprint": "35_standard de liege_union st gilloise_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-1A471DB9-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.823Z",
+        "auditHash": "SHA256-IMMUTABLE-AE1A779-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1437,8 +1437,8 @@
           "eloWinProb": 0.581
         },
         "matchFingerprint": "35_leuven_westerlo_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-2DED91B9-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-3D5307DA-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1491,8 +1491,8 @@
           "eloWinProb": 0.368
         },
         "matchFingerprint": "35_kortrijk_cercle brugge_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-79540F3-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-16FAB714-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1545,8 +1545,8 @@
           "eloWinProb": 0.701
         },
         "matchFingerprint": "35_club brugge_charleroi_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-5CC7B9B2-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-6C2D2FD3-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1599,8 +1599,8 @@
           "eloWinProb": 0.342
         },
         "matchFingerprint": "35_westerlo_gent_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-2DC89E40-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-1E63281F-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1653,8 +1653,8 @@
           "eloWinProb": 0.692
         },
         "matchFingerprint": "35_union st gilloise_club brugge_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-14216D7C-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-4BBF75B-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1707,8 +1707,8 @@
           "eloWinProb": 0.802
         },
         "matchFingerprint": "35_sint truidense vv_kortrijk_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.596Z",
-        "auditHash": "SHA256-IMMUTABLE-1BA3C181-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-2B0937A2-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1761,8 +1761,8 @@
           "eloWinProb": 0.436
         },
         "matchFingerprint": "35_standard de liege_anderlecht_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.597Z",
-        "auditHash": "SHA256-IMMUTABLE-2F5546E5-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-3EBABD25-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1815,8 +1815,8 @@
           "eloWinProb": 0.681
         },
         "matchFingerprint": "35_charleroi_krc genk_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.597Z",
-        "auditHash": "SHA256-IMMUTABLE-2721F1FC-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-3687683C-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
@@ -1869,8 +1869,8 @@
           "eloWinProb": 0.752
         },
         "matchFingerprint": "35_lommel_la louviere_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2026-12-30T13:54:35.597Z",
-        "auditHash": "SHA256-IMMUTABLE-25FDFF50-2026-12-30",
+        "lockedAt": "2026-12-31T14:08:37.824Z",
+        "auditHash": "SHA256-IMMUTABLE-16988910-2026-12-31",
         "isImmutable": true
       },
       "evaluation": {
