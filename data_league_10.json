@@ -1,109 +1,38 @@
 {
   "leagueId": "10",
   "leagueName": "Scottish Premiership",
-  "timestamp": "2027-01-01T14:45:01.858Z",
+  "timestamp": "2027-01-02T13:19:05.384Z",
   "fixtures": [
     {
-      "id": "fix_10_1_Dundee",
+      "id": "fix_10_1_Falkirk",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 02/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
-      "time": "12:30",
-      "homeTeam": "Dundee",
-      "awayTeam": "Dundee Utd",
-      "odds": {
-        "home": 3,
-        "draw": 3.7,
-        "away": 2.28
-      },
-      "prediction": {
-        "homeExpectedGoals": 1.54,
-        "awayExpectedGoals": 2.43,
-        "totalExpectedGoals": 3.97,
-        "bttsProbability": 0.7171,
-        "bttsNoProbability": 0.2829,
-        "over25Probability": 0.7533,
-        "under25Probability": 0.2467,
-        "homeWinProbability": 0.3231,
-        "drawProbability": 0.1989,
-        "awayWinProbability": 0.5452,
-        "predictedScore": {
-          "home": 1,
-          "away": 2,
-          "probability": 0.0859
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.65,
-        "eloBlend": {
-          "homeElo": 1624,
-          "awayElo": 1694,
-          "eloWinProb": 0.493
-        }
-      },
-      "pred": {
-        "homeExpectedGoals": 1.54,
-        "awayExpectedGoals": 2.43,
-        "totalExpectedGoals": 3.97,
-        "bttsProbability": 0.7171,
-        "bttsNoProbability": 0.2829,
-        "over25Probability": 0.7533,
-        "under25Probability": 0.2467,
-        "homeWinProbability": 0.3231,
-        "drawProbability": 0.1989,
-        "awayWinProbability": 0.5452,
-        "predictedScore": {
-          "home": 1,
-          "away": 2,
-          "probability": 0.0859
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.65,
-        "eloBlend": {
-          "homeElo": 1624,
-          "awayElo": 1694,
-          "eloWinProb": 0.493
-        }
-      },
-      "confidenceScore": 75
-    },
-    {
-      "id": "fix_10_2_Falkirk",
-      "leagueId": "10",
-      "leagueName": "Scottish Premiership",
-      "dateRaw": "Sat 02/01",
-      "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Falkirk",
       "awayTeam": "Hibernian",
       "odds": {
-        "home": 3.11,
-        "draw": 3.53,
-        "away": 2.26
+        "home": 3.07,
+        "draw": 3.57,
+        "away": 2.32
       },
       "prediction": {
-        "homeExpectedGoals": 1.23,
+        "homeExpectedGoals": 1.24,
         "awayExpectedGoals": 0.76,
-        "totalExpectedGoals": 1.99,
-        "bttsProbability": 0.3836,
-        "bttsNoProbability": 0.6164,
-        "over25Probability": 0.3204,
-        "under25Probability": 0.6796,
-        "homeWinProbability": 0.5487,
-        "drawProbability": 0.3126,
-        "awayWinProbability": 0.248,
+        "totalExpectedGoals": 2,
+        "bttsProbability": 0.3849,
+        "bttsNoProbability": 0.6151,
+        "over25Probability": 0.322,
+        "under25Probability": 0.678,
+        "homeWinProbability": 0.5491,
+        "drawProbability": 0.3121,
+        "awayWinProbability": 0.2481,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.161
+          "probability": 0.1605
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -117,20 +46,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.23,
+        "homeExpectedGoals": 1.24,
         "awayExpectedGoals": 0.76,
-        "totalExpectedGoals": 1.99,
-        "bttsProbability": 0.3836,
-        "bttsNoProbability": 0.6164,
-        "over25Probability": 0.3204,
-        "under25Probability": 0.6796,
-        "homeWinProbability": 0.5487,
-        "drawProbability": 0.3126,
-        "awayWinProbability": 0.248,
+        "totalExpectedGoals": 2,
+        "bttsProbability": 0.3849,
+        "bttsNoProbability": 0.6151,
+        "over25Probability": 0.322,
+        "under25Probability": 0.678,
+        "homeWinProbability": 0.5491,
+        "drawProbability": 0.3121,
+        "awayWinProbability": 0.2481,
         "predictedScore": {
           "home": 1,
           "away": 0,
-          "probability": 0.161
+          "probability": 0.1605
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -146,35 +75,35 @@
       "confidenceScore": 68
     },
     {
-      "id": "fix_10_3_Hearts",
+      "id": "fix_10_2_Hearts",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 02/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Hearts",
       "awayTeam": "Kilmarnock",
       "odds": {
-        "home": 1.35,
-        "draw": 5.5,
-        "away": 7.8
+        "home": 1.37,
+        "draw": 5.8,
+        "away": 8.25
       },
       "prediction": {
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.55,
         "totalExpectedGoals": 5.05,
-        "bttsProbability": 0.3804,
-        "bttsNoProbability": 0.6196,
-        "over25Probability": 0.7926,
-        "under25Probability": 0.2074,
+        "bttsProbability": 0.3812,
+        "bttsNoProbability": 0.6188,
+        "over25Probability": 0.7927,
+        "under25Probability": 0.2073,
         "homeWinProbability": 0.8599,
-        "drawProbability": 0.0369,
+        "drawProbability": 0.037,
         "awayWinProbability": 0.0598,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.11
+          "probability": 0.1098
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -191,17 +120,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.55,
         "totalExpectedGoals": 5.05,
-        "bttsProbability": 0.3804,
-        "bttsNoProbability": 0.6196,
-        "over25Probability": 0.7926,
-        "under25Probability": 0.2074,
+        "bttsProbability": 0.3812,
+        "bttsNoProbability": 0.6188,
+        "over25Probability": 0.7927,
+        "under25Probability": 0.2073,
         "homeWinProbability": 0.8599,
-        "drawProbability": 0.0369,
+        "drawProbability": 0.037,
         "awayWinProbability": 0.0598,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.11
+          "probability": 0.1098
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -217,35 +146,35 @@
       "confidenceScore": 79
     },
     {
-      "id": "fix_10_4_Motherwell",
+      "id": "fix_10_3_Motherwell",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 02/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Motherwell",
       "awayTeam": "St Johnstone",
       "odds": {
-        "home": 2.01,
-        "draw": 3.69,
-        "away": 3.58
+        "home": 2.05,
+        "draw": 3.68,
+        "away": 3.6
       },
       "prediction": {
         "homeExpectedGoals": 1.6,
         "awayExpectedGoals": 1.1,
         "totalExpectedGoals": 2.7,
-        "bttsProbability": 0.5388,
-        "bttsNoProbability": 0.4612,
-        "over25Probability": 0.5051,
-        "under25Probability": 0.4949,
-        "homeWinProbability": 0.5236,
-        "drawProbability": 0.2635,
-        "awayWinProbability": 0.3049,
+        "bttsProbability": 0.5402,
+        "bttsNoProbability": 0.4598,
+        "over25Probability": 0.507,
+        "under25Probability": 0.493,
+        "homeWinProbability": 0.5239,
+        "drawProbability": 0.263,
+        "awayWinProbability": 0.305,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1256
+          "probability": 0.1253
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -262,17 +191,17 @@
         "homeExpectedGoals": 1.6,
         "awayExpectedGoals": 1.1,
         "totalExpectedGoals": 2.7,
-        "bttsProbability": 0.5388,
-        "bttsNoProbability": 0.4612,
-        "over25Probability": 0.5051,
-        "under25Probability": 0.4949,
-        "homeWinProbability": 0.5236,
-        "drawProbability": 0.2635,
-        "awayWinProbability": 0.3049,
+        "bttsProbability": 0.5402,
+        "bttsNoProbability": 0.4598,
+        "over25Probability": 0.507,
+        "under25Probability": 0.493,
+        "homeWinProbability": 0.5239,
+        "drawProbability": 0.263,
+        "awayWinProbability": 0.305,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1256
+          "probability": 0.1253
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -288,35 +217,35 @@
       "confidenceScore": 54
     },
     {
-      "id": "fix_10_5_Rangers",
+      "id": "fix_10_4_Rangers",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sun 03/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "12:00",
       "homeTeam": "Rangers",
       "awayTeam": "Celtic",
       "odds": {
-        "home": 1.78,
-        "draw": 3.98,
-        "away": 4.23
+        "home": 1.82,
+        "draw": 3.9,
+        "away": 4.1
       },
       "prediction": {
-        "homeExpectedGoals": 2.05,
+        "homeExpectedGoals": 2.06,
         "awayExpectedGoals": 0.99,
-        "totalExpectedGoals": 3.04,
-        "bttsProbability": 0.552,
-        "bttsNoProbability": 0.448,
-        "over25Probability": 0.5847,
-        "under25Probability": 0.4153,
-        "homeWinProbability": 0.6159,
-        "drawProbability": 0.218,
+        "totalExpectedGoals": 3.05,
+        "bttsProbability": 0.5533,
+        "bttsNoProbability": 0.4467,
+        "over25Probability": 0.5866,
+        "under25Probability": 0.4134,
+        "homeWinProbability": 0.6162,
+        "drawProbability": 0.2175,
         "awayWinProbability": 0.2416,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1027
+          "probability": 0.1024
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -330,20 +259,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 2.05,
+        "homeExpectedGoals": 2.06,
         "awayExpectedGoals": 0.99,
-        "totalExpectedGoals": 3.04,
-        "bttsProbability": 0.552,
-        "bttsNoProbability": 0.448,
-        "over25Probability": 0.5847,
-        "under25Probability": 0.4153,
-        "homeWinProbability": 0.6159,
-        "drawProbability": 0.218,
+        "totalExpectedGoals": 3.05,
+        "bttsProbability": 0.5533,
+        "bttsNoProbability": 0.4467,
+        "over25Probability": 0.5866,
+        "under25Probability": 0.4134,
+        "homeWinProbability": 0.6162,
+        "drawProbability": 0.2175,
         "awayWinProbability": 0.2416,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1027
+          "probability": 0.1024
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -356,15 +285,15 @@
           "eloWinProb": 0.621
         }
       },
-      "confidenceScore": 58
+      "confidenceScore": 59
     },
     {
-      "id": "fix_10_6_StMirren",
+      "id": "fix_10_5_StMirren",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sun 03/01",
       "dateIso": "2027-01-03T12:00:00.000Z",
-      "daysFromNow": 2,
+      "daysFromNow": 1,
       "time": "14:30",
       "homeTeam": "St Mirren",
       "awayTeam": "Aberdeen",
@@ -375,19 +304,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.57,
-        "awayExpectedGoals": 2.67,
-        "totalExpectedGoals": 4.24,
-        "bttsProbability": 0.7351,
-        "bttsNoProbability": 0.2649,
-        "over25Probability": 0.7881,
-        "under25Probability": 0.2119,
+        "awayExpectedGoals": 2.68,
+        "totalExpectedGoals": 4.25,
+        "bttsProbability": 0.7363,
+        "bttsNoProbability": 0.2637,
+        "over25Probability": 0.7895,
+        "under25Probability": 0.2105,
         "homeWinProbability": 0.3211,
-        "drawProbability": 0.1841,
-        "awayWinProbability": 0.555,
+        "drawProbability": 0.1837,
+        "awayWinProbability": 0.5553,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0807
+          "probability": 0.0804
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -402,19 +331,19 @@
       },
       "pred": {
         "homeExpectedGoals": 1.57,
-        "awayExpectedGoals": 2.67,
-        "totalExpectedGoals": 4.24,
-        "bttsProbability": 0.7351,
-        "bttsNoProbability": 0.2649,
-        "over25Probability": 0.7881,
-        "under25Probability": 0.2119,
+        "awayExpectedGoals": 2.68,
+        "totalExpectedGoals": 4.25,
+        "bttsProbability": 0.7363,
+        "bttsNoProbability": 0.2637,
+        "over25Probability": 0.7895,
+        "under25Probability": 0.2105,
         "homeWinProbability": 0.3211,
-        "drawProbability": 0.1841,
-        "awayWinProbability": 0.555,
+        "drawProbability": 0.1837,
+        "awayWinProbability": 0.5553,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0807
+          "probability": 0.0804
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -430,12 +359,12 @@
       "confidenceScore": 79
     },
     {
-      "id": "fix_10_7_Aberdeen",
+      "id": "fix_10_6_Aberdeen",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 09/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Aberdeen",
       "awayTeam": "Hearts",
@@ -445,20 +374,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 0.75,
+        "homeExpectedGoals": 0.76,
         "awayExpectedGoals": 2.83,
-        "totalExpectedGoals": 3.58,
-        "bttsProbability": 0.4974,
-        "bttsNoProbability": 0.5026,
-        "over25Probability": 0.6854,
-        "under25Probability": 0.3146,
+        "totalExpectedGoals": 3.59,
+        "bttsProbability": 0.4985,
+        "bttsNoProbability": 0.5015,
+        "over25Probability": 0.687,
+        "under25Probability": 0.313,
         "homeWinProbability": 0.1535,
-        "drawProbability": 0.1346,
-        "awayWinProbability": 0.7534,
+        "drawProbability": 0.1341,
+        "awayWinProbability": 0.7537,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.1112
+          "probability": 0.1107
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -472,20 +401,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 0.75,
+        "homeExpectedGoals": 0.76,
         "awayExpectedGoals": 2.83,
-        "totalExpectedGoals": 3.58,
-        "bttsProbability": 0.4974,
-        "bttsNoProbability": 0.5026,
-        "over25Probability": 0.6854,
-        "under25Probability": 0.3146,
+        "totalExpectedGoals": 3.59,
+        "bttsProbability": 0.4985,
+        "bttsNoProbability": 0.5015,
+        "over25Probability": 0.687,
+        "under25Probability": 0.313,
         "homeWinProbability": 0.1535,
-        "drawProbability": 0.1346,
-        "awayWinProbability": 0.7534,
+        "drawProbability": 0.1341,
+        "awayWinProbability": 0.7537,
         "predictedScore": {
           "home": 0,
           "away": 2,
-          "probability": 0.1112
+          "probability": 0.1107
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -501,12 +430,12 @@
       "confidenceScore": 69
     },
     {
-      "id": "fix_10_8_Celtic",
+      "id": "fix_10_7_Celtic",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 09/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Celtic",
       "awayTeam": "Dundee",
@@ -519,17 +448,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.29,
         "totalExpectedGoals": 4.79,
-        "bttsProbability": 0.2255,
-        "bttsNoProbability": 0.7745,
-        "over25Probability": 0.7696,
-        "under25Probability": 0.2304,
-        "homeWinProbability": 0.8796,
-        "drawProbability": 0.0244,
-        "awayWinProbability": 0.0483,
+        "bttsProbability": 0.2276,
+        "bttsNoProbability": 0.7724,
+        "over25Probability": 0.7699,
+        "under25Probability": 0.2301,
+        "homeWinProbability": 0.8783,
+        "drawProbability": 0.0245,
+        "awayWinProbability": 0.0495,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1425
+          "probability": 0.1421
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -538,25 +467,25 @@
         "iicdScore": 0.65,
         "eloBlend": {
           "homeElo": 1889,
-          "awayElo": 1624,
-          "eloWinProb": 0.87
+          "awayElo": 1629,
+          "eloWinProb": 0.867
         }
       },
       "pred": {
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.29,
         "totalExpectedGoals": 4.79,
-        "bttsProbability": 0.2255,
-        "bttsNoProbability": 0.7745,
-        "over25Probability": 0.7696,
-        "under25Probability": 0.2304,
-        "homeWinProbability": 0.8796,
-        "drawProbability": 0.0244,
-        "awayWinProbability": 0.0483,
+        "bttsProbability": 0.2276,
+        "bttsNoProbability": 0.7724,
+        "over25Probability": 0.7699,
+        "under25Probability": 0.2301,
+        "homeWinProbability": 0.8783,
+        "drawProbability": 0.0245,
+        "awayWinProbability": 0.0495,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1425
+          "probability": 0.1421
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -565,19 +494,19 @@
         "iicdScore": 0.65,
         "eloBlend": {
           "homeElo": 1889,
-          "awayElo": 1624,
-          "eloWinProb": 0.87
+          "awayElo": 1629,
+          "eloWinProb": 0.867
         }
       },
       "confidenceScore": 77
     },
     {
-      "id": "fix_10_9_Hibernian",
+      "id": "fix_10_8_Hibernian",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 09/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Hibernian",
       "awayTeam": "Motherwell",
@@ -588,19 +517,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 1.25,
-        "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 2.8,
-        "bttsProbability": 0.5683,
-        "bttsNoProbability": 0.4317,
-        "over25Probability": 0.5298,
-        "under25Probability": 0.4702,
-        "homeWinProbability": 0.3903,
-        "drawProbability": 0.2637,
-        "awayWinProbability": 0.4381,
+        "awayExpectedGoals": 1.56,
+        "totalExpectedGoals": 2.81,
+        "bttsProbability": 0.5697,
+        "bttsNoProbability": 0.4303,
+        "over25Probability": 0.5316,
+        "under25Probability": 0.4684,
+        "homeWinProbability": 0.3904,
+        "drawProbability": 0.2633,
+        "awayWinProbability": 0.4383,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1249
+          "probability": 0.1246
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -615,19 +544,19 @@
       },
       "pred": {
         "homeExpectedGoals": 1.25,
-        "awayExpectedGoals": 1.55,
-        "totalExpectedGoals": 2.8,
-        "bttsProbability": 0.5683,
-        "bttsNoProbability": 0.4317,
-        "over25Probability": 0.5298,
-        "under25Probability": 0.4702,
-        "homeWinProbability": 0.3903,
-        "drawProbability": 0.2637,
-        "awayWinProbability": 0.4381,
+        "awayExpectedGoals": 1.56,
+        "totalExpectedGoals": 2.81,
+        "bttsProbability": 0.5697,
+        "bttsNoProbability": 0.4303,
+        "over25Probability": 0.5316,
+        "under25Probability": 0.4684,
+        "homeWinProbability": 0.3904,
+        "drawProbability": 0.2633,
+        "awayWinProbability": 0.4383,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1249
+          "probability": 0.1246
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -643,12 +572,12 @@
       "confidenceScore": 57
     },
     {
-      "id": "fix_10_10_Kilmarnock",
+      "id": "fix_10_9_Kilmarnock",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 09/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "Kilmarnock",
       "awayTeam": "St Mirren",
@@ -658,20 +587,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 1.92,
+        "homeExpectedGoals": 1.93,
         "awayExpectedGoals": 1.88,
-        "totalExpectedGoals": 3.8,
-        "bttsProbability": 0.7264,
-        "bttsNoProbability": 0.2736,
-        "over25Probability": 0.7292,
-        "under25Probability": 0.2708,
-        "homeWinProbability": 0.4704,
-        "drawProbability": 0.2226,
-        "awayWinProbability": 0.3839,
+        "totalExpectedGoals": 3.81,
+        "bttsProbability": 0.7277,
+        "bttsNoProbability": 0.2723,
+        "over25Probability": 0.7309,
+        "under25Probability": 0.2691,
+        "homeWinProbability": 0.4705,
+        "drawProbability": 0.2222,
+        "awayWinProbability": 0.384,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0857
+          "probability": 0.0852
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -685,20 +614,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.92,
+        "homeExpectedGoals": 1.93,
         "awayExpectedGoals": 1.88,
-        "totalExpectedGoals": 3.8,
-        "bttsProbability": 0.7264,
-        "bttsNoProbability": 0.2736,
-        "over25Probability": 0.7292,
-        "under25Probability": 0.2708,
-        "homeWinProbability": 0.4704,
-        "drawProbability": 0.2226,
-        "awayWinProbability": 0.3839,
+        "totalExpectedGoals": 3.81,
+        "bttsProbability": 0.7277,
+        "bttsNoProbability": 0.2723,
+        "over25Probability": 0.7309,
+        "under25Probability": 0.2691,
+        "homeWinProbability": 0.4705,
+        "drawProbability": 0.2222,
+        "awayWinProbability": 0.384,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.0857
+          "probability": 0.0852
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -714,12 +643,12 @@
       "confidenceScore": 73
     },
     {
-      "id": "fix_10_11_StJohnstone",
+      "id": "fix_10_10_StJohnstone",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 09/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "15:00",
       "homeTeam": "St Johnstone",
       "awayTeam": "Falkirk",
@@ -731,18 +660,18 @@
       "prediction": {
         "homeExpectedGoals": 1.27,
         "awayExpectedGoals": 1.64,
-        "totalExpectedGoals": 2.9,
-        "bttsProbability": 0.5849,
-        "bttsNoProbability": 0.4151,
-        "over25Probability": 0.5544,
-        "under25Probability": 0.4456,
-        "homeWinProbability": 0.3624,
-        "drawProbability": 0.2565,
-        "awayWinProbability": 0.4706,
+        "totalExpectedGoals": 2.91,
+        "bttsProbability": 0.5863,
+        "bttsNoProbability": 0.4137,
+        "over25Probability": 0.5563,
+        "under25Probability": 0.4437,
+        "homeWinProbability": 0.3625,
+        "drawProbability": 0.2561,
+        "awayWinProbability": 0.4708,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1205
+          "probability": 0.1202
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -758,18 +687,18 @@
       "pred": {
         "homeExpectedGoals": 1.27,
         "awayExpectedGoals": 1.64,
-        "totalExpectedGoals": 2.9,
-        "bttsProbability": 0.5849,
-        "bttsNoProbability": 0.4151,
-        "over25Probability": 0.5544,
-        "under25Probability": 0.4456,
-        "homeWinProbability": 0.3624,
-        "drawProbability": 0.2565,
-        "awayWinProbability": 0.4706,
+        "totalExpectedGoals": 2.91,
+        "bttsProbability": 0.5863,
+        "bttsNoProbability": 0.4137,
+        "over25Probability": 0.5563,
+        "under25Probability": 0.4437,
+        "homeWinProbability": 0.3625,
+        "drawProbability": 0.2561,
+        "awayWinProbability": 0.4708,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1205
+          "probability": 0.1202
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -782,15 +711,15 @@
           "eloWinProb": 0.499
         }
       },
-      "confidenceScore": 58
+      "confidenceScore": 59
     },
     {
-      "id": "fix_10_12_DundeeUtd",
+      "id": "fix_10_11_DundeeUtd",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 09/01",
       "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysFromNow": 1,
+      "daysFromNow": 0,
       "time": "17:30",
       "homeTeam": "Dundee Utd",
       "awayTeam": "Rangers",
@@ -801,19 +730,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.53,
-        "awayExpectedGoals": 3.26,
-        "totalExpectedGoals": 3.79,
-        "bttsProbability": 0.3882,
-        "bttsNoProbability": 0.6118,
-        "over25Probability": 0.7108,
-        "under25Probability": 0.2892,
-        "homeWinProbability": 0.1225,
-        "drawProbability": 0.0862,
-        "awayWinProbability": 0.8093,
+        "awayExpectedGoals": 3.25,
+        "totalExpectedGoals": 3.78,
+        "bttsProbability": 0.3913,
+        "bttsNoProbability": 0.6087,
+        "over25Probability": 0.7096,
+        "under25Probability": 0.2904,
+        "homeWinProbability": 0.1252,
+        "drawProbability": 0.0877,
+        "awayWinProbability": 0.806,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1309
+          "probability": 0.1304
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -821,26 +750,26 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1694,
+          "homeElo": 1699,
           "awayElo": 1910,
-          "eloWinProb": 0.295
+          "eloWinProb": 0.301
         }
       },
       "pred": {
         "homeExpectedGoals": 0.53,
-        "awayExpectedGoals": 3.26,
-        "totalExpectedGoals": 3.79,
-        "bttsProbability": 0.3882,
-        "bttsNoProbability": 0.6118,
-        "over25Probability": 0.7108,
-        "under25Probability": 0.2892,
-        "homeWinProbability": 0.1225,
-        "drawProbability": 0.0862,
-        "awayWinProbability": 0.8093,
+        "awayExpectedGoals": 3.25,
+        "totalExpectedGoals": 3.78,
+        "bttsProbability": 0.3913,
+        "bttsNoProbability": 0.6087,
+        "over25Probability": 0.7096,
+        "under25Probability": 0.2904,
+        "homeWinProbability": 0.1252,
+        "drawProbability": 0.0877,
+        "awayWinProbability": 0.806,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1309
+          "probability": 0.1304
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -848,20 +777,20 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1694,
+          "homeElo": 1699,
           "awayElo": 1910,
-          "eloWinProb": 0.295
+          "eloWinProb": 0.301
         }
       },
       "confidenceScore": 71
     },
     {
-      "id": "fix_10_13_DundeeUtd",
+      "id": "fix_10_12_DundeeUtd",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Tue 12/01",
       "dateIso": "2027-01-05T12:00:00.000Z",
-      "daysFromNow": 4,
+      "daysFromNow": 3,
       "time": "19:45",
       "homeTeam": "Dundee Utd",
       "awayTeam": "Hearts",
@@ -871,16 +800,16 @@
         "away": 2.21
       },
       "prediction": {
-        "homeExpectedGoals": 1.13,
-        "awayExpectedGoals": 3.36,
+        "homeExpectedGoals": 1.14,
+        "awayExpectedGoals": 3.34,
         "totalExpectedGoals": 4.48,
-        "bttsProbability": 0.6404,
-        "bttsNoProbability": 0.3596,
+        "bttsProbability": 0.6441,
+        "bttsNoProbability": 0.3559,
         "over25Probability": 0.803,
         "under25Probability": 0.197,
-        "homeWinProbability": 0.1962,
-        "drawProbability": 0.1212,
-        "awayWinProbability": 0.711,
+        "homeWinProbability": 0.2001,
+        "drawProbability": 0.1229,
+        "awayWinProbability": 0.7063,
         "predictedScore": {
           "home": 1,
           "away": 3,
@@ -892,22 +821,22 @@
         "overUnderConfidence": 48,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1694,
+          "homeElo": 1699,
           "awayElo": 1828,
-          "eloWinProb": 0.402
+          "eloWinProb": 0.409
         }
       },
       "pred": {
-        "homeExpectedGoals": 1.13,
-        "awayExpectedGoals": 3.36,
+        "homeExpectedGoals": 1.14,
+        "awayExpectedGoals": 3.34,
         "totalExpectedGoals": 4.48,
-        "bttsProbability": 0.6404,
-        "bttsNoProbability": 0.3596,
+        "bttsProbability": 0.6441,
+        "bttsNoProbability": 0.3559,
         "over25Probability": 0.803,
         "under25Probability": 0.197,
-        "homeWinProbability": 0.1962,
-        "drawProbability": 0.1212,
-        "awayWinProbability": 0.711,
+        "homeWinProbability": 0.2001,
+        "drawProbability": 0.1229,
+        "awayWinProbability": 0.7063,
         "predictedScore": {
           "home": 1,
           "away": 3,
@@ -919,20 +848,20 @@
         "overUnderConfidence": 48,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1694,
+          "homeElo": 1699,
           "awayElo": 1828,
-          "eloWinProb": 0.402
+          "eloWinProb": 0.409
         }
       },
       "confidenceScore": 80
     },
     {
-      "id": "fix_10_14_Celtic",
+      "id": "fix_10_13_Celtic",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 13/01",
       "dateIso": "2027-01-06T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "19:45",
       "homeTeam": "Celtic",
       "awayTeam": "Hibernian",
@@ -942,20 +871,20 @@
         "away": null
       },
       "prediction": {
-        "homeExpectedGoals": 3.87,
+        "homeExpectedGoals": 3.89,
         "awayExpectedGoals": 0.45,
-        "totalExpectedGoals": 4.33,
-        "bttsProbability": 0.3423,
-        "bttsNoProbability": 0.6577,
-        "over25Probability": 0.7621,
-        "under25Probability": 0.2379,
-        "homeWinProbability": 0.8841,
-        "drawProbability": 0.0515,
+        "totalExpectedGoals": 4.34,
+        "bttsProbability": 0.3429,
+        "bttsNoProbability": 0.6571,
+        "over25Probability": 0.763,
+        "under25Probability": 0.237,
+        "homeWinProbability": 0.884,
+        "drawProbability": 0.0512,
         "awayWinProbability": 0.0537,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1279
+          "probability": 0.1274
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -969,20 +898,20 @@
         }
       },
       "pred": {
-        "homeExpectedGoals": 3.87,
+        "homeExpectedGoals": 3.89,
         "awayExpectedGoals": 0.45,
-        "totalExpectedGoals": 4.33,
-        "bttsProbability": 0.3423,
-        "bttsNoProbability": 0.6577,
-        "over25Probability": 0.7621,
-        "under25Probability": 0.2379,
-        "homeWinProbability": 0.8841,
-        "drawProbability": 0.0515,
+        "totalExpectedGoals": 4.34,
+        "bttsProbability": 0.3429,
+        "bttsNoProbability": 0.6571,
+        "over25Probability": 0.763,
+        "under25Probability": 0.237,
+        "homeWinProbability": 0.884,
+        "drawProbability": 0.0512,
         "awayWinProbability": 0.0537,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1279
+          "probability": 0.1274
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -998,12 +927,12 @@
       "confidenceScore": 76
     },
     {
-      "id": "fix_10_15_StJohnstone",
+      "id": "fix_10_14_StJohnstone",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 13/01",
       "dateIso": "2027-01-06T12:00:00.000Z",
-      "daysFromNow": 5,
+      "daysFromNow": 4,
       "time": "20:00",
       "homeTeam": "St Johnstone",
       "awayTeam": "Rangers",
@@ -1014,19 +943,19 @@
       },
       "prediction": {
         "homeExpectedGoals": 0.73,
-        "awayExpectedGoals": 3.78,
-        "totalExpectedGoals": 4.51,
-        "bttsProbability": 0.4865,
-        "bttsNoProbability": 0.5135,
-        "over25Probability": 0.7881,
-        "under25Probability": 0.2119,
-        "homeWinProbability": 0.1012,
-        "drawProbability": 0.0734,
-        "awayWinProbability": 0.8257,
+        "awayExpectedGoals": 3.79,
+        "totalExpectedGoals": 4.52,
+        "bttsProbability": 0.4873,
+        "bttsNoProbability": 0.5127,
+        "over25Probability": 0.789,
+        "under25Probability": 0.211,
+        "homeWinProbability": 0.1011,
+        "drawProbability": 0.073,
+        "awayWinProbability": 0.8256,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0993
+          "probability": 0.0989
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1041,19 +970,19 @@
       },
       "pred": {
         "homeExpectedGoals": 0.73,
-        "awayExpectedGoals": 3.78,
-        "totalExpectedGoals": 4.51,
-        "bttsProbability": 0.4865,
-        "bttsNoProbability": 0.5135,
-        "over25Probability": 0.7881,
-        "under25Probability": 0.2119,
-        "homeWinProbability": 0.1012,
-        "drawProbability": 0.0734,
-        "awayWinProbability": 0.8257,
+        "awayExpectedGoals": 3.79,
+        "totalExpectedGoals": 4.52,
+        "bttsProbability": 0.4873,
+        "bttsNoProbability": 0.5127,
+        "over25Probability": 0.789,
+        "under25Probability": 0.211,
+        "homeWinProbability": 0.1011,
+        "drawProbability": 0.073,
+        "awayWinProbability": 0.8256,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.0993
+          "probability": 0.0989
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1067,11 +996,136 @@
         }
       },
       "confidenceScore": 79
+    },
+    {
+      "id": "fix_10_15_Dundee",
+      "leagueId": "10",
+      "leagueName": "Scottish Premiership",
+      "dateRaw": "Sat 23/01",
+      "dateIso": "2027-01-02T12:00:00.000Z",
+      "daysFromNow": 0,
+      "time": "15:00",
+      "homeTeam": "Dundee",
+      "awayTeam": "Aberdeen",
+      "odds": {
+        "home": null,
+        "draw": null,
+        "away": null
+      },
+      "prediction": {
+        "homeExpectedGoals": 2.38,
+        "awayExpectedGoals": 2.07,
+        "totalExpectedGoals": 4.45,
+        "bttsProbability": 0.7924,
+        "bttsNoProbability": 0.2076,
+        "over25Probability": 0.8163,
+        "under25Probability": 0.1837,
+        "homeWinProbability": 0.5045,
+        "drawProbability": 0.2004,
+        "awayWinProbability": 0.3624,
+        "predictedScore": {
+          "home": 2,
+          "away": 2,
+          "probability": 0.0708
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 41,
+        "iicdScore": 0.65,
+        "eloBlend": {
+          "homeElo": 1629,
+          "awayElo": 1625,
+          "eloWinProb": 0.598
+        }
+      },
+      "pred": {
+        "homeExpectedGoals": 2.38,
+        "awayExpectedGoals": 2.07,
+        "totalExpectedGoals": 4.45,
+        "bttsProbability": 0.7924,
+        "bttsNoProbability": 0.2076,
+        "over25Probability": 0.8163,
+        "under25Probability": 0.1837,
+        "homeWinProbability": 0.5045,
+        "drawProbability": 0.2004,
+        "awayWinProbability": 0.3624,
+        "predictedScore": {
+          "home": 2,
+          "away": 2,
+          "probability": 0.0708
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 41,
+        "iicdScore": 0.65,
+        "eloBlend": {
+          "homeElo": 1629,
+          "awayElo": 1625,
+          "eloWinProb": 0.598
+        }
+      },
+      "confidenceScore": 82
     }
   ],
   "results": [
     {
-      "id": "res_10_1_Aberdeen",
+      "id": "res_10_1_Dundee",
+      "leagueId": "10",
+      "leagueName": "Scottish Premiership",
+      "dateRaw": "Sat 02-Jan-2027",
+      "dateIso": "2027-01-02T12:00:00.000Z",
+      "daysAgo": 0,
+      "time": "12:30",
+      "homeTeam": "Dundee",
+      "awayTeam": "Dundee Utd",
+      "score": "1-1",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "totalGoals": 2,
+      "actualBtts": true,
+      "actualOver25": false,
+      "prediction": {
+        "homeExpectedGoals": 1.45,
+        "awayExpectedGoals": 2.24,
+        "totalExpectedGoals": 3.69,
+        "bttsProbability": 0.687,
+        "bttsNoProbability": 0.313,
+        "over25Probability": 0.7104,
+        "under25Probability": 0.2896,
+        "homeWinProbability": 0.3282,
+        "drawProbability": 0.211,
+        "awayWinProbability": 0.5331,
+        "predictedScore": {
+          "home": 1,
+          "away": 2,
+          "probability": 0.0908
+        },
+        "bttsPick": "BTTS_SI",
+        "bttsConfidence": 40,
+        "overUnderPick": "OVER_2_5",
+        "overUnderConfidence": 40,
+        "iicdScore": 0.65,
+        "eloBlend": {
+          "homeElo": 1629,
+          "awayElo": 1699,
+          "eloWinProb": 0.493
+        },
+        "matchFingerprint": "10_dundee_dundee utd_Sat 02-Jan_1.18_0.35_0.2_0.5_0.5",
+        "lockedAt": "2027-01-02T13:19:05.382Z",
+        "auditHash": "SHA256-IMMUTABLE-585C1D56-2027-01-02",
+        "isImmutable": true
+      },
+      "evaluation": {
+        "bttsHit": true,
+        "overUnderHit": false,
+        "bothHit": false,
+        "exactScoreHit": false
+      }
+    },
+    {
+      "id": "res_10_2_Aberdeen",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 30-Dec-2026",
@@ -1088,19 +1142,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 1.02,
-        "awayExpectedGoals": 1.15,
-        "totalExpectedGoals": 2.17,
-        "bttsProbability": 0.4456,
-        "bttsNoProbability": 0.5544,
-        "over25Probability": 0.3701,
-        "under25Probability": 0.6299,
-        "homeWinProbability": 0.4018,
-        "drawProbability": 0.3086,
-        "awayWinProbability": 0.3976,
+        "awayExpectedGoals": 1.16,
+        "totalExpectedGoals": 2.18,
+        "bttsProbability": 0.447,
+        "bttsNoProbability": 0.553,
+        "over25Probability": 0.3717,
+        "under25Probability": 0.6283,
+        "homeWinProbability": 0.4019,
+        "drawProbability": 0.3081,
+        "awayWinProbability": 0.3978,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1419
+          "probability": 0.1418
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1113,8 +1167,8 @@
           "eloWinProb": 0.569
         },
         "matchFingerprint": "10_aberdeen_motherwell_Wed 30-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-1627DF2F-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-71EA0A01-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1125,7 +1179,7 @@
       }
     },
     {
-      "id": "res_10_2_DundeeUtd",
+      "id": "res_10_3_DundeeUtd",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 30-Dec-2026",
@@ -1141,34 +1195,34 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.6,
-        "awayExpectedGoals": 3.54,
-        "totalExpectedGoals": 4.14,
-        "bttsProbability": 0.4293,
-        "bttsNoProbability": 0.5707,
-        "over25Probability": 0.7536,
-        "under25Probability": 0.2464,
-        "homeWinProbability": 0.1312,
-        "drawProbability": 0.077,
-        "awayWinProbability": 0.8004,
+        "homeExpectedGoals": 0.61,
+        "awayExpectedGoals": 3.52,
+        "totalExpectedGoals": 4.13,
+        "bttsProbability": 0.4327,
+        "bttsNoProbability": 0.5673,
+        "over25Probability": 0.7528,
+        "under25Probability": 0.2472,
+        "homeWinProbability": 0.134,
+        "drawProbability": 0.0784,
+        "awayWinProbability": 0.7972,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1173
+          "probability": 0.1169
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 41,
+        "overUnderConfidence": 40,
         "iicdScore": 0.8,
         "eloBlend": {
-          "homeElo": 1694,
+          "homeElo": 1699,
           "awayElo": 1889,
-          "eloWinProb": 0.321
+          "eloWinProb": 0.327
         },
         "matchFingerprint": "10_dundee utd_celtic_Wed 30-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-4B6BC595-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-180883B-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1179,7 +1233,7 @@
       }
     },
     {
-      "id": "res_10_3_Hibernian",
+      "id": "res_10_4_Hibernian",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 30-Dec-2026",
@@ -1197,18 +1251,18 @@
       "prediction": {
         "homeExpectedGoals": 1.37,
         "awayExpectedGoals": 1.33,
-        "totalExpectedGoals": 2.7,
-        "bttsProbability": 0.5556,
-        "bttsNoProbability": 0.4444,
-        "over25Probability": 0.5059,
-        "under25Probability": 0.4941,
-        "homeWinProbability": 0.4672,
-        "drawProbability": 0.2729,
-        "awayWinProbability": 0.3553,
+        "totalExpectedGoals": 2.71,
+        "bttsProbability": 0.5571,
+        "bttsNoProbability": 0.4429,
+        "over25Probability": 0.5078,
+        "under25Probability": 0.4922,
+        "homeWinProbability": 0.4674,
+        "drawProbability": 0.2724,
+        "awayWinProbability": 0.3554,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1298
+          "probability": 0.1296
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1221,8 +1275,8 @@
           "eloWinProb": 0.644
         },
         "matchFingerprint": "10_hibernian_st mirren_Wed 30-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-4A2A1E1A-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-72D3E259-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1233,7 +1287,7 @@
       }
     },
     {
-      "id": "res_10_4_Kilmarnock",
+      "id": "res_10_5_Kilmarnock",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 30-Dec-2026",
@@ -1250,19 +1304,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 1.18,
-        "awayExpectedGoals": 2.53,
-        "totalExpectedGoals": 3.71,
-        "bttsProbability": 0.6383,
-        "bttsNoProbability": 0.3617,
-        "over25Probability": 0.7114,
-        "under25Probability": 0.2886,
-        "homeWinProbability": 0.253,
-        "drawProbability": 0.1827,
-        "awayWinProbability": 0.6253,
+        "awayExpectedGoals": 2.54,
+        "totalExpectedGoals": 3.72,
+        "bttsProbability": 0.6395,
+        "bttsNoProbability": 0.3605,
+        "over25Probability": 0.713,
+        "under25Probability": 0.287,
+        "homeWinProbability": 0.2529,
+        "drawProbability": 0.1823,
+        "awayWinProbability": 0.6256,
         "predictedScore": {
           "home": 1,
           "away": 2,
-          "probability": 0.0925
+          "probability": 0.0923
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1275,8 +1329,8 @@
           "eloWinProb": 0.436
         },
         "matchFingerprint": "10_kilmarnock_falkirk_Wed 30-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-1AB60C3A-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-457B846E-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1287,7 +1341,7 @@
       }
     },
     {
-      "id": "res_10_5_Rangers",
+      "id": "res_10_6_Rangers",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 30-Dec-2026",
@@ -1304,19 +1358,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 4.5,
-        "awayExpectedGoals": 0.24,
-        "totalExpectedGoals": 4.74,
-        "bttsProbability": 0.1951,
-        "bttsNoProbability": 0.8049,
-        "over25Probability": 0.7654,
-        "under25Probability": 0.2346,
-        "homeWinProbability": 0.8861,
-        "drawProbability": 0.0223,
-        "awayWinProbability": 0.0431,
+        "awayExpectedGoals": 0.25,
+        "totalExpectedGoals": 4.75,
+        "bttsProbability": 0.1969,
+        "bttsNoProbability": 0.8031,
+        "over25Probability": 0.7656,
+        "under25Probability": 0.2344,
+        "homeWinProbability": 0.8849,
+        "drawProbability": 0.0224,
+        "awayWinProbability": 0.0442,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1489
+          "probability": 0.1485
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1325,12 +1379,12 @@
         "iicdScore": 0.65,
         "eloBlend": {
           "homeElo": 1910,
-          "awayElo": 1624,
-          "eloWinProb": 0.883
+          "awayElo": 1629,
+          "eloWinProb": 0.88
         },
         "matchFingerprint": "10_rangers_dundee_Wed 30-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-40CC184B-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-3D8CB7A1-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1341,7 +1395,7 @@
       }
     },
     {
-      "id": "res_10_6_StJohnstone",
+      "id": "res_10_7_StJohnstone",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Wed 30-Dec-2026",
@@ -1358,19 +1412,19 @@
       "actualOver25": false,
       "prediction": {
         "homeExpectedGoals": 1.39,
-        "awayExpectedGoals": 3.47,
-        "totalExpectedGoals": 4.86,
-        "bttsProbability": 0.7107,
-        "bttsNoProbability": 0.2893,
-        "over25Probability": 0.8375,
-        "under25Probability": 0.1625,
-        "homeWinProbability": 0.1848,
-        "drawProbability": 0.1277,
-        "awayWinProbability": 0.7155,
+        "awayExpectedGoals": 3.48,
+        "totalExpectedGoals": 4.88,
+        "bttsProbability": 0.7115,
+        "bttsNoProbability": 0.2885,
+        "over25Probability": 0.8383,
+        "under25Probability": 0.1617,
+        "homeWinProbability": 0.1847,
+        "drawProbability": 0.1274,
+        "awayWinProbability": 0.7156,
         "predictedScore": {
           "home": 1,
           "away": 3,
-          "probability": 0.075
+          "probability": 0.0748
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1383,8 +1437,8 @@
           "eloWinProb": 0.324
         },
         "matchFingerprint": "10_st johnstone_hearts_Wed 30-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-223CAFEA-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-22025BA7-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1395,7 +1449,7 @@
       }
     },
     {
-      "id": "res_10_7_Hearts",
+      "id": "res_10_8_Hearts",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sun 27-Dec-2026",
@@ -1411,25 +1465,25 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 3.62,
-        "awayExpectedGoals": 0.68,
-        "totalExpectedGoals": 4.3,
-        "bttsProbability": 0.4688,
-        "bttsNoProbability": 0.5312,
-        "over25Probability": 0.7712,
-        "under25Probability": 0.2288,
-        "homeWinProbability": 0.8471,
-        "drawProbability": 0.0786,
-        "awayWinProbability": 0.0813,
+        "homeExpectedGoals": 3.63,
+        "awayExpectedGoals": 0.69,
+        "totalExpectedGoals": 4.31,
+        "bttsProbability": 0.4696,
+        "bttsNoProbability": 0.5304,
+        "over25Probability": 0.7723,
+        "under25Probability": 0.2277,
+        "homeWinProbability": 0.8472,
+        "drawProbability": 0.0782,
+        "awayWinProbability": 0.0812,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.1069
+          "probability": 0.1065
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
         "overUnderPick": "OVER_2_5",
-        "overUnderConfidence": 43,
+        "overUnderConfidence": 44,
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1828,
@@ -1437,8 +1491,8 @@
           "eloWinProb": 0.829
         },
         "matchFingerprint": "10_hearts_hibernian_Sun 27-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-2A85CB10-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-1F4539DE-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1449,7 +1503,7 @@
       }
     },
     {
-      "id": "res_10_8_Kilmarnock",
+      "id": "res_10_9_Kilmarnock",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 26-Dec-2026",
@@ -1465,20 +1519,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 0.6,
+        "homeExpectedGoals": 0.61,
         "awayExpectedGoals": 4,
-        "totalExpectedGoals": 4.6,
-        "bttsProbability": 0.4237,
-        "bttsNoProbability": 0.5763,
-        "over25Probability": 0.7867,
-        "under25Probability": 0.2133,
-        "homeWinProbability": 0.0789,
-        "drawProbability": 0.0563,
-        "awayWinProbability": 0.8512,
+        "totalExpectedGoals": 4.61,
+        "bttsProbability": 0.4245,
+        "bttsNoProbability": 0.5755,
+        "over25Probability": 0.7869,
+        "under25Probability": 0.2131,
+        "homeWinProbability": 0.079,
+        "drawProbability": 0.0564,
+        "awayWinProbability": 0.8511,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.1067
+          "probability": 0.1065
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1491,8 +1545,8 @@
           "eloWinProb": 0.188
         },
         "matchFingerprint": "10_kilmarnock_rangers_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-4A0D44FE-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-5C608C4A-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1503,7 +1557,7 @@
       }
     },
     {
-      "id": "res_10_9_Celtic",
+      "id": "res_10_10_Celtic",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 26-Dec-2026",
@@ -1522,17 +1576,17 @@
         "homeExpectedGoals": 4.5,
         "awayExpectedGoals": 0.51,
         "totalExpectedGoals": 5.01,
-        "bttsProbability": 0.3589,
-        "bttsNoProbability": 0.6411,
-        "over25Probability": 0.7892,
-        "under25Probability": 0.2108,
-        "homeWinProbability": 0.8646,
+        "bttsProbability": 0.3596,
+        "bttsNoProbability": 0.6404,
+        "over25Probability": 0.7893,
+        "under25Probability": 0.2107,
+        "homeWinProbability": 0.8645,
         "drawProbability": 0.035,
         "awayWinProbability": 0.0564,
         "predictedScore": {
           "home": 4,
           "away": 0,
-          "probability": 0.1145
+          "probability": 0.1143
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1545,8 +1599,8 @@
           "eloWinProb": 0.858
         },
         "matchFingerprint": "10_celtic_motherwell_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-2C44B45B-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-41191379-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1557,7 +1611,7 @@
       }
     },
     {
-      "id": "res_10_10_Dundee",
+      "id": "res_10_11_Dundee",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 26-Dec-2026",
@@ -1573,20 +1627,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.26,
-        "awayExpectedGoals": 1.46,
-        "totalExpectedGoals": 3.71,
-        "bttsProbability": 0.6897,
-        "bttsNoProbability": 0.3103,
-        "over25Probability": 0.7143,
-        "under25Probability": 0.2857,
-        "homeWinProbability": 0.5843,
-        "drawProbability": 0.21,
-        "awayWinProbability": 0.2777,
+        "homeExpectedGoals": 2.2,
+        "awayExpectedGoals": 1.38,
+        "totalExpectedGoals": 3.59,
+        "bttsProbability": 0.6701,
+        "bttsNoProbability": 0.3299,
+        "over25Probability": 0.6927,
+        "under25Probability": 0.3073,
+        "homeWinProbability": 0.5896,
+        "drawProbability": 0.2132,
+        "awayWinProbability": 0.2704,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.0905
+          "probability": 0.093
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1594,13 +1648,13 @@
         "overUnderConfidence": 40,
         "iicdScore": 0.65,
         "eloBlend": {
-          "homeElo": 1624,
+          "homeElo": 1629,
           "awayElo": 1581,
-          "eloWinProb": 0.651
+          "eloWinProb": 0.657
         },
         "matchFingerprint": "10_dundee_st mirren_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-D409087-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-31E638FD-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1611,7 +1665,7 @@
       }
     },
     {
-      "id": "res_10_11_Falkirk",
+      "id": "res_10_12_Falkirk",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 26-Dec-2026",
@@ -1627,20 +1681,20 @@
       "actualBtts": false,
       "actualOver25": false,
       "prediction": {
-        "homeExpectedGoals": 1.26,
-        "awayExpectedGoals": 1.07,
-        "totalExpectedGoals": 2.33,
-        "bttsProbability": 0.4788,
-        "bttsNoProbability": 0.5212,
-        "over25Probability": 0.4122,
-        "under25Probability": 0.5878,
-        "homeWinProbability": 0.4694,
-        "drawProbability": 0.2956,
-        "awayWinProbability": 0.3384,
+        "homeExpectedGoals": 1.22,
+        "awayExpectedGoals": 1.04,
+        "totalExpectedGoals": 2.26,
+        "bttsProbability": 0.4644,
+        "bttsNoProbability": 0.5356,
+        "over25Probability": 0.3942,
+        "under25Probability": 0.6058,
+        "homeWinProbability": 0.4642,
+        "drawProbability": 0.3008,
+        "awayWinProbability": 0.3402,
         "predictedScore": {
           "home": 1,
           "away": 1,
-          "probability": 0.1391
+          "probability": 0.1403
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1649,12 +1703,12 @@
         "iicdScore": 0.8,
         "eloBlend": {
           "homeElo": 1701,
-          "awayElo": 1694,
-          "eloWinProb": 0.602
+          "awayElo": 1699,
+          "eloWinProb": 0.595
         },
         "matchFingerprint": "10_falkirk_dundee utd_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-53FB131-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-45145B78-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1665,7 +1719,7 @@
       }
     },
     {
-      "id": "res_10_12_StJohnstone",
+      "id": "res_10_13_StJohnstone",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sat 26-Dec-2026",
@@ -1681,20 +1735,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 2.23,
+        "homeExpectedGoals": 2.24,
         "awayExpectedGoals": 1.82,
-        "totalExpectedGoals": 4.05,
-        "bttsProbability": 0.7495,
-        "bttsNoProbability": 0.2505,
-        "over25Probability": 0.7663,
-        "under25Probability": 0.2337,
-        "homeWinProbability": 0.5194,
-        "drawProbability": 0.2103,
+        "totalExpectedGoals": 4.06,
+        "bttsProbability": 0.7507,
+        "bttsNoProbability": 0.2493,
+        "over25Probability": 0.7679,
+        "under25Probability": 0.2321,
+        "homeWinProbability": 0.5196,
+        "drawProbability": 0.2099,
         "awayWinProbability": 0.3421,
         "predictedScore": {
           "home": 2,
           "away": 1,
-          "probability": 0.079
+          "probability": 0.0787
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1707,8 +1761,8 @@
           "eloWinProb": 0.606
         },
         "matchFingerprint": "10_st johnstone_aberdeen_Sat 26-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-74E77A1F-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-3D14DAC9-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1719,7 +1773,7 @@
       }
     },
     {
-      "id": "res_10_13_Rangers",
+      "id": "res_10_14_Rangers",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sun 20-Dec-2026",
@@ -1735,20 +1789,20 @@
       "actualBtts": true,
       "actualOver25": true,
       "prediction": {
-        "homeExpectedGoals": 3.83,
+        "homeExpectedGoals": 3.85,
         "awayExpectedGoals": 0.94,
-        "totalExpectedGoals": 4.77,
-        "bttsProbability": 0.5714,
-        "bttsNoProbability": 0.4286,
-        "over25Probability": 0.8129,
-        "under25Probability": 0.1871,
+        "totalExpectedGoals": 4.79,
+        "bttsProbability": 0.5721,
+        "bttsNoProbability": 0.4279,
+        "over25Probability": 0.8136,
+        "under25Probability": 0.1864,
         "homeWinProbability": 0.7834,
-        "drawProbability": 0.0836,
-        "awayWinProbability": 0.135,
+        "drawProbability": 0.0832,
+        "awayWinProbability": 0.1349,
         "predictedScore": {
           "home": 3,
           "away": 0,
-          "probability": 0.0796
+          "probability": 0.0792
         },
         "bttsPick": "BTTS_SI",
         "bttsConfidence": 40,
@@ -1761,8 +1815,8 @@
           "eloWinProb": 0.7
         },
         "matchFingerprint": "10_rangers_hearts_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-6D26C905-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-31B4C576-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1773,7 +1827,7 @@
       }
     },
     {
-      "id": "res_10_14_Aberdeen",
+      "id": "res_10_15_Aberdeen",
       "leagueId": "10",
       "leagueName": "Scottish Premiership",
       "dateRaw": "Sun 20-Dec-2026",
@@ -1790,19 +1844,19 @@
       "actualOver25": true,
       "prediction": {
         "homeExpectedGoals": 0.45,
-        "awayExpectedGoals": 3.34,
-        "totalExpectedGoals": 3.79,
-        "bttsProbability": 0.3455,
-        "bttsNoProbability": 0.6545,
-        "over25Probability": 0.7084,
-        "under25Probability": 0.2916,
+        "awayExpectedGoals": 3.35,
+        "totalExpectedGoals": 3.8,
+        "bttsProbability": 0.3463,
+        "bttsNoProbability": 0.6537,
+        "over25Probability": 0.7098,
+        "under25Probability": 0.2902,
         "homeWinProbability": 0.099,
-        "drawProbability": 0.0761,
-        "awayWinProbability": 0.8379,
+        "drawProbability": 0.0757,
+        "awayWinProbability": 0.838,
         "predictedScore": {
           "home": 0,
           "away": 3,
-          "probability": 0.14
+          "probability": 0.1397
         },
         "bttsPick": "BTTS_NO",
         "bttsConfidence": 40,
@@ -1815,8 +1869,8 @@
           "eloWinProb": 0.241
         },
         "matchFingerprint": "10_aberdeen_celtic_Sun 20-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-30321717-2027-01-01",
+        "lockedAt": "2027-01-02T13:19:05.383Z",
+        "auditHash": "SHA256-IMMUTABLE-1F24E734-2027-01-02",
         "isImmutable": true
       },
       "evaluation": {
@@ -1824,60 +1878,6 @@
         "overUnderHit": true,
         "bothHit": true,
         "exactScoreHit": true
-      }
-    },
-    {
-      "id": "res_10_15_DundeeUtd",
-      "leagueId": "10",
-      "leagueName": "Scottish Premiership",
-      "dateRaw": "Sat 19-Dec-2026",
-      "dateIso": "2027-01-02T12:00:00.000Z",
-      "daysAgo": 0,
-      "time": "15:00",
-      "homeTeam": "Dundee Utd",
-      "awayTeam": "Kilmarnock",
-      "score": "1-0",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "totalGoals": 1,
-      "actualBtts": false,
-      "actualOver25": false,
-      "prediction": {
-        "homeExpectedGoals": 1.53,
-        "awayExpectedGoals": 1.1,
-        "totalExpectedGoals": 2.62,
-        "bttsProbability": 0.5285,
-        "bttsNoProbability": 0.4715,
-        "over25Probability": 0.4872,
-        "under25Probability": 0.5128,
-        "homeWinProbability": 0.5553,
-        "drawProbability": 0.27,
-        "awayWinProbability": 0.269,
-        "predictedScore": {
-          "home": 1,
-          "away": 1,
-          "probability": 0.1288
-        },
-        "bttsPick": "BTTS_SI",
-        "bttsConfidence": 40,
-        "overUnderPick": "UNDER_2_5",
-        "overUnderConfidence": 40,
-        "iicdScore": 0.8,
-        "eloBlend": {
-          "homeElo": 1694,
-          "awayElo": 1591,
-          "eloWinProb": 0.725
-        },
-        "matchFingerprint": "10_dundee utd_kilmarnock_Sat 19-Dec_1.18_0.35_0.2_0.5_0.5",
-        "lockedAt": "2027-01-01T14:45:01.857Z",
-        "auditHash": "SHA256-IMMUTABLE-32449F29-2027-01-01",
-        "isImmutable": true
-      },
-      "evaluation": {
-        "bttsHit": false,
-        "overUnderHit": true,
-        "bothHit": false,
-        "exactScoreHit": false
       }
     }
   ],
@@ -1978,20 +1978,20 @@
     "Dundee Utd": {
       "pos": 4,
       "team": "Dundee Utd",
-      "p": 20,
+      "p": 21,
       "hw": 3,
       "hd": 3,
       "hl": 4,
       "hf": 11,
       "ha": 18,
       "aw": 5,
-      "ad": 2,
+      "ad": 3,
       "al": 3,
-      "af": 17,
-      "aa": 14,
+      "af": 18,
+      "aa": 15,
       "gd": -4,
-      "pts": 29,
-      "ppg": 1.45,
+      "pts": 30,
+      "ppg": 1.42,
       "form": "",
       "ycF": 1.9,
       "ycA": 2.1,
@@ -2040,19 +2040,19 @@
     "Dundee": {
       "pos": 6,
       "team": "Dundee",
-      "p": 21,
+      "p": 22,
       "hw": 5,
-      "hd": 2,
+      "hd": 3,
       "hl": 3,
-      "hf": 16,
-      "ha": 20,
+      "hf": 17,
+      "ha": 21,
       "aw": 2,
       "ad": 0,
       "al": 9,
       "af": 9,
       "aa": 20,
       "gd": -15,
-      "pts": 23,
+      "pts": 24,
       "ppg": 1.09,
       "form": ""
     },
@@ -2246,30 +2246,30 @@
   "backtest": {
     "totalMatches": 15,
     "bttsEvaluated": 15,
-    "bttsHits": 8,
-    "bttsAccuracy": 53.3,
+    "bttsHits": 9,
+    "bttsAccuracy": 60,
     "overUnderEvaluated": 15,
-    "overUnderHits": 11,
-    "overUnderAccuracy": 73.3,
+    "overUnderHits": 10,
+    "overUnderAccuracy": 66.7,
     "overallAccuracy": 63.3,
     "exactScoreHits": 2,
     "exactScoreAccuracy": 13.3,
     "confusionMatrix": {
       "btts": {
-        "predictedYesActualYes": 4,
-        "predictedYesActualNo": 3,
+        "predictedYesActualYes": 5,
+        "predictedYesActualNo": 2,
         "predictedNoActualYes": 4,
         "predictedNoActualNo": 4
       },
       "overUnder": {
         "predictedOverActualOver": 8,
-        "predictedOverActualUnder": 4,
+        "predictedOverActualUnder": 5,
         "predictedUnderActualOver": 0,
-        "predictedUnderActualUnder": 3
+        "predictedUnderActualUnder": 2
       }
     },
-    "logLoss": 0.6478,
-    "brierScore": 0.2256,
+    "logLoss": 0.6544,
+    "brierScore": 0.2284,
     "simulatedRoi": 21
   },
   "parameters": {
